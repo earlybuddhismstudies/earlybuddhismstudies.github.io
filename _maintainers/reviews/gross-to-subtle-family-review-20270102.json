@@ -1452,8 +1452,8 @@
           "basis": "Earlier family review: Mil 5.4.5:3.5 cites DN23:13.34, catalogue anchor mismatch; not independent EBT witness."
         },
         "pf10": {
-          "status": "metadata-only-comparator",
-          "basis": "Jain comparator; not an independent Buddhist witness, original not reviewed in this dossier"
+          "status": "direct-bounded-non-buddhist-original-comparator-reviewed",
+          "basis": "Directly read Jain Quantum's OCR of the Mūlam edition edited by Dīparatnasāgara (009739, document pp. 61–63, §75 and adjoining §76), and Madhukarmuni/Ratanmuni’s Sthānakavāsī edition (003481, document pp. 235–239 = printed pp. 193–197, §§266–268). The latter gives the relevant original in §267. The shared start and replacement formula includes aya (iron), tauya (tin, normally corresponding to Sanskrit trapu), taṃba, ruppa, suvaṇṇa, rayaṇa and vaira. The iron is carried far and long and tightly bound, with several intensifying expressions. R. C. Tripathi’s English translation, Jain Journal April 1971, pp. 186–187, corroborates the sequence and warning. The Hindi explanatory rendering calls the first replacement sīsā (lead), whereas Tripathi renders it tin and the received Prakrit has tauya; preserve the distinction rather than infer a separate reading. OCR contains obvious corruption; neither edition's images nor Bollée pp. 15–221 were directly collated. No full Jain discourse or detailed borrowing history is claimed. The related Jain Rāyapaseṇaijja §75 (also numbered §267) describes a group of wealth-seekers who successively replace iron with more valuable metals, jewels and finally diamonds. One refuses to abandon his iron because it was carried far, carried long and tightly bound; he later regrets this. The Jain ascetic Kesi uses the story to challenge Paesi’s inherited belief that soul and body are identical, instead advocating their distinction. The Buddhist versions put the analogous story in Kumāra Kassapa’s dialogue and oppose Pāyāsi’s denial of another world and the fruits of action. The shared motif therefore illustrates the cost of obstinate adherence, not a doctrine-specific ladder or proof of a metaphysical view. The Jain comparator is not an EBT witness and is not counted among the four Buddhist discourse versions. Directly reviewed the relevant Prakrit passages in two digitized printed editions and a published translation; Bollée’s 2002 critical edition and a fresh photographic collation remain unverified. The reviewed passage corresponds to the burden-exchange motif, not an attested second witness to the separate two-caravan provisions story. No direction of textual borrowing is established. Mūlam https://www.jainqq.org/pagetext/Agam_13_Raipaseniyam_Uvangsutt_02_Moolam/009739/62; Sthānakavāsī https://jainqq.org/pagetext/Agam_13_Upang_02_Rajprashniya_Sutra_Stahanakvasi/003481/236; Tripathi https://jainqq.org/booktext/Jain_Journal_1971_04/520022."
         },
         "t45": {
           "status": "passage-original-reviewed",
@@ -1477,7 +1477,7 @@
           "source": "da7",
           "catalogue_relation": "full",
           "target": "pf10",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "da7",
@@ -1501,7 +1501,7 @@
           "source": "dn23",
           "catalogue_relation": "full",
           "target": "pf10",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "dn23",
@@ -1543,7 +1543,7 @@
           "source": "ma71",
           "catalogue_relation": "full",
           "target": "pf10",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "ma71",
@@ -1561,25 +1561,25 @@
           "source": "pf10",
           "catalogue_relation": "full",
           "target": "da7",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "pf10",
           "catalogue_relation": "full",
           "target": "dn23",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "pf10",
           "catalogue_relation": "full",
           "target": "ma71",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "pf10",
           "catalogue_relation": "full",
           "target": "t45",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
         },
         {
           "source": "t45",
@@ -1603,7 +1603,19 @@
           "source": "t45",
           "catalogue_relation": "full",
           "target": "pf10",
-          "disposition": "non-buddhist-comparator-metadata-only"
+          "disposition": "non-buddhist-comparator-bounded-burden-motif-reviewed"
+        }
+      ],
+      "manual_relations": [
+        {
+          "source": "pf10-mulam-s75",
+          "target": "pf10",
+          "relation": "alternate-printed-edition-bounded-motif-reviewed"
+        },
+        {
+          "source": "pf10-sthanakavasi-s267",
+          "target": "pf10",
+          "relation": "alternate-printed-edition-bounded-motif-reviewed"
         }
       ]
     },
@@ -12500,7 +12512,7 @@
     "families": 65,
     "family_edge_records": 1304,
     "unique_directed_catalogue_triples": 1287,
-    "manual_relation_records": 87,
+    "manual_relation_records": 89,
     "initial_reference_rows_crosswalked": 178,
     "initial_reference_rows_provenance_open": 11,
     "initial_reference_rows_remaining": 11,
