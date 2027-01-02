@@ -1,0 +1,273 @@
+{
+  "date": "2027-01-02",
+  "status": "direct continuous weeks 15–25 in seven placements and direct Sanskrit later quotation witness; not completed texts",
+  "prior": "_collections/uddana-garbhavakranti-weeks-1-14-20270102.json",
+  "ebs_first": {
+    "consulted": [
+      "_collections/uddana-garbhavakranti-weeks-1-14-20270102.json",
+      "_collections/README.md",
+      "_collections/manifest.json",
+      "study/indriya/index.html",
+      "study/paticcasamuppada/index.html"
+    ],
+    "gap": "Weekly sequence not yet compared beyond week 14; edition pins already available and reused. EBS prior register reported failed retrieval of later Sanskrit quotation; requested targeted external verification of exact source, not a basis for Dhamma. GRETIL non-www URL returned exact Sanskrit lines."
+  },
+  "scope": {
+    "weeks": [
+      15,
+      25
+    ],
+    "placements": 7,
+    "translations": 6,
+    "source_relationships": "Yijing duplicated T1451/T310(14); D57/D58 Chinese-derived Tibetan translations per predecessor's scholarly review; D6 Sanskrit-derived; no six independent branches.",
+    "limit": "Only eleven additional weekly units in seven placements. Later weeks and surrounding narratives remain open."
+  },
+  "sources": [
+    {
+      "edition": "D 6 Vinaya Kṣudrakavastu",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "tha 132a1–134a5, entries 2088–2124 (37 including 4 folio-only entries; shared first/last)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "134a5 begins week 26"
+    },
+    {
+      "edition": "T1451 juan11",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/011.txt",
+      "git_blob": "84bd9d08eda5fb57c6a938f6a5792669d727736b",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/011.txt",
+      "ranges": [
+        "254c25–255b20, entries 337–390 (54 lines)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "255b21"
+    },
+    {
+      "edition": "D 57 Tibetan Ratnakūṭa chapter 13",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/041-tagged.txt",
+      "git_blob": "5a478c7282ec0d254e9909824149017f94f5b19d",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt",
+      "ranges": [
+        "ga 216a1–217b4, entries 3448–3475 (28 including folio-only entries; final line contains week 26 after preceding unit)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "217b4 begins week 26"
+    },
+    {
+      "edition": "D 58 Tibetan Ratnakūṭa chapter 14",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/041-tagged.txt",
+      "git_blob": "5a478c7282ec0d254e9909824149017f94f5b19d",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt",
+      "ranges": [
+        "ga 241a4–242b5, entries 3851–3876 (26 including folio-only entries; first/last shared)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "242b5 begins week 26"
+    },
+    {
+      "edition": "T310 (13) Bodhiruci, juan55",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0310/055.txt",
+      "git_blob": "f85cf3f2416466c5b0f77bc3638626c04d5721b7",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0310/055.txt",
+      "ranges": [
+        "323c8–324b2, entries 144–196 (53 lines)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "324b3"
+    },
+    {
+      "edition": "T310 (14) Yijing, juan56",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0310/056.txt",
+      "git_blob": "cf4f167e2c0421a26a6c2c2bd325694e83d0a2ce",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0310/056.txt",
+      "ranges": [
+        "329c6–330a27, entries 291–341 (51; first/last shared)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "330a27 begins week 26"
+    },
+    {
+      "edition": "T317 Dharmarakṣa",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0317/001.txt",
+      "git_blob": "6c3ac9bd9a6d5715895fca71b7e23e36fa4b5c92",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0317/001.txt",
+      "ranges": [
+        "888a4–888c18, entries 178–250 (73 lines)"
+      ],
+      "mode": "direct continuous bounded weeks 15–25 reading",
+      "resume": "888c19"
+    },
+    {
+      "edition": "Abhidharmakośabhāṣya, chapter III, Sanskrit quotation",
+      "editorial_version": "GRETIL HTML transformation, 2020-07-31; Dan Lusthaus and Paul Hackett, based on Pradhan 1975 and Dwarikadas Shastri 1998 editions",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-abhidharmakozabhASya.htm",
+      "ranges": [
+        "p. 129.24–25 question about sequence, p. 130.1–6 quote and explicit five-stage gloss; HTML lines 7694–7710"
+      ],
+      "mode": "direct bounded reading of later Sanskrit quotation; not an early independent discourse witness or doctrinal authority",
+      "text_details": "Electronic reading prathamaṃ dhavati (do not silently change to bhavati); kalala, arbuda, peśī, ghana, praśākhā; hair/body hair/nails, material faculties and signs gradually; no maternal-nourishment stanza in quoted unit. Introduction question asks sequence; end marks āryā verse form and lists five stages in prose. No Indaka or Garbhāvakrānti attribution in this passage."
+    }
+  ],
+  "comparison_columns": {
+    "C_long": "T1451 and T310(14), Yijing",
+    "C_short": "T310(13), Bodhiruci"
+  },
+  "weekly_comparison": [
+    {
+      "week": 15,
+      "shared": "Lotus wind, channels in 20→800→80,000 pattern, openings 1–7, connected to hair pores; lotus-root illustration",
+      "D6": "pad ma; explicit 20×40=800, then 800×100=80,000; four groups of 200 and 20,000; named groups, varied colours; duplicated lotus-root simile",
+      "D57": "pad ma; explicit 20/800/80,000; four groups of five/200/20,000; absorption of tastes; names sa ga/stobs/brtan pa/mthu dang ldan pa; lotus root",
+      "D58": "pad ma; 20 with 40 branches, each with 100, totals 80,000, explicit four named groups of 20,000; left=brtan pa, right=mthu dang ldan pa; nourishes body",
+      "C_long": "蓮花; 20/800/80,000, quadrant counts, 3 named groups (伴/力/勢) and colours; lotus root",
+      "C_short": "蓮花; 20×40×100; 80,000, explicitly gives quadrant-specific 4 names (商佉, 力, 安定, 具勢), nourishment and colour",
+      "T317": "紅蓮花/波曇; 20×40=800; says each of 800 has 萬 (10,000) dependents but explicitly gives total 八萬 (80,000), four groups of 20,000; arithmetic inconsistency; lotus stem and hair pores"
+    },
+    {
+      "week": 16,
+      "shared": "Placement/opening of sense and alimentary organs; potter simile",
+      "D6": "mi 'chi ba; repeated setting of eyes, ears, nose, mouth, throat, heart region and digestion/storage/downward passage; potter wheel",
+      "D57": "bdud rtsi 'gro ba; arrangement, food storage and unobstructed breath; potter wheel",
+      "D58": "bdud rtsi; nine openings, breath up/down and nourishment/disposal, explicitly good/bad action; potter",
+      "C_long": "甘露行; arrangement, storage and breath; potter",
+      "C_short": "甘露; nine openings, breath and digestion/disposal, explicitly good/bad action; potter",
+      "T317": "無量; joints, eyes/ears/nose/mouth/neck/heart, food in/out, potter shaping without gaps; merit/demerit"
+    },
+    {
+      "week": 17,
+      "shared": "Cleansing and polishing, mirror simile",
+      "D6": "'bri'i gdong; extensive repeated organ list and cleaning; ash, powder, oil and cloth",
+      "D57": "'bri gdong; organ list, unobstructed breath; dusty mirror, oil, ash/earth",
+      "D58": "'bri gdong; eyes, ears and nose gradually develop; mirror polish",
+      "C_long": "毛拂口; detailed organ list and placement; mirror polished with oil/ash/fine earth",
+      "C_short": "髦牛面; eyes and sense organs; mirror with brick dust/oil/ash",
+      "T317": "耗牛面; eyes/ears/nose/mouth, mirror polisher removes flaws with oil"
+    },
+    {
+      "week": 18,
+      "shared": "Clearing or completion of faculties; wind and celestial image",
+      "D6": "dri ma med pa; sense bases purified; wind clears cloud-covered sun or moon",
+      "D57": "dri ma med pa; six bases/faculties purified; cloud, sun/moon",
+      "D58": "brtan par 'gyur ba; organs mature and clear; wind disperses cloud/fog from sun and moon",
+      "C_long": "無垢; six bases/faculties; clouds disperse from sun/moon",
+      "C_short": "大堅強; faculties clear; sun/moon cloud/fog",
+      "T317": "大堅強 in simile; image of moon-city/palace swept clean by strong wind; not same explicit solar-lunar cloud formula"
+    },
+    {
+      "week": 19,
+      "shared": "Four faculties gained/mature; three obtained upon womb entry",
+      "D6": "eye, ear, nose, tongue (dbang po); body, mind and life already obtained; no named new wind",
+      "D57": "eye, ear, nose, tongue; body, life and mind upon entry; no named new wind",
+      "D58": "four mature by karmic wind; body, life and mind from entry",
+      "C_long": "眼耳鼻舌四根; 身命意三根",
+      "C_short": "眼耳鼻舌四根; 身命意三根",
+      "T317": "眼耳鼻舌四根; 身心命三根"
+    },
+    {
+      "week": 20,
+      "shared": "Hardness wind, counted bones, sculptor's wooden framework; stated 200",
+      "D6": "sra ba; 200 large bones excluding small/fine ones; bone list and wood/cord/model image; 18 spine, 24 ribs, 32 teeth",
+      "D57": "shin tu brtan pa; 200 large bones excluding fine; 18 spine/24 ribs/32 teeth, chest 7/shoulder 7/neck 4; sculptor wood, string then clay",
+      "D58": "shin tu sra ba; 200 large bones excluding fine; 18 spine/24 ribs/32 teeth, chest 30 (not C short 13); wood and cord explicitly before clay",
+      "C_long": "堅固; 200 large excluding small, 18 spine/24 ribs/32 teeth; chest 7, shoulder 7, neck 4; wood/string/clay",
+      "C_short": "堅固; 200 large excluding small; 18 spine/24 ribs/32 teeth; chest 13 and shoulder 2, different details; wood and cord before clay",
+      "T317": "䩕𩉳; 18 back and 18 flank, 32 teeth; 200 微細骨 (fine bones) mixed with flesh, not stated 200 large excluding fine; wooden figure/cord"
+    },
+    {
+      "week": 21,
+      "shared": "Flesh; plastering or shaping clay simile",
+      "D6": "kun du 'byung ba; plastering wall",
+      "D57": "yang dag skyed pa; plastering walls",
+      "D58": "yang dag skyed pa; plastering walls",
+      "C_long": "生起; plastering wall",
+      "C_short": "生起; plastering walls",
+      "T317": "所有; potter produces completed containers (rather than plastering wall)"
+    },
+    {
+      "week": 22,
+      "shared": "Blood except T317",
+      "D6": "yongs su rgyal ba; blood",
+      "D57": "kun tu rgyal ba; blood",
+      "D58": "kun tu rgyal ba; blood",
+      "C_long": "浮流; blood",
+      "C_short": "浮流; blood",
+      "T317": "度惡; produces 音聲 (voice/sound), not blood"
+    },
+    {
+      "week": 23,
+      "shared": "Skin",
+      "D6": "gtsang 'dzin; skin",
+      "D57": "yongs su dag par 'dzin pa; skin",
+      "D58": "yongs su dag par 'dzin pa; skin",
+      "C_long": "淨持; skin",
+      "C_short": "淨持; skin",
+      "T317": "針孔清淨; skin gradually complete"
+    },
+    {
+      "week": 24,
+      "shared": "Surface improvement, variant focus",
+      "D6": "yongs su 'phyo ba; skin clarified",
+      "D57": "kun tu 'phyo ba; skin clarified",
+      "D58": "sprin 'dzin; hands stretched and coloured (electronic reading), unlike Chinese short",
+      "C_long": "滋漫; skin bright",
+      "C_short": "持雲; skin evenly bright/moist",
+      "T317": "堅持; spreads skin evenly"
+    },
+    {
+      "week": 25,
+      "shared": "Flesh/blood or smoothing",
+      "D6": "khyer 'jig; flesh/blood clear",
+      "D57": "grong khyer 'dzin; flesh/blood clear",
+      "D58": "grong khyer 'dzin; flesh/blood increases and clears",
+      "C_long": "持城; blood/flesh moistened",
+      "C_short": "持城; blood/flesh grows and becomes moist",
+      "T317": "聞在持; cleans skin/flesh, makes smooth"
+    }
+  ],
+  "mechanical_crosscheck": {
+    "scope": "T1451 254c25–255b20 versus T310(14) 329c6 (after preceding clause)–330a27 (before week 26); stripped Taishō IDs, punctuation and non-letter/non-number chars",
+    "normalized_code_units": [
+      824,
+      823
+    ],
+    "levenshtein": 9,
+    "interpretation": "same translation, not independently corroborating details; not a manuscript collation"
+  },
+  "sanskrit_comparison": {
+    "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-abhidharmakozabhASya.htm",
+    "comparison": "SN10.1 3.1–6 and SĀ1300 357c29–358a3 share developmental nucleus. Sanskrit adds material faculties and signs, like SĀ1300's sense faculties/form and SĀ²298's five faculties; latter ends with continual change. Sanskrit selected verse lacks the Pāli/SĀ1300 nourishment ending. Quote is a later attestation of Sanskrit verse transmission, not a full parallel or independent early source. Exact source of quotation, manuscript and other Sanskrit/Tibetan editions remain to be verified; dhavati spelling retained pending apparatus."
+  },
+  "assessment": [
+    "Shared order through week 25 is very strong, but topic-level departures in T317 at week 22 (sound vs blood) and D58 at week 24 (hands/colour vs skin) test the limits of shared order; not treat seven versions as identical.",
+    "Week 15 explicit numerical hierarchy 20→800→80,000 recurrent. T317 states 10,000 branches for each of 800, yet totals 80,000; 800×10,000=8,000,000. Do not repair numeral without edition apparatus. Other six placements read or imply 100 subsidiary branches per prior branch.",
+    "Week 20 all give 200, but T317 says 200 fine bones mixed with flesh rather than large bones excluding lesser ones. Detailed category counts differ (e.g. chest 7 in Yijing/D57, 13 in Bodhiruci, 30 in D58). Categories and counts may have been copied, translated or elaborated; stated total not reconstructed from ambiguous body part labels.",
+    "Week 19 four (eye, ear, nose, tongue) plus three (body, life, mind) distinguished in all seven placements; not the five spiritual indriyas, nor a literal one-to-one of the six sense bases in dependent arising. Historical account not modern medical knowledge or proof of chronological interpretation of every dependent-arising passage.",
+    "The lotus, potter, mirror, celestial clearing and sculpture images support a retained sequence and reuse of similes; not a separate uddāna. T317 changes the mirror/potter details as well as late weeks; its 18th image is different. Stable topical skeleton does not establish exact historicity, priority or biological accuracy.",
+    "Sanskrit quotation now directly read; it supports transmission of short stage verse with additional physical faculties/signs; it cannot establish that the longer weekly account expanded directly from SN10.1. Later Abhidharma not employed as a doctrinal authority."
+  ],
+  "coverage": {
+    "new_formal_D_candidates": 0,
+    "formal_inventory_unchanged": 948,
+    "open": [
+      "Weeks 26 onward and ending; all resume locators above. D57/T310(14) intervening narrative, earlier fourth-child D prose, Peking and manuscript/blockprint checks remain open.",
+      "Exact Sanskrit quotation origin and apparatus, alternative Sanskrit editions and Tibetan translation of quotation; no direct independent early Sanskrit/Gāndhārī full witness identified.",
+      "T317 numerical and week22 topic variants, D58 week24; physical and variant apparatus checks before reconstruction.",
+      "Compare neighbouring T99/T100 deity/yakkha order when relevant; no new macrostructure conclusion from embryology."
+    ]
+  },
+  "propagation": [
+    "five bilingual collection guides",
+    "Indriya and Paṭiccasamuppāda concepts, English and active Swedish mapping",
+    "collections manifest, prior record and README"
+  ]
+}
