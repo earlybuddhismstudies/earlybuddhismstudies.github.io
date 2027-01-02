@@ -101,7 +101,8 @@
         "dn33",
         "sht-sutta10"
       ],
-      "audit_status": "chapter-11-open-uncertain-fragment-assignment"
+      "audit_status": "chapter-11-open-uncertain-fragment-assignment",
+      "series_bibliographic_note": "Direct visual review of SHT VI pp127–128 now confirms the surviving 1414 text is not the six-recollection list. The editor labels the fragment unidentified and supplies a right-side lying formula in B4 (MPS comparisons); no confirmed assignment to Saṅgīti. Identity uncertainty retained; printed locus no longer uninspected."
     },
     {
       "relation": [
@@ -184,7 +185,8 @@
         "ma133",
         "sf109"
       ],
-      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "ICABS bibliography B1.2.3.7.006 quotes Nakatani 1986 p319 summary (woodblock/Brāhmī, uncertain Pelliot origin); not textual edition. https://icabs.repo.nii.ac.jp/record/606/files/BSBS%203.0.pdf#page=115"
     },
     {
       "relation": [
@@ -192,7 +194,8 @@
         "ma133",
         "sf281"
       ],
-      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "Su 2022 secondary comparison read at printed pp2–7 and concluding discussion; 73 complete/nearly complete, 12 partial, 15 conjectural per Su, no original 1979 apparatus or manuscript. https://nanda.online-dhamma.net/extra/authors/ken-su/chap10-2022-0625-varnasatam-verses.pdf"
     },
     {
       "relation": [
@@ -275,7 +278,8 @@
         "mn56",
         "sf109"
       ],
-      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "ICABS bibliography B1.2.3.7.006 quotes Nakatani 1986 p319 summary (woodblock/Brāhmī, uncertain Pelliot origin); not textual edition. https://icabs.repo.nii.ac.jp/record/606/files/BSBS%203.0.pdf#page=115"
     },
     {
       "relation": [
@@ -283,7 +287,8 @@
         "mn56",
         "sf281"
       ],
-      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "Su 2022 secondary comparison read at printed pp2–7 and concluding discussion; 73 complete/nearly complete, 12 partial, 15 conjectural per Su, no original 1979 apparatus or manuscript. https://nanda.online-dhamma.net/extra/authors/ken-su/chap10-2022-0625-varnasatam-verses.pdf"
     },
     {
       "relation": [
@@ -364,6 +369,16 @@
   "remaining_gates": [
     "Consolidate chapter-specific additional witnesses and independent editions outside these rows.",
     "Final editorial review of all chapters and bilingual consistency; dependent checks.",
-    "Run builder and repository checks; verify live deployment of both languages."
-  ]
+    "Static pure shared-renderer/locale/path checks passed after reconciliation (see static quality report). Actual CLI and repository quality gates, visual and live bilingual verification remain open."
+  ],
+  "static_quality": "_householder/reviews/series-static-quality-20270102.json",
+  "publication_checkpoint": {
+    "tested_merge": "b20026053092f5189dcdf0ef086d76c3e00f9a2c",
+    "all_http200": 42,
+    "exact": 15,
+    "not_current": 27,
+    "pages_run": 53299113140,
+    "run_conclusion": "failure before any jobs listed; precise cause not established",
+    "report": "_householder/reviews/series-static-quality-20270102.json"
+  }
 }

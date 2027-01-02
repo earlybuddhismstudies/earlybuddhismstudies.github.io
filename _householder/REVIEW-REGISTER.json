@@ -3,7 +3,7 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "Twenty chapter scopes classified; 32 restricted catalogue rows still flagged. Additional Mahākarmavibhaṅga loci independently verified in Kudo 2003/2004, plus consolidated chapter-specific gaps. Final editorial and live checks pending.",
+  "checkpoint": "Twenty chapter scopes classified; 32 restricted catalogue rows still flagged. Static shared-renderer and localization reconciliation completed for all 22 outputs and 21 Swedish locale files; source propagation gaps in chapters 4 and 6 repaired. Final narrative/editorial and live checks pending.",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained. Kd16 chapter 18 scope is Sudatta's first encounter; 12 other loci remain listed but excluded from global bounded candidates where no other chapter seed applies.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
@@ -723,7 +723,7 @@
       ],
       "final_audit": "bounded-52-of-52-catalogue-pairs-dispositioned",
       "final_audit_reference": "_householder/reviews/04-source-audit-20270102.json",
-      "latest_scope_note": "Direct Pāli fear group with AN9.28 and SN55.29 monastic adaptations, SĀ845/846 and SĀ1044. Previously verified other pairs reused with bounded scope. No unclassified catalogue pairs for registered seeds; no claim exhaustive global precept formula collation."
+      "latest_scope_note": "Direct Pāli fear group with AN9.28 and SN55.29 monastic adaptations, SĀ845/846 and SĀ1044. Previously verified other pairs reused with bounded scope. No unclassified catalogue pairs for registered seeds; no claim exhaustive global precept formula collation. Subsequent AN 5.171–174 propagation reconciled into source; see static quality and chapter audit."
     },
     {
       "chapter": 5,
@@ -963,7 +963,7 @@
       ],
       "final_audit": "bounded-38-of-38-pairs",
       "final_audit_reference": "_householder/reviews/06-source-audit-20270102.json",
-      "latest_scope_note": "Not every repeated formula or name identifies the same discourse. SĀ1039 differs in location, ritual details, ending. Right speech is not mere silence; AN4.183 evaluates increase/decrease of unwholesome and wholesome qualities. MN58 rejects true but unbeneficial speech while allowing timely true beneficial unwelcome speech. No unclassified registered pair. Later carrier variant and Sanskrit manuscript photographs remain beyond bounded evidence; thematic speech study retains its own open witnesses."
+      "latest_scope_note": "Not every repeated formula or name identifies the same discourse. SĀ1039 differs in location, ritual details, ending. Right speech is not mere silence; AN4.183 evaluates increase/decrease of unwholesome and wholesome qualities. MN58 rejects true but unbeneficial speech while allowing timely true beneficial unwelcome speech. No unclassified registered pair. Later carrier variant and Sanskrit manuscript photographs remain beyond bounded evidence; thematic speech study retains its own open witnesses. Subsequent AN 5.167/SĀ 497 propagation reconciled into source, explicit regret variant added; see static quality and chapter audit."
     },
     {
       "chapter": 7,
@@ -1559,7 +1559,7 @@
       ],
       "final_audit": "bounded-57-of-62-focal-catalogue-relations-dispositioned-5-open-149-nonfocal",
       "final_audit_reference": "_householder/reviews/11-source-audit-20270102.json",
-      "latest_scope_note": "Bounded chapter audit: of 211 direct catalogue relation pairs triggered by the chapter seeds, 149 point to other lists in DN 33 rather than the six recollections and are separately recorded, not silently counted as reviewed. Of the 62 focal or whole-text candidate pairs, 57 have documented dispositions; five remain open, concerning the SF 149/SF 253 shared composite's separate print apparatus, SF 62 and uncertain fragment assignments in SHT Sutta 10 and 22. Prior edition-locus checks for the 15 and 10 SHT entries were reused; SHT IX 2538 printed pp. 230–231 was rechecked directly and preserves sense-field fragments, not the six-recollection list. Pāli and received Chinese readings are checksum-matched; the previously reviewed later carriers remain separate. No full manuscript collation or exhaustive survey is claimed. The Teacher's departure is an illustrative situation inspired by the Mahānāma accounts, not a historical assertion about these fictional characters or an invented canonical quotation.",
+      "latest_scope_note": "Bounded chapter audit: of 211 direct catalogue relation pairs triggered by the chapter seeds, 149 point to other lists in DN 33 rather than the six recollections and are separately recorded, not silently counted as reviewed. Of the 62 focal or whole-text candidate pairs, 57 have documented dispositions; five remain open, concerning the SF 149/SF 253 shared composite's separate print apparatus, SF 62 and uncertain fragment assignments in SHT Sutta 10 and 22. Prior edition-locus checks for the 15 and 10 SHT entries were reused; SHT IX 2538 printed pp. 230–231 was rechecked directly and preserves sense-field fragments, not the six-recollection list. Pāli and received Chinese readings are checksum-matched; the previously reviewed later carriers remain separate. No full manuscript collation or exhaustive survey is claimed. The Teacher's departure is an illustrative situation inspired by the Mahānāma accounts, not a historical assertion about these fictional characters or an invented canonical quotation. SHT VI1414 printed pp127–128 directly read: unidentified fragment, no six-recollection list; identity remains uncertain.",
       "scope_excluded_other_list_relations": 149
     },
     {
@@ -5387,12 +5387,14 @@
     "snp2.14"
   ],
   "localization": {
-    "status": "complete-scope-checked",
+    "status": "complete-static-main-text-and-attributes-checked",
     "files": 21,
-    "main_text_keys": 2369,
-    "live_verification": "42-public-files-http-200-byte-identical-at-pr119-checkpoint; new chapter-01 source edition pending",
-    "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review."
+    "main_text_keys": 2473,
+    "live_verification": "42-http200-15-exact-27-older-than-pr372-expected; Pages run 53299113140 failed before jobs appeared",
+    "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review. At 65ec6219148f7bdaba46b1de2054a4794a42acca all 21 locales checked and corrected against the reconciled pure-generated pages (2472 scoped unique text keys, 84 scoped attributes), not a live check. Direct HTTPS recheck following PR372 recorded in series-static-quality-20270102.json. 15/42 matched current expected hashes, 27 did not. No live current revision claim. Subsequent chapter 11 print-source paragraph has matching Swedish key; static prior count +1. Recent public verification is against PR372, not the subsequent chapter 11 change.",
+    "main_attribute_keys": 84
   },
   "series_supplement": "_householder/reviews/series-source-audit-20270102.json",
-  "series_additional_witness_register": "_householder/reviews/series-additional-witnesses-20270102.json"
+  "series_additional_witness_register": "_householder/reviews/series-additional-witnesses-20270102.json",
+  "static_quality": "_householder/reviews/series-static-quality-20270102.json"
 }

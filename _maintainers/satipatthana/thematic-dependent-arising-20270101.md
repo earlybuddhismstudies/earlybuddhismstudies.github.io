@@ -195,3 +195,16 @@ IP-143 TT VIII G U6862a leaf C Vc p161 direct printed visual inspection: partial
 
 ### #90 cross-study checkpoint 50
 IP-146 recovered F Phug brag na338r6–338v6 printed passage (Alekseev2024 p39 table1): ten non-trainee qualities, purification of bodily formations, liberation of mind/wisdom, final sensory non-accumulation and cessation without reconnection; five object classes explicit, no complete twelve-link chain or satipaṭṭhāna definition. Later Mongolian PK/MK demonstrate transmission of the ending, not independent early authority. Supports coordinated release, not formula identity. IP-145 exact access dispositions, no pending endpoints within #90 scoped register.
+
+
+### #90 cross-study checkpoint 51
+IP-147 reconciles the parent inventory with SAT-SHT-20261229 and ANA-F106: SHT VII1699 p111 and overlapping IX3058 p339 already directly edition-read by owner (damaged establishment expression, partial swift-settling list). T97 item19 and T98 item10 differ; D318 sa193a1–4 clause unnumbered. Correct earlier parent unavailable status; no new reading or exclusive definition. Ethical Purification owner inventory/secondary Gilgit excerpt preserved separately; no full manuscript collation. Parent static source inventory complete within scope, browser/Pages verification pending.
+
+IP-148 CO-10 contextual owner contact-conjunction and succession comparisons preserved; no fixed microscopic sequence or new satipaṭṭhāna identity.
+
+
+### #90 cross-study checkpoint 52 — G20 early contextual controls
+IP-149–150 reuse G20's documented EBT original review: Snp3.12 full Pāli 2–3 truths as paired contemplations, 21–27 contact/feeling/craving and 37–40 nutriment; verse26.1–6 repeated contact/passing, not named four-field satipaṭṭhāna or timed technique. Nine frozen verse relations now dispositioned, SF199/T765.2/Jā493 reviewed by owner (different scopes/wording), legacy vns752 preceding conventional751, no independent identified nutriment verse. T1548 attributed fragment is later carrier, not early doctrinal proof. MN10 feeling pairs, MN137/MĀ163 ethical-affective substitutions and reversed joy/distress order; SN36.31 another classification. Distinct from fixed four-field/twelve-link mapping and passive-only contemplation. No new independent collation, exact primary edition gaps remain. See [G20](../contemplation-to-meditation-technique/patisambhidamagga-vedana-nutriment-verse-review-20270102.md).
+
+### #90 cross-study checkpoint 53 — restored SF289 printed access
+IP-151 directly reads five previously unavailable BLSF I page entries; Or.15003/236 p137 has damaged truth and cessation wording (MPS 3.3–9), not an intact list or explicit satipaṭṭhāna equation. Other fragments preserve narrative/holy-life material. No new #82 doctrinal grade or exclusive definition; remaining SHT constituents reopen on exact image access.

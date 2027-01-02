@@ -165,7 +165,9 @@ def legacy_january2_checkpoint(r):
     # These exact published 2 January checkpoints used the old finding/next/
     # publication fields and sometimes an unsupported "verified" status or
     # non-HTML dossier entries in pages. All recorded blobs were compared
-    # against their declared revision trees. This is technical provenance
+    # against their declared or explicitly documented integration revision trees.
+    # Three exact concurrent-addition cases retain distinct original fingerprints.
+    # This is technical provenance
     # repair only, not re-review of their scholarly claims. No ledger rewrite,
     # no general schema bypass and no promotion to reviewed.
     pins = {
@@ -235,11 +237,211 @@ def legacy_january2_checkpoint(r):
         'mn135-tib3-four-manuscripts-20270102': (
             '342e766ff23e2cb5b17d1663224286c8b857f9ab',
             '92049fc3abfbc0b175a005c2ad04277fac25ea2cbc7b6c7bd14a70eb7ac2070a'),
+        'jh-mn119-mn138-mn32-sn2295-sn615-20270102': (
+            'ec6b4a93c1e5588e8c81d5c5724a30edc67e8891',
+            'af6946e1f8a2a980b8f232f019903029f9c297cc4a6874bad21c3302c00b8e26'),
+        'mn135-tibetan-narthang-lhasa-20270102': (
+            'f6a26f5707b707fb7c92037fbb09c31bb49aa74b',
+            '75adfac75b564c9ee6aabbea1954a66952fdb3aa4d55d30d54b8ab5089e6ca7e'),
+        'an5-151-160-hearing-preserving-dhamma-20270102': (
+            'c87cc62a4f91e856b8c9d0a4fc95866dc9063d66',
+            'a3d9e957ef9cbf9412c4a853fd25d3559efe01731bd9f1dda8163c3ae493bfd4'),
+        'mn135-tibetan-accumulated-action-20270102': (
+            '5c771c8dc6d448aca870514d744ddbee95a172bd',
+            '3f906493098387140c7f3774607f2c4fae49c735611b18e44ba96f44b9f05e6b'),
+        'jh-mn45-mn101-mn27-mn107-mn112-20270102': (
+            'dbadd279aec72e919bcb58350a29a5cec3b006d7',
+            '378b5b459d818cc7a8b58e1a22275574b5304ffc3c98f6b37ddfd14797283270'),
+        'mn135-tocharian-remorse-20270102': (
+            '3672f733dd113576c2fbba7fb48d08125314af2c',
+            'aabb105c92e132485482137b9fed1be92679e485b271dbf4cdbe05b3a89b0a71'),
+        'mn135-khotanese-expanded-review-20270102': (
+            '1b04e075389453ca98f3c37f9bacc87a8d38df2b',
+            '4b7e845c33858fe03e6e3059588759a03e2c8146106fa0459aa53ea4ab2e518c'),
+        'jh-dn26-dn25-path-t112-20270102': (
+            '82af6c78b7b40683dea30b853c2ad407e2983be5',
+            '52bc73e381ddb98d742e62205871c2f393814ae967fe60b2b3f2474a9f2cbf3a'),
+        'mn135-sogdian-turfan-20270102': (
+            'c4c879a471688db1b0440fb23a2f5f63450cf5af',
+            '80617134f5a0b0953a3be0545ef8fa1848534f3ddd04229b6f2b57cf799a239a'),
+        'jh-mn102-d294-vinaya-carriers-20270102': (
+            '2e2415cbb25ca38ebd177a4b851fe390e6888666',
+            'd85b8b40b393ddcf91cac5ffa643141ca54ef7cb0ef7681588213932514beaa5'),
+        'mn135-tocharian-cetom-review-20270102': (
+            'bfd235577f13910f2906eee427f550ffd994c251',
+            '672b28591eb93fd05bd4cae90db82157284c9d2382259d2bf11fc1376b1534b7'),
+        'jh-mn59-mn139-sht-reuse-20270102': (
+            'e416f2d6553b49c4e31014d21468bc6977304639',
+            '1c1223ce053a4956691098fb1bdfb6f391ad3a197114f8ae239cb4d834de6960'),
+        'mn135-tocharian-huard-opening-20270102': (
+            'bf70aade06754c624979fbf99c54fd4baf98bb24',
+            'bf674d6b0edb68400d4e126df58c026fb22c4562b19759131ba2b0482cf3b3fd'),
+        'an5-161-170-resentment-correction-conditions-20270102': (
+            '5c801bbb906bc0f4aafa21642d645aea7f4050c7',
+            'a4281bbc19de158acb0ecd281f1d644ac17872e8ec8a2b4e78493a04d09c69f8'),
+        'mn135-tocharian-maitreya-scope-20270102': (
+            'e66a1d2773d17798cdaa3d110bd46a839eed1b70',
+            '70bc3e650b4d6b9341ee2e8a68200befaa579aec0421f045153b070a567ef4d2'),
+        'mn135-tibetan-rkts-expanded-inventory-20270102': (
+            '65431989d7dc7e33bdd44e4ad497c8499a5a32e4',
+            'ece745d6a748fe98f50d0f96172954fbc6e4e12cfbea4769ca37fcde021820ed'),
+        'jh-sht-v-latency-vinaya-1204-20270102': (
+            '30526a65b32fe3f009b1e8094c71d69cd94a6d3d',
+            'a48fe06bf9ccaea7742f1c6e50ea9b3f924aa2df896ddfb3b446c502bcecdc4a'),
+        'mn135-gondhla-namgyal-collation-20270102': (
+            '82026b05e41f4349864239da0cb89d98d43b80d4',
+            'a4abd64f5ddddb6c2e2ef93791bb9d09fc66455f10de3d6f763bc09ab62ed9e7'),
+        'an5-171-180-householder-conduct-and-progression-20270102': (
+            'f03d5f06d5deb4a082d14855c155b8f6f4733cc9',
+            '1d91accda5be1a904f05d7fdecd37631a82ddddb5263631e552bcdd85a379d3a'),
+        'mn135-lang-manuscript-method-20270102': (
+            'c25626b191528c4397af7144f555fcb69a56a4ad',
+            'abc166adb42c5b032f8591fcdbb0def164bb6e194934f67f931e868ad2d8396d'),
+        'jhana-frozen-inventory-routing-complete-20270102': (
+            'd2a4f0f2b839a15482a0bcb3e957036648eabd21',
+            '0de4782961419b8334859e91df2a35a6dc7546756c9f5e450459780b1da89dc6'),
+        'mn135-sogdian-l93-titus-20270102': (
+            '1c9dbe6fafdfd247ffcadf40fe2271aa8c13502a',
+            'f5833d89f08153a35312da838671c13ee401fd7d9aeb0c476b257694c01dc7d6'),
+        'mn135-edition-and-sce-controls-20270102': (
+            '27182ae836d09818c42ad66ee3f16c4ad23d8c74',
+            '6b940c33618720a013c918092bf2857d9ca25e7fb7613bdfe641f2bcaf113d76'),
+        'an5-181-190-ascetic-practice-motivation-20270102': (
+            '4ec86fd62c4138c0c1afd095d02ec634fbc535c1',
+            'b0dffaf62bb1adb62559ae026a82128d1264f81d1b5694ba8b82ce13e545ba1e'),
+        'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': (
+            '1582d5f7d1a84266f3b901c9588d36ae10a806af',
+            'f1dec39445adf15709d42262360b17baab148611e4fd678c87b94d5b801b5cbf'),
+        'mn135-fukita-cambridge-edition-20270102': (
+            '4de4027dc00d2ec25a9970e60f6cc824b85dcd67',
+            '6628f55c635c22ef475fd50ea2948f7ba3e1a22160a994bb78c915d3a385e743'),
+        'mn61-vyakhyayuktitika-20270102': (
+            '6a626fa5ad1ee36670fb950f21708341aa838ac7',
+            'acbf98452fd69eb5f40e50e536f0407f7d73a739b526ce86bcb5b3d848fc7829'),
+        'jhana-sf288-exact-sht40-and-legacy-dispositions-20270102': (
+            'f0a9de182e82bc1169d1914c4b7eabd40a08ae51',
+            '989b5b255fd963cb1e40794e593e0e73b10594bb09e736a84525aabefa74b883'),
+        'd4060-ethical-excerpts-20270102': (
+            'cbdb021595b01b63aaa7f62ea60744a2a4d9a0a4',
+            '779251091b6a54b01eb803f70ee5e4d6c76e5a9259df34f967665024ebdd3329'),
+        'an5-191-200-brahmins-discernment-and-escape-20270102': (
+            '1b960cf343f5e973348246e68369c58a2ac102d7',
+            'b7be4fd26782d65a1e975d2d308197fcf3b235141c70ef2ad212f5cc70fd3aca'),
+        'd4060-conduct-conflict-conceit-20270102': (
+            '2b70972ef7c9536495609e80af57fae26c071782',
+            '7962e83042f502eb5c9a4b577f6014f1e232294628587752fb999bec94bbf864'),
+        'jhana-jain-originals-bounded-locator-reconciliation-20270102': (
+            '5b02a967a3f44dd030b8d93b21eeb80e73ffa1f7',
+            '257a06995a64fb966ec0678241cbfd2ae7b881984c0d0000f571f3490f5d5f0f'),
+        'd4060-equanimity-faith-20270102': (
+            '801577e178b26c7fb1b622646addb4cc063b75ec',
+            '3bc93634984a935e43186498279d98493d056b9c041970fa04ac3386192ef72c'),
+        'd4060-impermanence-similes-20270102': (
+            '3228c384df71932bed61cbd6c8e1aba9c35fcf3e',
+            '5c7cdd8105aa214c3109e640880e982d1ecf5f51e059eefc5eaa4b076c431b59'),
+        'jhana-householder-ethical-fragment-reconciliation-20270102': (
+            'c117059ce98c6d80e7ad081092760b656cd11564',
+            '3ac5d3ba1e299e5afd733d1a4f27566cc63ac7c789ea8d6c328c97c5e0aab00e'),
+        'an5-201-210-respect-obstructions-and-daily-practice-20270102': (
+            '95f4a9a0877f62621f6e8009c8d1df8df963b279',
+            'da4444e226ec721bb35ff57bf9ccc94103e15615d64f6f3ec728d6ffc46040f2'),
+        'd4060-arthavistara-listening-20270102': (
+            '159347678c06e84a57e882e722ea736808639a8e',
+            'b5749b6ccb7b2b5f7f798c0f46b09468c6f3292655626a5fbeeddba38602db9b'),
+        'arthavistara-fragments-joy-20270102': (
+            '723535c1c55258014c9905643495bf6f241b9213',
+            '8add253ef1ad87c8969723911b5f740cade534d8ab8c0a3210e519f65b096c17'),
+        'an5-211-220-ethical-conduct-patience-and-confidence-20270102': (
+            '50ee491e36dd2957cc50fcc7babf8cb0c503bc9f',
+            '6ac9c4ce1a523c16eb047cb497125283e485c15bc6655b1233e4040bda255603'),
+        'arthavistara-four-london-fragments-20270102': (
+            'df5b7288a83e35e73dba264035d60a97633f0bf3',
+            '6baf791009f8336d2599fcd9bcb1e1c767bdde2dc6bb88e7ccbd10bce0ded251'),
+        'jhana-sf40-quoted-sanskrit-reconciliation-20270102': (
+            'd221fe152e2147e29f780310670a5e07dabbbe56',
+            '444d0de3e1076471df97443b15db8f5f96d8244f96d4a87574b261f8311aceae'),
+        'arthavistara-turfan-inventory-gilgit-20270102': (
+            'd6c6c09e3ed3e8047e6f1ee1b01f68934e199e0f',
+            'cbfc1418cb534f1dd05f75ffab12be974f166aa9e3a99336912edb7ef310e28b'),
+        'd4060-nonretaliation-recollection-ocean-20270102': (
+            '2017a1db2f0275e69df3cf4d21d746a6f9d81be2',
+            'f70ec15ad6238cf0cebe3afef926db4c3888785941839fc0c5426e5e438d35c7'),
+        'an5-221-230-travel-residence-and-household-relations-20270102': (
+            'ab4f329018269fe2e4466ee3b08b18bf21c9562a',
+            '5a954ccd47cd2f16415b7028341c4b631ca22cce931a1a28324665b9286c7fe2'),
+        'd4060-balanced-effort-seed-20270102': (
+            '39083c6e8d860e93a4cb303496dde00a27c94af6',
+            'b1a379469512ac7b3d492779ca446500666aefdd4fda255663013e63293dde1c'),
+        'd4060-final-folio-gradual-discourse-20270102': (
+            '67f9052435d93b4b692fa6897011667bad3568f2',
+            '544d6162b3a5bf9e056c637f3fc99d1c9f8baf3c2afbe38bd12190dfd0c97e19'),
     }
     pin = pins.get(r['id'])
     if (not pin or r.get('revision') != pin[0]
             or sha256(encode(r).encode()).hexdigest() != pin[1]):
         return r
+    # Only the exact canonical rows pinned above reach this compatibility
+    # path. Later legacy writers stored verified SHA objects and on some
+    # AN records, target labels instead of pages. Never accept those formats
+    # for newly prepared events. Retain the immutable historical inputs.
+    revision_corrections = {
+        # The complete recorded fingerprints match these explicit subsequent
+        # integration commits, rather than the earlier declared revision.
+        'an5-151-160-hearing-preserving-dhamma-20270102': 'ae91e07795558da973b2e097108d0461ea112e93',
+        'mn135-gondhla-namgyal-collation-20270102': '59e384cd15d2c6781c3cb10c1c0097043967ba7f',
+        'jhana-frozen-inventory-routing-complete-20270102': 'cf489cb706122f7653dcd66c0d4efb0417848892',
+        'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': '342c926d4410877f066c978c4024cefc06efdf3e',
+        'd4060-equanimity-faith-20270102': 'ce9282504c09aa417a9b5eb7fe98caa1445583a9',
+        'd4060-impermanence-similes-20270102': 'd16d12405be0e94941bd7eb26c070102d7bdaeb7',
+        'd4060-arthavistara-listening-20270102': 'ce4dbca48ad06e30d9cdc0fb99a1467990d8f6b4',
+        'd4060-nonretaliation-recollection-ocean-20270102': 'cec6bc0d17c3f6f3a9027f9f8a473cdf108c76e4',
+    }
+    # Four distinct concurrent-edit cases retain mixed snapshots. The original
+    # fingerprints exist at 70aa558f / 0d995a9e / fca77b33 respectively;
+    # the declared trees preserve their research text with only unrelated
+    # AN10.29 / DN16 / Jain comparison additions. See #129 issue comments
+    # for exact comparisons. The Arthavistara joy record includes four
+    # concurrent AN 5.211–220 additions at ab3ad0eb; prior hashes verified
+    # at 7139fe63, 8ff7dfd8, 9518d386 and 64ada45a. Keep all original hashes.
+    blob_corrections = {
+        'jh-mn102-d294-vinaya-carriers-20270102': {
+            'from-the-gross-to-the-subtle.html': 'f0f7ffd48f13fd3d9b06654a7bd889a66142e5f9',
+        },
+        'an5-161-170-resentment-correction-conditions-20270102': {
+            'one-path-many-perspectives.html': '861331edef8ae27f19490b44867ab5fc979ff9b3',
+            'assets/language/sv/one-path-many-perspectives.json': 'ac8f9b73b9a19574a65300bb0a4b441beb25c8d3',
+        },
+        'd4060-conduct-conflict-conceit-20270102': {
+            'ethical-purification-in-early-buddhism-research.html': 'c9fdaefe62da11b6e9683397b7fa8ef2fa9f9988',
+        },
+        'arthavistara-fragments-joy-20270102': {
+            'ethical-purification-in-early-buddhism-research.html': '26f81c2e5fa4825f083ca92d6f4a68828a6697e1',
+            'ethical-purification-in-early-buddhism.html': '56ac5578b95d2914d441789d6e9ecb6762f426be',
+            'assets/language/sv/ethical-purification-in-early-buddhism.json': 'd74d80824f92465ed1317a0d0dafa0dae90e170b',
+            'assets/language/sv/ethical-purification-in-early-buddhism-research.json': '4c09e8fbe8bcd03a5c63e778fba1c4394b16eb02',
+        },
+    }
+    original_blobs = r['blobs']
+    normalized_blobs = {p: v['sha'] if isinstance(v, dict) else v
+                        for p, v in original_blobs.items()}
+    normalized_blobs.update(blob_corrections.get(r['id'], {}))
+    revision = revision_corrections.get(r['id'], r['revision'])
+    page_labels = r['pages'] if 'pages' in r else r['targets']
+    provenance = {}
+    if normalized_blobs != original_blobs:
+        provenance['legacy_original_blobs'] = original_blobs
+    if revision != r['revision']:
+        provenance['legacy_original_revision'] = r['revision']
+    if r['id'] in revision_corrections:
+        scope_basis = ('Exact canonical checkpoint; all original blob hashes verified '
+                       'at the explicitly documented integration revision. Original '
+                       'declared revision retained separately.')
+    elif r['id'] in blob_corrections:
+        scope_basis = ('Exact canonical checkpoint; declared revision fingerprints '
+                       'verified after individually documented concurrent additions. '
+                       'Original historical fingerprints retained separately.')
+    else:
+        scope_basis = 'Exact canonical checkpoint and declared revision; all named blob fingerprints verified.'
     limits = (r.get('limits') or ('Original checkpoint did not supply a separate limits field. '
               'Retained as open; the recorded finding is not independently '
               're-reviewed by this technical compatibility repair.'))
@@ -251,13 +453,15 @@ def legacy_january2_checkpoint(r):
     # All local dependencies are the exact historical fingerprinted paths,
     # not asserted to be original-text sources. Retain any supplied HTTPS.
     return dict(r, status='open', original_status=r['status'],
+                revision=revision, blobs=normalized_blobs,
                 note=r['finding'], limits=limits,
-                legacy_scope_basis='Exact canonical checkpoint and declared revision; all named blob fingerprints verified.',
+                legacy_scope_basis=scope_basis,
                 legacy_source_labels=list(r['sources']),
-                legacy_page_labels=list(r['pages']),
+                legacy_page_labels=list(page_labels),
                 legacy_source_basis='Original HTTPS source locators and exact fingerprinted local publication dependencies; bibliographic labels separately retained.',
-                sources=sorted(r['blobs'])+[s for s in r['sources'] if s.startswith('https://')],
-                pages=[p for p in r['pages'] if p.split('#')[0].endswith('.html')])
+                sources=sorted(normalized_blobs)+[s for s in r['sources'] if s.startswith('https://')],
+                pages=[p for p in page_labels if p.split('#')[0].endswith('.html')],
+                **provenance)
 
 
 def events(raw,blobs):

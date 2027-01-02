@@ -1,0 +1,884 @@
+{
+  "schema": 1,
+  "study": "recognizing-the-true-dhamma",
+  "date": "2027-01-02",
+  "base": "5b490928c7ac511bb6a284419f2e8ef06d1e14bb",
+  "scope": "Supplementary lexical candidate census, not complete semantic or cross-corpus review.",
+  "source_repo": "DILA-edu/cbeta-normal-text",
+  "source_revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+  "search": "正法|真實法|真法|像法|像似法|相似法|似正法|法欲滅|法滅盡|法滅|正教; contiguous normal-text strings, source line bodies joined, no punctuation stripped",
+  "coverage": {
+    "numbered_groups": 391,
+    "juan": 17,
+    "candidate_groups": 23,
+    "occurrences": 46,
+    "files": [
+      {
+        "path": "T/T02/T02n0100/001.txt",
+        "sha": "37e2f975612ec1ff3e525538453f15ec4d65bba8"
+      },
+      {
+        "path": "T/T02/T02n0100/002.txt",
+        "sha": "5ad5af1b7f5e5a7e893de6702508c039fa98d493"
+      },
+      {
+        "path": "T/T02/T02n0100/003.txt",
+        "sha": "8831e8d2caf643b8c54bd757419a132a2d062ed8"
+      },
+      {
+        "path": "T/T02/T02n0100/004.txt",
+        "sha": "2275bc739d168db749012dfe45624dfce48ddfb7"
+      },
+      {
+        "path": "T/T02/T02n0100/005.txt",
+        "sha": "c1e5742b9d8ca3c18fac96e05107bc06ad828048"
+      },
+      {
+        "path": "T/T02/T02n0100/006.txt",
+        "sha": "e009e7b580eb365c325259e2c031a7a99da01587"
+      },
+      {
+        "path": "T/T02/T02n0100/007.txt",
+        "sha": "d2682cf1c5e5bff4867a6c7cfe02f43f57418a21"
+      },
+      {
+        "path": "T/T02/T02n0100/008.txt",
+        "sha": "ad2108882b2c75ab888237b45cce5df4b4ab9db4"
+      },
+      {
+        "path": "T/T02/T02n0100/009.txt",
+        "sha": "c9c2c5911994f46e12130448c7aa6757337ff0ff"
+      },
+      {
+        "path": "T/T02/T02n0100/010.txt",
+        "sha": "8934b1247b742df4924a6b70a7684b4e24a9f219"
+      },
+      {
+        "path": "T/T02/T02n0100/011.txt",
+        "sha": "baa55faa10e7e4e8ab1046570a0fc880df952128"
+      },
+      {
+        "path": "T/T02/T02n0100/012.txt",
+        "sha": "7171833f72183b36fd56cfff832ea9bc59143dd0"
+      },
+      {
+        "path": "T/T02/T02n0100/013.txt",
+        "sha": "e4a973fb0d97033f49d32fd8e81b24976c9e64d2"
+      },
+      {
+        "path": "T/T02/T02n0100/014.txt",
+        "sha": "84a71ab0b44df4c3d4aa3457cb06b4971ebd18e9"
+      },
+      {
+        "path": "T/T02/T02n0100/015.txt",
+        "sha": "597567aa48fa943688ba78282888928a823ebafc"
+      },
+      {
+        "path": "T/T02/T02n0100/016.txt",
+        "sha": "dc64afa60e6101a8ca7a6d91827ef47568d8c502"
+      },
+      {
+        "path": "T/T02/T02n0101/001.txt",
+        "sha": "d7ce3a58f4f3103e492fb4a2d5fe5326d28a3600"
+      }
+    ]
+  },
+  "relation_index": {
+    "repository": "suttacentral/sc-data",
+    "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "file": "relationship/parallels.json",
+    "sha": "9c9c617472d192aa068e6305de091888e1d240d4",
+    "limit": "Exact grouping leads only; larger new_parallels file not retrieved here."
+  },
+  "candidates": [
+    {
+      "id": "sa-2.13",
+      "path": "T/T02/T02n0100/001.txt",
+      "range": [
+        "T02n0100_p0377a14",
+        "T02n0100_p0377c03"
+      ],
+      "hits": [
+        {
+          "term": "真法",
+          "location": "T02n0100_p0377b11"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Former fire-sacrifice ascetic recognizes the way to liberation; narrative testimony, not a transmission criterion.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sa-2.13",
+            "sa1074"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.31",
+      "path": "T/T02/T02n0100/002.txt",
+      "range": [
+        "T02n0100_p0383a19",
+        "T02n0100_p0384a26"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0384a12"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Māra's daughters; right Dhamma as crossing, no independent authenticity criterion.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn4.25",
+            "lal21",
+            "sa-2.31",
+            "sa1092",
+            "~san-lo-mvu89"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.41",
+      "path": "T/T02/T02n0100/002.txt",
+      "range": [
+        "T02n0100_p0387a02",
+        "T02n0100_p0387a29"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0387a23"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Sakka honours ethically virtuous lay followers and liberated practitioners; not a claim that ethics alone exhausts the path.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn11.18",
+            "sa-2.41",
+            "sa1112",
+            "~sf27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.70",
+      "path": "T/T02/T02n0100/004.txt",
+      "range": [
+        "T02n0100_p0398c09",
+        "T02n0100_p0399a18"
+      ],
+      "hits": [
+        {
+          "term": "真法",
+          "location": "T02n0100_p0399a07"
+        }
+      ],
+      "disposition": "priority-compared",
+      "reason": "The four mountains and unavoidable loss; conduct of body, speech and mind, good deeds and heavenly destination. Compare SN 3.25:3.1–5.2 and SĀ 1147:305b20–c18.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn3.25",
+            "sa-2.70",
+            "sa1147"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.102",
+      "path": "T/T02/T02n0100/005.txt",
+      "range": [
+        "T02n0100_p0410b10",
+        "T02n0100_p0410c20"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0410b13"
+        }
+      ],
+      "disposition": "priority-compared",
+      "reason": "Newly awakened Buddha reflects in solitude: the single path removes distress and unskillful harmful action; the Dhamma referred to is the four establishments. Compare SĀ 1189, SĀ³ 4 and SN 47.43 (SN 47.18 close Pāli recurrence). Chinese 正法 cannot automatically be back-translated as saddhamma; the Pāli has ñāyassa adhigamāya.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn47.43",
+            "sa-2.102",
+            "sa-3.4",
+            "sa1189"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.110",
+      "path": "T/T02/T02n0100/006.txt",
+      "range": [
+        "T02n0100_p0413a27",
+        "T02n0100_p0414a17"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0413c11"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Subhadda and manifestations of the noble eightfold path; indexed SN 6.15/SĀ 1197. Earlier Mahāparinirvāṇa family work covers the criterion, but do not assume verbatim alignment.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn6.15",
+            "sa-2.110",
+            "sa1197"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.111",
+      "path": "T/T02/T02n0100/006.txt",
+      "range": [
+        "T02n0100_p0414a18",
+        "T02n0100_p0414c11"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0414c06"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0414c09"
+        }
+      ],
+      "disposition": "priority-compared",
+      "reason": "Pure teaching aims at understanding, independent knowing, practice and long-term benefit; motive includes preservation. Impure teaching seeks trust in oneself and material requisites. SĀ 1136 shares preservation; Pāli SN 16.3:6–8 shares distinction and practice/compassion without the explicit longevity clause. T121/SF74 remain follow-up.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn16.3",
+            "sa-2.111",
+            "sa1136",
+            "t121#t0544b12-#t0545a16",
+            "~sf74"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.115",
+      "path": "T/T02/T02n0100/006.txt",
+      "range": [
+        "T02n0100_p0415c18",
+        "T02n0100_p0416b07"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0416a21"
+        }
+      ],
+      "disposition": "priority-compared",
+      "reason": "Novices imitate the traits publicly esteemed by elders. Seclusion, contentment, effort, collectedness and destruction of influxes versus material success; SĀ² explicitly connects good incentives to Dhamma longevity. SĀ 1140:301b03–c05 and SN 16.8:2–4 and following share contrast and consequences, not the same preservation clause; do not omit meditative collectedness.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn16.8",
+            "sa-2.115",
+            "sa1140"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.121",
+      "path": "T/T02/T02n0100/006.txt",
+      "range": [
+        "T02n0100_p0419b14",
+        "T02n0100_p0419c28"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419b21"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419b25"
+        },
+        {
+          "term": "像法",
+          "location": "T02n0100_p0419b25"
+        },
+        {
+          "term": "像法",
+          "location": "T02n0100_p0419b25"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419b26"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419b28"
+        },
+        {
+          "term": "像法",
+          "location": "T02n0100_p0419c03"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419c04"
+        },
+        {
+          "term": "法滅",
+          "location": "T02n0100_p0419c05"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419c08"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419c16"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419c17"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0419c21"
+        }
+      ],
+      "disposition": "reused",
+      "reason": "Counterfeit true Dhamma, similar phrases, classification of offences; previous direct SN 16.13/SĀ 906/SĀ² 121 audit reused.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn16.13",
+            "sa-2.121",
+            "sa906"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.134",
+      "path": "T/T02/T02n0100/008.txt",
+      "range": [
+        "T02n0100_p0426b11",
+        "T02n0100_p0426b26"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0426b22"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Public-benefit works, merit, virtue and heavenly destination; related to ethical path, not separate authenticity test.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn1.47",
+            "sa-2.134",
+            "sa997"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.154",
+      "path": "T/T02/T02n0100/008.txt",
+      "range": [
+        "T02n0100_p0431c12",
+        "T02n0100_p0432b13"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0432a07"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0432a25"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0432b05"
+        }
+      ],
+      "disposition": "reused",
+      "reason": "Hearing, retention, investigation of meaning, practice, welfare for self and others; existing study SĀ² 154/AN 8.25–26/SĀ 929 directly reviewed and reused.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "an8.25",
+            "sa-2.154",
+            "sa929"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.164",
+      "path": "T/T02/T02n0100/009.txt",
+      "range": [
+        "T02n0100_p0435b21",
+        "T02n0100_p0435c04"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0435b29"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Verse on arahant abandoning evil for right Dhamma; not a detailed criterion.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn1.7",
+            "sa-2.164",
+            "sa579"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.182",
+      "path": "T/T02/T02n0100/009.txt",
+      "range": [
+        "T02n0100_p0439a23",
+        "T02n0100_p0439b11"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0439b04"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Virtue, wisdom, mindfulness, meditation, heedfulness and liberation; counterweight to ethics-only interpretation.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sa-2.182",
+            "~sn2.14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.196",
+      "path": "T/T02/T02n0100/010.txt",
+      "range": [
+        "T02n0100_p0444c29",
+        "T02n0100_p0445c08"
+      ],
+      "hits": [
+        {
+          "term": "真法",
+          "location": "T02n0100_p0445c06"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Vacchagotta compares remaining strong true Dhamma body to heartwood; does not establish a later metaphysical doctrine.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "mn72",
+            "sa-2.196",
+            "sa962",
+            "~up3.057"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.202",
+      "path": "T/T02/T02n0100/011.txt",
+      "range": [
+        "T02n0100_p0448b18",
+        "T02n0100_p0449a03"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0449a01"
+        }
+      ],
+      "disposition": "priority-compared-partial",
+      "reason": "Lay dialogue examines views as conditioned, impermanent and suffering and does not cling to one's own view. SĀ 968:248c18–249a28 and AN 10.93 (received Pāli) share argument; SĀ²'s concluding praise of flourishing right Dhamma is its own wording. SF132/SF80 remain related fragment leads.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "an10.93",
+            "sa-2.202",
+            "sa968",
+            "~sf132",
+            "~sf80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.228",
+      "path": "T/T02/T02n0100/012.txt",
+      "range": [
+        "T02n0100_p0457a29",
+        "T02n0100_p0457c28"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0457b19"
+        }
+      ],
+      "disposition": "priority-compared-partial",
+      "reason": "Invitation to correction extends to body, speech and mind in the Chinese; SN 8.7:1–3 mentions body and speech. SĀ² describes continuity of future disciples following and protecting right Dhamma; SĀ 1212:330a24–b12 describes the teacher and disciples. Other indexed witnesses not yet reviewed for this precise claim.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn8.7",
+            "ea32.5",
+            "ma121",
+            "sa-2.228",
+            "sa1212",
+            "t61",
+            "t62",
+            "t63",
+            "~sf16",
+            "~sf73"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.250",
+      "path": "T/T02/T02n0100/013.txt",
+      "range": [
+        "T02n0100_p0461c13",
+        "T02n0100_p0462a11"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0462a09"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Woodland practitioner, heedfulness and Nibbāna; verse establishing right Dhamma. Catalogue relation SN 8.1/SĀ 1215, no claim of alignment without reading.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn8.1",
+            "sa-2.250",
+            "sa1215"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.252",
+      "path": "T/T02/T02n0100/013.txt",
+      "range": [
+        "T02n0100_p0462a29",
+        "T02n0100_p0462b18"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0462b07"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0462b08"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Former wandering, hearing Dhamma, faith and three knowledges; narrative testimony.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn8.12",
+            "sa-2.252",
+            "sa1217"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.301",
+      "path": "T/T02/T02n0100/015.txt",
+      "range": [
+        "T02n0100_p0476c18",
+        "T02n0100_p0476c27"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0476c23"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0476c26"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Association with wise persons and consultation about right Dhamma; supporting means, not a complete criterion.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn2.21",
+            "sa-2.301",
+            "sa1302"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.325",
+      "path": "T/T02/T02n0100/015.txt",
+      "range": [
+        "T02n0100_p0482c08",
+        "T02n0100_p0483b03"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0100_p0483b01"
+        }
+      ],
+      "disposition": "related",
+      "reason": "Yakkha promises to demonstrate right Dhamma following going for refuge; not separate criterion.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn10.12",
+            "sa-2.325",
+            "sa1326",
+            "sa603",
+            "snp1.10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-2.328",
+      "path": "T/T02/T02n0100/015.txt",
+      "range": [
+        "T02n0100_p0483c17",
+        "T02n0100_p0485a23"
+      ],
+      "hits": [
+        {
+          "term": "真實法",
+          "location": "T02n0100_p0484b18"
+        },
+        {
+          "term": "真實法",
+          "location": "T02n0100_p0484b21"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0100_p0485a21"
+        }
+      ],
+      "disposition": "priority-compared-partial",
+      "reason": "Ethical qualification of Buddha across body, speech, mind; SĀ 1329:366a13–b29 shares ethical conduct and seclusion/meditation, and 366c12–367a14 links six senses and non-craving with release. Further Pāli Snp 1.9 and T198 review outstanding for this wording.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sa-2.328",
+            "sa1329"
+          ]
+        },
+        {
+          "parallels": [
+            "snp1.9",
+            "sa1329",
+            "sa-2.328",
+            "t198#t0183b17-#t0184b02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-3.4",
+      "path": "T/T02/T02n0101/001.txt",
+      "range": [
+        "T02n0101_p0494a17",
+        "T02n0101_p0494b19"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0101_p0494a21"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0101_p0494a21"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0101_p0494b05"
+        }
+      ],
+      "disposition": "priority-compared",
+      "reason": "Explicit question and answer: what is right Dhamma? Four establishments of mindfulness. Internal/external/both and chain to deathlessness; see SĀ² 102, SĀ 1189 and SN 47.43; old Chinese syntax and lack of an original Indic witness constrain back-translation.",
+      "relation_leads": [
+        {
+          "parallels": [
+            "sn47.43",
+            "sa-2.102",
+            "sa-3.4",
+            "sa1189"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sa-3.14",
+      "path": "T/T02/T02n0101/001.txt",
+      "range": [
+        "T02n0101_p0496c12",
+        "T02n0101_p0497a01"
+      ],
+      "hits": [
+        {
+          "term": "正法",
+          "location": "T02n0101_p0496c25"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0101_p0496c26"
+        },
+        {
+          "term": "正法",
+          "location": "T02n0101_p0496c28"
+        }
+      ],
+      "disposition": "lexical-only",
+      "reason": "Repeated 正法 inside an idiosyncratic formula; not the explicit identification in SĀ³ 4; do not silently regularize repetition or infer exact Indic wording.",
+      "relation_leads": []
+    }
+  ],
+  "comparison_sources": [
+    {
+      "id": "sa968",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/034.txt",
+      "sha": "83d46d94cc8b5e9fe452fe1b9bd05a2e3cbf70c9",
+      "range": [
+        "T02n0099_p0248c06",
+        "T02n0099_p0249a28"
+      ]
+    },
+    {
+      "id": "sa1136",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/041.txt",
+      "sha": "b6236066ede626baca515351bd3587aac25d426e",
+      "range": [
+        "T02n0099_p0299c06",
+        "T02n0099_p0300a21"
+      ]
+    },
+    {
+      "id": "sa1140",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/041.txt",
+      "sha": "b6236066ede626baca515351bd3587aac25d426e",
+      "range": [
+        "T02n0099_p0301a20",
+        "T02n0099_p0301c06"
+      ]
+    },
+    {
+      "id": "sa1147",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/042.txt",
+      "sha": "c45a8ba15ebce4849687697eaa225affc4d53635",
+      "range": [
+        "T02n0099_p0305b06",
+        "T02n0099_p0305c20"
+      ]
+    },
+    {
+      "id": "sa1189",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/044.txt",
+      "sha": "14a5628e3ab735ae3d1b1df6278705032e3d4249",
+      "range": [
+        "T02n0099_p0322a28",
+        "T02n0099_p0322c03"
+      ]
+    },
+    {
+      "id": "sa1212",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/045.txt",
+      "sha": "66c9f720090479e4ef75f3969615db7f8184fde6",
+      "range": [
+        "T02n0099_p0330a04",
+        "T02n0099_p0330c19"
+      ]
+    },
+    {
+      "id": "sa1329",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/050.txt",
+      "sha": "c5cb227d11a51ed1cc098de42bcf3c714f556dc0",
+      "range": [
+        "T02n0099_p0365c06",
+        "T02n0099_p0367b04"
+      ]
+    },
+    {
+      "id": "sn47.43",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn47/sn47.43_root-pli-ms.json",
+      "sha": "217ece218fd080780eed3345edfea6ce3c18c809"
+    },
+    {
+      "id": "sn47.18",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn47/sn47.18_root-pli-ms.json",
+      "sha": "8ef1d3623cd71ee492c0a33badea8d10b4d5e3ea"
+    },
+    {
+      "id": "sn16.3",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn16/sn16.3_root-pli-ms.json",
+      "sha": "54315638f20d16400f79fe5bd33893417cede69c"
+    },
+    {
+      "id": "sn16.8",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn16/sn16.8_root-pli-ms.json",
+      "sha": "7948cb6c44805cd056f17667113954eae9e6a2f8"
+    },
+    {
+      "id": "sn3.25",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn3/sn3.25_root-pli-ms.json",
+      "sha": "8645bbd98272ec4a770f2dca8eab5e65ced5175c"
+    },
+    {
+      "id": "sn8.7",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn8/sn8.7_root-pli-ms.json",
+      "sha": "0a4bcb3f6e059e92e4805a06d0a153862d340f62"
+    },
+    {
+      "id": "an10.93",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.93_root-pli-ms.json",
+      "sha": "0efb132f44dfe226753914424100307f7528de82"
+    }
+  ],
+  "limits": [
+    "Unmatched groups were not read in full merely because scanned; exact wording is translation-specific. No Indic equivalence inferred solely from 正法.",
+    "The parallel relation groups are leads, not proof of passage alignment or completed review.",
+    "T121, SF74; SĀ² 202 fragments SF132/SF80; SĀ² 228 additional listed witnesses; SĀ² 328 Snp 1.9 and T198 remain follow-up for newly identified emphases. No other Chinese collection census claimed.",
+    "No raw source bodies or local text index redistributed."
+  ]
+}
