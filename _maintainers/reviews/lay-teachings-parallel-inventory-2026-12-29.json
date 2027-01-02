@@ -13,18 +13,18 @@
     "resembling": 169
   },
   "status_counts": {
-    "exact-connected-passages-reviewed": 318,
+    "exact-connected-passages-reviewed": 327,
     "contrasting-connected-passage-reviewed": 11,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "abbreviated-connected-context-reviewed": 317,
-    "locator-mismatch-reviewed": 12,
-    "open": 280,
+    "abbreviated-connected-context-reviewed": 344,
+    "locator-mismatch-reviewed": 15,
     "reused-complete-ebs-review": 22,
-    "related-embedded-narrative-reviewed": 19,
-    "edition-range-reviewed": 16,
+    "related-embedded-narrative-reviewed": 24,
+    "edition-range-reviewed": 18,
     "fragment-body-reviewed": 9,
-    "related-verse-block-reviewed": 5
+    "related-verse-block-reviewed": 9,
+    "open": 230
   },
   "seed_ids": [
     "an10.46",
@@ -3376,6 +3376,211 @@
       ],
       "sht5": "Directly read SHT I425 pp.191–192, V1–6/R1–6 (§12.1–13.4), Āmrapālī meal, donor blessing/verse fragments and departure; SHT I587 pp.260–261, V1–5/R1–5 (§26.5–16), Pāpā Mallans receive teaching, Cunda invites and serves; compare DN16:2.19 and 4.14–19. SHT I588 p.261 §34.130–144, Mahāsudarśana's spouse and renunciation of attachment (compare DN17 ending). These catalogue transcriptions were not available to the original MPS edition; fragmentary material must not be reconstructed from Pāli. Only partial pages for I402 (p.182, metadata; following scan unavailable), I498 (p.218 Subhadra §§40.18–33), I618 (p.274, Ānanda, illness and impermanence §14.16–24; second page unavailable). SF245 Wal26.15 and 26.30 additionally reviewed. Several requested scans timed out; whole SHT-sutta5 entry remains open. SHT V1271 request was incorrectly addressed to volume VI; no result counted. No manuscript photographic collation.",
       "limits": "86 dispositions are bounded relations, not newly read complete discourse bodies. Eight residual anchored relations (five later Abhidharma-carrier entries and three Tibetan fragment/citation locators) remain open; the Gāndhārī article/plate and other whole-ID leads still open. Uvs27.30 Naka386 has lacunae; no restoration. No expert validation or comprehensive closure."
+    },
+    "thirty_eighth_pass_fragment_editions": {
+      "date": "2027-01-02",
+      "scope": "50 bounded dispositions, including all eight residual anchored relations; reuse verified EBS Tibetan, Sanskrit and Chinese reviews and recheck relevant Chinese and Pāli loci.",
+      "corpus": {
+        "archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+        "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "corpus_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+        "witnesses_sha256": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119",
+        "verified": "Both SQLite checksums matched manifest; direct original segments, Vinaya and surrounding contexts consulted."
+      },
+      "sc_data_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "primary_source_checksums": [
+        {
+          "id": "lal16",
+          "method": "matched",
+          "sha256": "5ea49da987a4e6ab5ae8949ccbbd3e665b964aaada61666430767d97ff9e111b",
+          "path": "html_text/san/sutta/lal/lal16.html"
+        },
+        {
+          "id": "san-lo-mvu94",
+          "method": "matched",
+          "sha256": "03959c31fdcc4e4767c2e3fc9fce91f3da80101dcc1fdc65e8ec9e8490883eaf",
+          "path": "html_text/san/vinaya/san-lo-mvu/san-lo-mvu94.html"
+        },
+        {
+          "id": "san-mu-kd17",
+          "method": "matched",
+          "sha256": "ce351fe0d2e79af55683b9d152f657573a3750b48df9b65a45253ef9e5b94ee6",
+          "path": "html_text/san/vinaya/san-mu-kd/san-mu-kd17.html"
+        },
+        {
+          "id": "ma204",
+          "method": "matched",
+          "sha256": "c02d74c5dd0d65bd647d050853317a75e503e3a7c76ad47d9813aa4cfe9fb2b0",
+          "path": "html_text/lzh/sutta/ma/ma204.html"
+        },
+        {
+          "id": "ea19.1",
+          "method": "matched",
+          "sha256": "d156bf6fe0f7aa2d415d53f21176e03b3cd2e4b8d72e81f86687f3df4a16df34",
+          "path": "html_text/lzh/sutta/ea/ea19/ea19.1.html"
+        },
+        {
+          "id": "ea38.4",
+          "method": "matched",
+          "sha256": "2aca2803d076fbb5194ca5cdcb3c60c828afa8e6eb4ffb77426b1d1527e700af",
+          "path": "html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        {
+          "id": "t713",
+          "method": "matched",
+          "sha256": "188d2593779f17bc3e528c68ccd982359776d6fa80eae8b71a8279dbd8689096",
+          "path": "html_text/lzh/sutta/lzh-ssnp/t713.html"
+        },
+        {
+          "id": "t714",
+          "method": "matched",
+          "sha256": "1991144b35de9697470e7fb3ea23cfb94928a5cc9a54ce7bab4e7bbdaf4687bb",
+          "path": "html_text/lzh/sutta/lzh-ssnp/t714.html"
+        },
+        {
+          "id": "t715",
+          "method": "matched",
+          "sha256": "95609afc0343e11e5103b5c1f2cde852b13e24b1a5cea79526ce6ea149a7b2f9",
+          "path": "html_text/lzh/sutta/lzh-ssnp/t715.html"
+        },
+        {
+          "id": "t88",
+          "method": "matched",
+          "sha256": "17ccd5be884486df1343ccc28e70eeb25f08d8564e706fd8a648ec6bd643a65e",
+          "path": "html_text/lzh/sutta/ma-ot/t88.html"
+        },
+        {
+          "id": "t89",
+          "method": "matched",
+          "sha256": "6c619d30545b24370d0e9378ba3c585fcd264ba3ffeb605eb794faa24687060f",
+          "path": "html_text/lzh/sutta/ma-ot/t89.html"
+        },
+        {
+          "id": "t87",
+          "method": "matched",
+          "sha256": "e36b38222e68ea4255b1585a3021d25cbb82266ad7db804e66cb76b74978d43a",
+          "path": "html_text/lzh/sutta/ma-ot/t87.html"
+        },
+        {
+          "id": "ma202",
+          "method": "matched",
+          "sha256": "4b21ec96360ce5e74163738e0d4049f078d979243e0f844c1f03285b6832c3bb",
+          "path": "html_text/lzh/sutta/ma/ma202.html"
+        },
+        {
+          "id": "sa861",
+          "method": "matched",
+          "sha256": "bae849ee4298e27504b46882732724dd7e346af384a760702d5fad4650855de8",
+          "path": "html_text/lzh/sutta/sa/sa801-900/sa861.html"
+        },
+        {
+          "id": "sa862",
+          "method": "matched",
+          "sha256": "bdefbba1a042838d19abd0c758532506d5f3c8d9472ddbb338fbe520dcbc2675",
+          "path": "html_text/lzh/sutta/sa/sa801-900/sa862.html"
+        },
+        {
+          "id": "sa863",
+          "method": "matched",
+          "sha256": "220d411cbb6cb90fafe434db3eb38212bc8e15389a3eea9946ae97cffb49f99b",
+          "path": "html_text/lzh/sutta/sa/sa801-900/sa863.html"
+        },
+        {
+          "id": "ea24.6",
+          "method": "matched",
+          "sha256": "b5af45815e3c9cce1920e8581ccd57f3bebd4861fb3dee0c7c0bfd439a1bb3d3",
+          "path": "html_text/lzh/sutta/ea/ea24/ea24.6.html"
+        },
+        {
+          "id": "ea42.7",
+          "method": "matched",
+          "sha256": "978b914964fa3bd5e5b0bab074cac872cf149dc6e4f3b840f3ea3df9b4b4a571",
+          "path": "html_text/lzh/sutta/ea/ea42/ea42.7.html"
+        },
+        {
+          "id": "ea28.5",
+          "method": "matched",
+          "sha256": "1be6e15f8d28f0e08d0c9493c51753714076f3a1b6823fa327b2ff442d0828db",
+          "path": "html_text/lzh/sutta/ea/ea28/ea28.5.html"
+        },
+        {
+          "id": "sa505",
+          "method": "matched",
+          "sha256": "42541d1b3dfed30f189a0a8c53864fc70eecb30a863483696e3f47af44895d17",
+          "path": "html_text/lzh/sutta/sa/sa501-600/sa505.html"
+        },
+        {
+          "id": "sa552",
+          "method": "matched",
+          "sha256": "4a435f004ef2c626925177fed43fed2b61066ea735a1393ccdcda399e3d8aa97",
+          "path": "html_text/lzh/sutta/sa/sa501-600/sa552.html"
+        },
+        {
+          "id": "sa1125",
+          "method": "matched",
+          "sha256": "58bc157e6001f753076cad569f46af46675e7a458ebb69805fbcd9e41c8a7a20",
+          "path": "html_text/lzh/sutta/sa/sa1101-1200/sa1125.html"
+        },
+        {
+          "id": "t1536",
+          "method": "additional pinned",
+          "sha256": "e901d25fc6e83e9a8650779844c6831a0d508925b51bacf99a986e9af799d2f7",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1536.xml"
+        },
+        {
+          "id": "t1537",
+          "method": "additional pinned",
+          "sha256": "78cb136d9fe675a2a91426c593b7dee44d0c6c84ebba0cb41414ef4d73f59321",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1537.xml"
+        }
+      ],
+      "cbeta_revision": "7a838f655fbcc8232caccf9c155857e658452779",
+      "prior_review_paths": [
+        "_maintainers/jhana/parallel-inventory-20261227/review-dn14-20270102.md",
+        "_maintainers/jhana/parallel-inventory-20261227/review-routing-and-ambastha-mahasihanada-20261231.md",
+        "_maintainers/jhana/parallel-inventory-20261227/review-routing-brahmajala-samannaphala-mahagovinda-20261231.md",
+        "_maintainers/satipatthana/vinaya-witness-review-20261228.md",
+        "study/uposatha/formulations.csv"
+      ],
+      "sht_printed_pages": [
+        {
+          "id": "498",
+          "volume": 1,
+          "page": 217,
+          "scan": 303,
+          "sha256": "bc7b77819e5341ea4e643597ebad8a26cbb465f8938e1233c9235fe0852d37a5",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0303/full/full/0/default.jpg",
+          "scope": "catalogue identifies S364 mixed Saṅgīti, Catuṣpariṣat, Mahāvadāna and MPS §§25.6–21, 28.45–29.8, 31.32–37, 40.18–33; p218 previously checked only Subhadra transcription."
+        },
+        {
+          "id": "618",
+          "volume": 1,
+          "page": 275,
+          "scan": 361,
+          "sha256": "f39c1ebd6cb14881c78c7d88a3e1a922b769c568f10c4cc62e464a751896c7c2",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0361/full/full/0/default.jpg",
+          "scope": "Continuation of p274: lines 2–5 on separation and self-refuge; b V1–5/R1–5 §§28.46–29.4 on service to Buddha and Saṅgha, golden cloth, luminous complexion, bathing river (corresponds to DN16:4.23–26). Fragmentary, not reconstruction."
+        },
+        {
+          "id": "2508",
+          "volume": 9,
+          "page": 223,
+          "scan": 239,
+          "sha256": "015c6f34be58f21e29ecefcf74b83ff54d79e12e45077ae0fb7b0f0b63b7e275",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0239/full/full/0/default.jpg",
+          "scope": "X1986 MPS 12.9–14.6 fragment, V a–d/R a–c with few surviving syllables, editorial suggested matches noted, not full donor narrative."
+        }
+      ],
+      "gandhari": {
+        "id": "GF20 / CKM 66",
+        "edition": "Mark Allon and Richard Salomon, 'Kharoṣṭhī Fragments of a Gāndhārī Version of the Mahāparinirvāṇasūtra', Buddhist Manuscripts in the Schøyen Collection I (2000), pp. 243–273.",
+        "result": "Author-upload listing confirms edition and plate legend, but full article and plates could not be accessed without sign-in. Earlier EBS six-part digital transcription already assessed; no new edition reading or photographic collation counted.",
+        "prior_paths": [
+          "_maintainers/viriya/pali-locus-review-completion-20261227.md",
+          "study/dhammavicaya/gandhari-register.json"
+        ]
+      },
+      "limits": "No new complete discourse totals. Later Abhidharma quotations are carriers, not independent evidence for early teaching. SHT Sūtra 5 remains open; other scans timed out. Gāndhārī full article/plate remains open; Sanskrit and other fragment and indirect-relation leads remain. No comprehensive closure or expert validation."
     }
   },
   "relations": [
@@ -4196,7 +4401,8 @@
           "an11.16#4.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 38: T1537 T26 493c07–19 is calming-factor exposition, not the eleven Dasama approaches. At 493c28–494b14 a related AN9.36-type seven-attainment aggregate contemplation and archer simile occur; no Dasama in those loci. Later scholastic carrier, not an independent early witness."
     },
     {
       "type": "full",
@@ -7335,7 +7541,8 @@
           "an6.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T1536 T26 433a02–b08 directly inspected: six recollections and explanatory gloss; generosity free of stinginess, divine recollection founded on one's confidence, virtue, learning, generosity and wisdom. No named Mahānāma at this locus. AN6.10:2–7 standard recollection and collectedness chain; no independent early-status inference from scholastic carrier."
     },
     {
       "type": "full",
@@ -7354,7 +7561,8 @@
           "an6.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T1537 T26 492c06–493b27: direct named Mahānāma quotation, recollection removes greed, hatred and delusion, upright mind, joy, calm, ease and collectedness. The subsequent stream-entry/ultimate nirvāṇa statement and explanatory context must not be retrojected into AN6.10, whose repeated chain at 2.7–7.11 ends in samādhi. Later transmission carrier only."
     },
     {
       "type": "full",
@@ -8013,7 +8221,8 @@
           "d1#kha63a"
         ]
       ],
-      "status": "open"
+      "status": "edition-range-reviewed",
+      "note": "Pass 38: Reuse prior directly reviewed D1 kha63b.2–86a.5, not bare catalogue anchor kha63a; teacher's gradual instruction at kha85b.2–86a.5 includes giving, ethical teaching, four truths, refuge. See _maintainers/jhana/parallel-inventory-20261227/review-routing-and-ambastha-mahasihanada-20261231.md. Bounded reuse, not new full review."
     },
     {
       "type": "full",
@@ -8032,7 +8241,8 @@
           "d1#nga258a"
         ]
       ],
-      "status": "open"
+      "status": "edition-range-reviewed",
+      "note": "Pass 38: Reuse D1 nga258a.6–285b.1, directly reviewed in _maintainers/jhana/parallel-inventory-20261227/review-routing-brahmajala-samannaphala-mahagovinda-20261231.md. King's confession and obstructed realization, four dhyānas in monastic instruction. Bounded reuse, not new whole witness."
     },
     {
       "type": "full",
@@ -8051,7 +8261,8 @@
           "d6#da191a"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 38: Prior direct D6 review found preceding meal at da191a; Ambaṣṭha narrative is da199a.6–221a.3, teacher's gradual teaching/refuge da220b.1–221a.3. See _maintainers/jhana/parallel-inventory-20261227/review-routing-and-ambastha-mahasihanada-20261231.md. Locator corrected without assuming jhāna for the lay recipient."
     },
     {
       "type": "full",
@@ -12630,7 +12841,8 @@
           "dn16#3.33.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T1536 T26 443a26–445b13 directly inspected: opening eight liberations list corresponds to DN16:3.33; explanatory expansions are scholastic, not evidence of early specific corpse or colour methods."
     },
     {
       "type": "full",
@@ -18529,7 +18741,8 @@
           "mn52#4.1-#14.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 38: As AN11.16 carrier relation: T1537 493c07–19 calming-factor exposition, not MN52:4–14. Related attainment/aggregate-contemplation passage at 493c28–494b14. Later carrier with offset and different arrangement; not a new whole witness."
     },
     {
       "type": "full",
@@ -21580,7 +21793,8 @@
           "dn21#2.6.11"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: DN21:2.6.10–14 identifies liberation through exhaustion of craving; SĀ505 T133b26–29, 133c07–14 Moggallāna recalls Sakka asking about exhaustion of craving. Explicit narrative reference, not identity of two discourse bodies."
     },
     {
       "type": "mentions",
@@ -21599,7 +21813,8 @@
           "dn21#2.6.11"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: SĀ552 T144c24–145a07 quotes the question to Sakka (DN21:2.6.11–12). The householder asks Mahākaccāna and is taught cessation of joy dependent upon six sense faculties, consciousness and objects. Bounded reference, distinct discourse context."
     },
     {
       "type": "mentions",
@@ -21618,7 +21833,8 @@
           "dn21#2.6.11"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: SN22.4:1.3–5 householder Hāliddikāni explicitly quotes Sakkapañha and the taṇhāsaṅkhayavimuttā formulation; compare DN21:2.6.11–12. Wording and context differ; not whole discourse parallel."
     },
     {
       "type": "mentions",
@@ -22948,7 +23164,8 @@
           "an10.29#6.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: AN10.29:6.1–5 and DN16:3.24–25 introduce eight mastery spheres and first perception of small external forms. Same formula, not a lay prescription or whole-discourse identity."
     },
     {
       "type": "resembling",
@@ -23081,7 +23298,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: AN3.70's three uposathas and ariya eightfold observance compared with AN8.42:1–8 eightfold observance and imitation of arahants, monk audience. Shared formula in distinct presentations."
     },
     {
       "type": "resembling",
@@ -23100,7 +23318,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: AN3.70 and AN8.43:1–8 address Visākhā; the latter specifically eightfold observance and heaven comparisons, without all three types and recollection framework of AN3.70."
     },
     {
       "type": "resembling",
@@ -23115,7 +23334,8 @@
           "ea24.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: EĀ24.6 T625a28–625c03 explicitly includes good men and women requesting eightfold observance from fourfold assembly, until next dawn; variation in confession, formula and calendar. Compare AN3.70; earlier Uposatha register UPO-C013 used, matching source directly checked."
     },
     {
       "type": "resembling",
@@ -23134,7 +23354,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T88 T912a18–b10 Dasaka and seven daughters-in-law, six observance days; household abstains from alcohol, disputes and wealth talk on observance day. AN3.70 different audience and three kinds, related eightfold observance; do not make festival-day prohibition everyday advice."
     },
     {
       "type": "resembling",
@@ -23153,7 +23374,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T89 T913a20–b27 monk instructs believing households to imitate arahants, includes avoiding having others kill and river simile. Related eightfold observance with textual differences; not a whole AN3.70 narrative."
     },
     {
       "type": "resembling",
@@ -23172,7 +23394,8 @@
           "an4.180"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: AN4.180 and DN16:4.7–11 four great standards: neither accept nor reject at once, compare with sutta and vinaya; DN16 has additional journey/narrative context."
     },
     {
       "type": "resembling",
@@ -23231,7 +23454,8 @@
           "an4.76"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: AN4.76 and DN16:6.3–5 last invitation to clarify doubts, Ānanda's confidence and Buddha's knowledge; AN4.76:6.2 affirms the least advanced is a stream-enterer. Different framing; not whole equivalent."
     },
     {
       "type": "resembling",
@@ -23250,7 +23474,8 @@
           "an5.213"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: AN5.213 list of five dangers of deficient virtue compared with DN16:1.19–2.3 householders' losses and benefits. Related list, different discourse context."
     },
     {
       "type": "resembling",
@@ -23367,7 +23592,8 @@
           "an8.120"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: AN8.120 and DN16:3.33 opening eight liberations formula. Bounded formula relation; not independent discourse witness."
     },
     {
       "type": "resembling",
@@ -23386,7 +23612,8 @@
           "an8.43"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: MĀ202 earlier verified Uposatha comparison, title/three kinds and noble observance; AN8.43 is narrower eightfold observance to Visākhā. Reuse earlier bounded record, not another full reading."
     },
     {
       "type": "resembling",
@@ -23405,7 +23632,8 @@
           "an8.43"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: SĀ861–863 actual three brief texts compare heavenly lifespans; AN8.43 gives heavenly lifespans in context of eightfold observance. No observance instructions in the three short SĀ texts themselves."
     },
     {
       "type": "resembling",
@@ -23424,7 +23652,8 @@
           "an8.43"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T87 T911a03–15 three types of observance, noble observance beyond competing forms, corresponding broadly to AN3.70; AN8.43 shares eightfold part but not all introductory narrative. Prior Uposatha context and direct Chinese opening rechecked."
     },
     {
       "type": "resembling",
@@ -23523,7 +23752,8 @@
           "an8.65#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: AN8.65:1.1–5 and DN16:3.24–25 first mastery sphere same formula (small exterior forms), bounded relation."
     },
     {
       "type": "resembling",
@@ -23542,7 +23772,8 @@
           "an8.65"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: AN8.65 eight mastery spheres; DN16:3.30–32 final colour spheres, 3.33 transitions to eight liberations; latter is not part of mastery list."
     },
     {
       "type": "resembling",
@@ -23712,7 +23943,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: Lalitavistara 16 SC7–12 and 14–49 (reuse EBS DN14 review of 2 Jan): earlier Ārāḍa and Bimbisāra episodes, not Brahmā petition to Vipaśyin in DN14:3.1–7. Later literary reception; no new whole review."
     },
     {
       "type": "resembling",
@@ -23750,7 +23982,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: MĀ204 T777a26–778c06 prior direct EBS DN14 review: Gotama chooses first pupils, middle path and four dhyānas, but no narrated Brahmā petition in this portion. Related context only."
     },
     {
       "type": "resembling",
@@ -23860,7 +24093,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 38: Mahāvastu 94 SC29–56, previous direct EBS DN14/MN85 review: choosing former teachers, Upaka and first disciples after invitation. Gotama not Vipaśyin; later expanded biography."
     },
     {
       "type": "resembling",
@@ -23875,7 +24109,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 38: Saṅghabhedavastu SC175–186 prior direct EBS DN14/MN85 review: Brahmā invitation, lotus, deathless gate and doubt, choice of teachers; Gotama not Vipaśyin."
     },
     {
       "type": "resembling",
@@ -23890,7 +24125,8 @@
           "san-mu-kd17#sc175-#sc189"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 38: Saṅghabhedavastu SC175–189 same prior direct EBS review, extended through first instruction. Overlapping locator with SC175–186; no additional independent witness."
     },
     {
       "type": "resembling",
@@ -23944,7 +24180,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: EĀ19.1 T593a24–b23 previous direct EBS DN14 review: profound Dhamma, Brahmā request, lotus and mountain image; Gotama rather than Vipaśyin. Reuse, not new complete text."
     },
     {
       "type": "resembling",
@@ -23959,7 +24196,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: EĀ38.4 T718a13–c16 previous direct EBS DN14 review: Gotama investigates dependent arising and cessation, ancient path and four duties, not Vipaśyin's whole story; no numbered dhyāna in locus."
     },
     {
       "type": "resembling",
@@ -24010,7 +24248,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 38: Mahāvastu 94 SC6–28 and SC29–56, reuse EBS DN14/MN85 direct review: refusal, invitation, Magadha, gate, teachers, first meeting. Whole-ID relation assessed only at connected narrative level; no whole-dual identity."
     },
     {
       "type": "resembling",
@@ -24275,7 +24514,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T713 T826b–827b EBS DN14 dossier previously reviewed: Gotama ancient-city narrative, conditioned links and four duties; no identity with Vipaśyin’s narrative."
     },
     {
       "type": "resembling",
@@ -24290,7 +24530,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T714 T827b27–828c24 prior EBS DN14 review: wise reflection, arising stops at consciousness, cessation extends to ignorance, ancient eightfold path; related narrative, no independent Vipaśyin witness."
     },
     {
       "type": "resembling",
@@ -24305,7 +24546,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T715 T829a08–830b05 previous EBS DN14 review: collected observation, consciousness/name-form reciprocal in arising; cessation continues to ignorance; ancient path. Not numbered dhyāna or whole Vipaśyin narrative."
     },
     {
       "type": "resembling",
@@ -24324,7 +24566,8 @@
           "dn16#1.19.1-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: DN16:1.19–2.3 and DN33:2.1.36–55 share lists of five dangers of deficient virtue and five ethical benefits. Household address versus collected list."
     },
     {
       "type": "resembling",
@@ -24460,7 +24703,8 @@
           "dn16#3.20.1-#3.21.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: EĀ42.7 T754c15–755a07 and DN16:3.20–21 eight assemblies formula; EĀ context not whole parinibbāna narrative."
     },
     {
       "type": "resembling",
@@ -24475,7 +24719,8 @@
           "dn16#3.24.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: DN33:3.1.142–146 and DN16:3.24–25 eight mastery opening and first mastery formula; bounded list comparison."
     },
     {
       "type": "resembling",
@@ -24490,7 +24735,8 @@
           "dn16#3.24.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: DN34:2.1.159–163 asks eight things to be directly known, opening eight mastery formula as DN16:3.24–25."
     },
     {
       "type": "resembling",
@@ -24509,7 +24755,8 @@
           "dn16#3.30.1-#3.33.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: T1536 T26 445b22–446a18 direct eight mastery spheres, dimensions and colours; compare DN16:3.30–32. DN16:3.33 transitions to eight liberations distinct from spheres. Later explanatory carrier."
     },
     {
       "type": "resembling",
@@ -24547,7 +24794,8 @@
           "dn16#4.1.1-#4.11.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: EĀ28.5 T652b14–653a18 four authoritative standards with additional categories (sūtra, vinaya, abhidharma, precepts); DN16:4.7–11 sutta/vinaya criteria; later terminology is not proof of chronological priority."
     },
     {
       "type": "resembling",
@@ -24618,7 +24866,8 @@
           "dn16#5.17.1"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 38: DN16:5.17.1–5 and DN17:1.1–2.3 opening dialogue about small Kusinārā; DN17 expands the Mahāsudassana episode. Bounded embedded narrative."
     },
     {
       "type": "resembling",
@@ -25280,7 +25529,8 @@
           "dn3#1.28.2-#1.28.8"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 38: DN3:1.28.2–11 and SN21.11:3.1–4 same four-line verse on lineage and accomplishment in knowledge and conduct; speaker/context differ."
     },
     {
       "type": "resembling",
@@ -25299,7 +25549,8 @@
           "dn3#1.28.2-#1.28.8"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 38: DN3:1.28.2–11 and SN6.11:2.1–4 same verse explicitly ascribed to Brahmā Sanaṅkumāra. No whole discourse identity."
     },
     {
       "type": "resembling",
@@ -25860,7 +26111,8 @@
           "mn44"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 38: Reuse prior direct D4094 ju8a.3–4 in _maintainers/satipatthana/vinaya-witness-review-20261228.md: wholesome unification, four mindfulness foundations as marks, four efforts as strength. MN44/MĀ210 comparison; MĀ210 extra four bases absent in quotation. Upāyikā later carrier, no new whole EBT witness."
     },
     {
       "type": "resembling",
@@ -25879,7 +26131,8 @@
           "mn53#25.3-#25.7"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 38: MN53:25.3–7 and SN21.11:3.1–4 same knowledge/conduct verse, distinct narrative; MN53 is instruction to Sakyans."
     },
     {
       "type": "resembling",
@@ -25898,7 +26151,8 @@
           "mn53#25.3-#25.7"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 38: MN53:25.3–7 and SN6.11:2.1–4 same verse ascribed to Sanaṅkumāra; context not duplicated."
     },
     {
       "type": "resembling",
@@ -25995,7 +26249,8 @@
           "sa1125"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 38: SN55.50:1.1–4 and SĀ1125 T298c05–08 same four stream-entry factors: association with good persons, hearing true Dhamma, appropriate reflection, practice in accordance with Dhamma. SĀ formulation specifies internal right reflection; standalone related list, not proof of a lay recipient."
     },
     {
       "type": "resembling",
