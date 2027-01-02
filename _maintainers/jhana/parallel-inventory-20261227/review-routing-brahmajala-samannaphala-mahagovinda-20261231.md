@@ -114,3 +114,7 @@ Each row below identifies an exact zero-based frozen pair and its scope. The cro
 ## Next action
 
 Publish only the seven new bounded original checks in Jhāna and actually related reader studies, with matched bilingual text and exact sources. Include the DN6/7 base-only context clarification as a scoped control if useful, not a new independent witness. Do not copy the 27 earlier reconciled or unresolved items again as new research. Revisit accessible printed editions and remaining prose groups, and retain every explicit gap. No finality or grade change.
+
+### Cross-study disposition update, #90 round 18 (2027-01-02)
+
+The later [Lay inventory](../../reviews/lay-teachings-parallel-inventory-2026-12-29.json) supersedes the older SF288 access gap above: Wille 2006 BLSF I p74 Or.15003/30 R/V a–e direct printed review, partial teacher-name and Magadha/Vaidehīputra/Vṛjis context, not a surviving assigned doctrine, training or outcome. SHT-sutta58 V1290a and VI1525 were separately assessed in printed editions; latter explicitly uncertain, neither preserves later gradual training. SF1 Bapat pp244–245 and plates remain source-unavailable; no surrogate transcription. See [parent IP-66–69](../../integrated-path/thematic-one-path-many-perspectives-20270102.md#round-18--shared-practice-imagery-and-ethical-foundations-2027-01-02), no new independent witness count.
