@@ -1694,3 +1694,7 @@ The 51 frozen-pair source routing from the previous checkpoint has been propagat
 ## DN 14 continuation — 2027-01-02
 
 59 DN14 catalogue routes: 46 direct or bounded review dispositions, 13 unresolved or mixed dispositions. DĀ1, SF36, T3 and Nagarasūtra comparisons; distinct recitation, biographical and passage witnesses; corrected SHT768 identification; incomplete editions explicitly recorded. [Original-source dossier](review-dn14-20270102.md). The crosswalk now routes 891/1219 pairs (328 unmapped); not a measure of source-review completion. Bilingual reader and dependent study updates; live deployment requires separate verification.
+
+## MN 86 / Thag 16.8 continuation — 2027-01-02
+
+51 MN86/Thag16.8 frozen catalogue rows (49 direct or bounded review dispositions, two mixed gaps); overlapping witnesses counted as relation rows, not independent sources. Catalogue correction T200.99/T202 chapter 45, separate narrative/verse/fragment relations, exact source locators and edition gaps. [Original-source dossier](review-mn86-thag16-8-20270102.md). The crosswalk now routes 942/1219 pairs (277 unmapped); not a measure of source-review completion. Bilingual reader and dependent study updates; live deployment requires separate verification.
