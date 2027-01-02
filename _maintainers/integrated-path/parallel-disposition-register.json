@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for sixteen explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for twenty-one explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -1762,20 +1762,320 @@
           "scope": "Nettippakaraṇa later mention, not independent early discourse witness; passage not read"
         }
       ]
+    },
+    {
+      "seeds": [
+        "mn77"
+      ],
+      "notes": "38 directed edges, full MĀ207 and 36 sectional directed records; section/alias consolidation documented. Only target loci, not whole discourses. Distinguish eight liberations, eight mastery domains and mind-made body from seven path groups (MN77:15–21).",
+      "endpoints": [
+        {
+          "id": "mn77",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-23, IP-99",
+          "scope": "Pāli 15–23 and 30 direct, not claim whole discourse"
+        },
+        {
+          "id": "ma207",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-23, IP-99",
+          "scope": "Complete prior original and T I 783a22–b22 rechecked; no seven-group or attainment catalogue; fifth recollection and influx-ending knowledge"
+        },
+        {
+          "id": "an1.439#1.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "AN1.439–446 received compact mastery domain series"
+        },
+        {
+          "id": "an1.447-454",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "Eight liberation series with explicit abbreviations"
+        },
+        {
+          "id": "an10.29#6.1",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "6–14 mastery domains; even beings with highest mastery subject to change, disenchantment and dispassion"
+        },
+        {
+          "id": "an8.119#1.1",
+          "relationship": "full section",
+          "status": "reviewed",
+          "evidence": "IP-99",
+          "scope": "Entire received AN8.119 mastery domains for direct knowledge of lust"
+        },
+        {
+          "id": "an8.120",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-99",
+          "scope": "Entire received AN8.120 liberations for direct knowledge of lust"
+        },
+        {
+          "id": "an8.65#1.1",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-99",
+          "scope": "Complete standalone mastery domains, shorter without similes"
+        },
+        {
+          "id": "an8.66",
+          "relationship": "full section",
+          "status": "reviewed",
+          "evidence": "IP-99",
+          "scope": "Complete standalone liberations"
+        },
+        {
+          "id": "dn10#2.23.1-#2.24.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "Mind-made body with three similes in developed wisdom context, not seven-group section"
+        },
+        {
+          "id": "dn15#35.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "Eight liberations"
+        },
+        {
+          "id": "dn16#3.24.1 / dn16#3.33.1",
+          "relationship": "full sections",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "3.24–33 mastery domains and eight liberations; not 3.50 seven-group teaching"
+        },
+        {
+          "id": "dn33#3.1.142 / dn33#3.1.168-#3.1.183",
+          "relationship": "resembling / full section",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "Mastery domains and liberations, enumerations"
+        },
+        {
+          "id": "dn34#2.1.159 / dn34#2.1.190-#2.1.206",
+          "relationship": "resembling / full section",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "Mastery domains to directly know; liberations to realize, distinct tasks"
+        },
+        {
+          "id": "mn137#25.1",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-99",
+          "scope": "25–27 eight directions compared to training an animal, eight liberations"
+        },
+        {
+          "id": "mil5.5.2#1.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-99 frozen metadata",
+          "scope": "Later Milindapañha mention; not direct early witness, passage not inspected"
+        },
+        {
+          "id": "ps3.2#16.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-99 frozen metadata",
+          "scope": "Later Paṭisambhidāmagga mention; not direct early witness, passage not inspected"
+        },
+        {
+          "id": "t1536.9#t0443a26-#t0445b13",
+          "relationship": "full section",
+          "status": "excluded",
+          "evidence": "IP-99 frozen metadata",
+          "scope": "T1536 Saṅgītiparyāya Abhidharma (not independent early discourse witness); catalogue full-section classification retained, passage not inspected"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn103"
+      ],
+      "notes": "No exact frozen body or sectional relation. Whole Pāli original reviewed IP-58.",
+      "endpoints": [
+        {
+          "id": "mn103",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-58",
+          "scope": "Seven groups as shared training; meaning/wording distinction and ethical correction"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.81",
+        "sn22.101"
+      ],
+      "notes": "2 + 16 directed exact relations. Sectional formula not full-discourse parallel; Tibetan Up2.069 known through MN2 comparison in IP-29 not direct SN22.101 edge.",
+      "endpoints": [
+        {
+          "id": "sn22.81",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-19, IP-100",
+          "scope": "Relevant Pāli clauses 4.6–5.12 and repeated self-view analysis, not whole text"
+        },
+        {
+          "id": "sa57",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-19",
+          "scope": "Complete Chinese original; explicitly seven groups in aggregate contemplation"
+        },
+        {
+          "id": "sn22.101",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-19, IP-29",
+          "scope": "Received 1–6; aggregate knowledge plus seven groups and three similes"
+        },
+        {
+          "id": "sa263",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-19, IP-29",
+          "scope": "Complete Chinese, adds liberation of sixty monks"
+        },
+        {
+          "id": "an7.71",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-100",
+          "scope": "Whole 1–6, same progression similes and seven groups, no aggregate opening"
+        },
+        {
+          "id": "iti102#2.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-29",
+          "scope": "Four truths as knowledge/seeing"
+        },
+        {
+          "id": "mn2#3.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-29",
+          "scope": "Seven means of abandonment and wise attention, not aggregate-only formula"
+        },
+        {
+          "id": "sn12.23#1.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-29",
+          "scope": "Aggregates' arising/disappearance opening"
+        },
+        {
+          "id": "sn56.25#1.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-29",
+          "scope": "Four truths opening"
+        },
+        {
+          "id": "kv2.2#27.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-100 frozen metadata",
+          "scope": "Later Kathāvatthu citation; passage not inspected"
+        },
+        {
+          "id": "kv2.3#16.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-100 frozen metadata",
+          "scope": "Later Kathāvatthu citation; passage not inspected"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an4.170"
+      ],
+      "notes": "4 directed exact relations. Reuse earlier complete Chinese source; received Pāli reread.",
+      "endpoints": [
+        {
+          "id": "an4.170",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-22, IP-101",
+          "scope": "Different paths in sequence or paired development, including agitation-settling"
+        },
+        {
+          "id": "sa560",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-22",
+          "scope": "Complete Chinese, latter two routes reversed in order"
+        },
+        {
+          "id": "ps2.1#1.1-#7.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-101 frozen metadata",
+          "scope": "Later Paṭisambhidāmagga mention; not independent early witness, passage not inspected"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn149"
+      ],
+      "notes": "4 directed exact relations plus previously identified D4094 quotation (not direct frozen edge, retained explicitly).",
+      "endpoints": [
+        {
+          "id": "mn149",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-06, IP-101",
+          "scope": "Pāli 9–11.13 conditional sense process, six groups fulfilment, four distinct task classes"
+        },
+        {
+          "id": "sa305",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-06",
+          "scope": "T II 87b14–c16 Chinese original review, name and form distinction"
+        },
+        {
+          "id": "d4094 ju 203b.1–205b.6",
+          "relationship": "related Upāyikā quotation (non-index handoff)",
+          "status": "bounded",
+          "evidence": "IP-06",
+          "scope": "Tibetan owner original relevant passage, name and form/future birth, not whole commentary"
+        },
+        {
+          "id": "kv20.5#9.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-101 frozen metadata",
+          "scope": "Later Kathāvatthu citation; passage not inspected"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 16,
+    "families": 21,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 100,
-      "bounded": 84,
+      "reviewed": 113,
+      "bounded": 101,
       "unavailable": 14,
-      "excluded": 30
+      "excluded": 37
     }
   },
   "next_scope": [
     "SHT690b exact Tripāṭhī pp75,96–97 and other accessible physical plates/edition apparatus (bounded group disposition is not full collation); Eimer critical Tibetan edition exact pp260–301 not yet obtained",
-    "Remaining path-group and gradual-training families (MN77/MĀ207 and sectional spokes; MN103; SN45.8; SN22.81/101; AN4.170; MN149) and owner register reconciliation.",
+    "Remaining path-group and gradual-training families, including SN45.8/related exact targets, DN16 seven-group locus and recension-specific Sanskrit/Tibetan/Chinese inventory, MN107/MN70 and related source registers.",
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps"
   ]
 }

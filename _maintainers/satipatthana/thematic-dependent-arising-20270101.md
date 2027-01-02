@@ -119,3 +119,7 @@ Gilgit Pravrajyāvastu fol44v–46r and Nagaropamasūtra I.5–40 strengthen the
 
 ### #90 cross-study checkpoint 26
 SN46.51/SĀ715 differentiates nourishment of awakening factors; the Chinese text specifies the four establishments, right efforts and dhyānas, unlike the more general Pāli clauses. SN46.53/SĀ714 conditions cultivation on whether the mind is sluggish or excited; mindfulness useful throughout. This supports a conditional process, not identity of satipaṭṭhāna with every factor or an invariant sequence. SN46.52/SĀ713 preserves differing pairs and includes four establishments in Chinese other-sect account. See #90 IP-96 (EBS SN46 owner register).
+
+
+### #90 cross-study checkpoint 27
+SN22.101/SĀ263 connect knowledge of aggregate arising/disappearance with cultivation of the seven groups; AN7.71 closely resembles its cultivation argument (same similes) but does not have the aggregate-knowledge opening. MN149:9–11 expressly distinguishes full understanding of aggregates, abandoning ignorance and becoming-craving, cultivating calm/insight, and realizing knowledge/release; this prevents treating all contemplative tasks as identical. MN77:15–21 explicit seven-group catalogue is absent from MĀ207; subsequent attainment section parallels do not fill that absence. See #90 IP-99–101.
