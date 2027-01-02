@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "status": "interim-series-audit-open",
+  "scope": "Series supplement, not a final exhaustive review. Counts are relation-pairs, not distinct manuscripts. Earlier chapter-specific apparatus and extra-catalogue gaps require separate consolidation.",
+  "base": "24400a8cdb37af7e805f31ac74a8c3aca4ce6096",
+  "summary": {
+    "raw_catalogue_pairs": 1643,
+    "out_of_scope": 959,
+    "bounded_candidate_universe": 684,
+    "flagged_before": 38,
+    "flagged_after": 32,
+    "additional_dispositions": 6
+  },
+  "direct_originals": [
+    {
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/lzh-ssnp/t757.html",
+      "blob": "7e083e16bde58212dfade28c3ff7f2822d63be0c",
+      "locus": "T XVII598a04–599c17"
+    },
+    {
+      "repository": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn36_root-pli-ms.json",
+      "blob": "c3604fb5e4f72c01afc6c468546d4f04b971d740",
+      "locus": "§§30–44"
+    },
+    {
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/vinaya/san-lo-mvu/san-lo-mvu47.html",
+      "blob": "2d9213f10df8d1f0861b1710fcf16a8e44714f53",
+      "locus": "SC13–15; Senart II129–133"
+    },
+    {
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/vinaya/san-mu-kd/san-mu-kd17.html",
+      "blob": "7957e5f51940f5e53aa4b23115e6fab6349846fb",
+      "locus": "SC134–156; Gnoli I100–119"
+    },
+    {
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/sutta/divy/divy27.html",
+      "blob": "547f38d0f1d96920b977b1a6ef0b9ef82811d5a1",
+      "locus": "Vaidya249.031–250.020"
+    },
+    {
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/sutta/lal/lal17.html",
+      "blob": "2d6acd75cf3c324c817c088c1611cfceb92ca69f",
+      "locus": "SC16–23,44–47"
+    }
+  ],
+  "supplemental_relations": {
+    "divy27": [
+      "series-bounded-literary-comparator",
+      "Divyāvadāna 27, Vaidya 249.031–250.020: Upagupta shows Aśoka the sites of first dhyāna with unmoving shade before renunciation, unsuccessful six-year austerity, food and approach to the tree. Pilgrimage narrative; neither a complete awakening chronology nor another destination list."
+    ],
+    "lal17a": [
+      "series-bounded-literary-comparator",
+      "Lalitavistara 17, SC16–23,44–47, Vaidya 182–188: the austerity is framed as demonstration for other ascetics and beings; SC18 attributes fourth dhyāna to breathless practice, SC47 invokes maturation in three vehicles. Literary expansion is not a prescription or a full awakening narrative."
+    ],
+    "mn36": [
+      "series-final-direct-connected-other-narrative",
+      "MN36 §§30–44: failed austerity; recalled first jhāna while father was working (§31); nourishment, four jhānas, prior lives first watch, divine eye/death and rebirth second, ending influxes third and explicit truth/influx knowledge. T757 599a15–18 instead situates the prior jhāna after renunciation; 599b19–c17 reverses the order of the first two knowledges and does not enumerate the four truths in the final watch."
+    ],
+    "san-lo-mvu47": [
+      "series-final-direct-connected-other-narrative",
+      "Mahāvastu 47 SC13–15, Senart II129–133: prior first dhyāna before renunciation, nourishment, four dhyānas, divine eye before recollection of former lives, last awakening in a single mind moment. Part of first knowledge introduction is missing; the bad/good conduct formula is not complete in all respects. Order agrees with T757 599b19–c17 against MN36 §§38–44; not a destination enumeration."
+    ],
+    "san-mu-kd17#sc134-#sc156": [
+      "series-final-direct-connected-other-narrative",
+      "Saṅghabhedavastu SC134–156, Gnoli I100–119: SC135 one-leaf gap, SC138–143 austerity, father’s tree and nourishment, SC152 three unskillful then three skillful thoughts, SC154 maitrī/sound thorn, SC155–156 six knowledges with divine hearing first watch, mind-reading/former lives/divine eye middle and knowledge of influx-ending/truths afterward. Expanded sequence differs from T757 and MN36; no second destination list."
+    ],
+    "sht-sutta28": [
+      "series-reused-printed-edition-other-narrative",
+      "Prior EBS chapter 17 original printed checks, SHT III931 pp186–187 (931a dry wood and return to sustenance; 931b stūpas) and 997 pp258–259 (A welfare/approach/confidence; B separate Bodharājakumāra opening). No surviving divine-eye / three-knowledge sequence established; plates not inspected. Reused, not a fresh reading."
+    ]
+  },
+  "bibliographic_checks": {
+    "sf23": "BZA comparative catalogue associates Enomoto 1997:95 with SĀ/SĀ² 90 (sacrifice) and 95* with SĀ/SĀ² 91 (householder welfare). Distinguish the catalogued starred locator from an established same physical fragment. No direct Enomoto Sanskrit text obtained; no new reading claimed. https://bza.dila.edu.tw/bzaComCatWebOrig.html",
+    "sf91": "Hartmann & Wille 1997 p163 identifies Stein Ch.VII,001 D leaf [117], Daśabalasūtra, as part of Dunhuang MS 3510, the same manuscript as SF96 (different leaves). Catalogue reports difference from edited DbSū I. Public 1911 JRAS scan identified, current image/page access failed; original pp1063–64 still not directly read. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=36",
+    "sf96": "Hartmann & Wille 1997 p171 identifies Pelliot Sanskrit Rouge 14.7 fol119, Daśabalasūtra through verso 2, as another leaf of Dunhuang MS 3510 (SF91); verso 2–6 is Nagaropamasūtra, not the ten powers. Original Lévi 1910 pp443–44 still not read; AIBL confirms the relevant Journal asiatique issue is absent from Gallica. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=44",
+    "sf97": "AIBL's Journal asiatique digitization inventory confirms the 1925 vol206 part1 issue (Lévi Notes Indiennes pp27–30) absent from Gallica. Original remains not retrieved; selected apparatus citations in SHT X4193 not a substitute. https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/"
+  },
+  "access_notes": [
+    "La Vallée Poussin 1911 article: Cambridge DOI 10.1017/S0035869X00042350 provides extract/access prompt; public scan located at https://en.wikisource.org/wiki/File:Journal_of_the_Royal_Asiatic_Society_of_Great_Britain_and_Ireland_1911.djvu but individual printed pages not directly accessible in current session. Do not mark the edition intrinsically inaccessible.",
+    "AIBL issue inventory confirms absence on Gallica, not proof of unavailability everywhere.",
+    "SHT I 769 printed text: Anālayo 2011 p170 n134 gives Waldschmidt 1952 p48, join X3920. SBB volume PPN1879627078 located, page image unavailable to current tool; no original I769 reading claimed."
+  ],
+  "remaining_flagged_relations": [
+    {
+      "relation": [
+        "full",
+        "dn33",
+        "sht-sutta10"
+      ],
+      "audit_status": "chapter-11-open-uncertain-fragment-assignment"
+    },
+    {
+      "relation": [
+        "full",
+        "lzh-mu-kd15",
+        "pli-tv-kd16"
+      ],
+      "audit_status": "chapter-18-open-catalogue-no-identified-chinese-edition"
+    },
+    {
+      "relation": [
+        "resembling",
+        "an4.40",
+        "sf23"
+      ],
+      "audit_status": "chapter-08-open-original-not-retrieved",
+      "series_bibliographic_note": "BZA comparative catalogue associates Enomoto 1997:95 with SĀ/SĀ² 90 (sacrifice) and 95* with SĀ/SĀ² 91 (householder welfare). Distinguish the catalogued starred locator from an established same physical fragment. No direct Enomoto Sanskrit text obtained; no new reading claimed. https://bza.dila.edu.tw/bzaComCatWebOrig.html"
+    },
+    {
+      "relation": [
+        "resembling",
+        "an8.54",
+        "sf23"
+      ],
+      "audit_status": "chapter-01-open-original-not-retrieved",
+      "series_bibliographic_note": "BZA comparative catalogue associates Enomoto 1997:95 with SĀ/SĀ² 90 (sacrifice) and 95* with SĀ/SĀ² 91 (householder welfare). Distinguish the catalogued starred locator from an established same physical fragment. No direct Enomoto Sanskrit text obtained; no new reading claimed. https://bza.dila.edu.tw/bzaComCatWebOrig.html"
+    },
+    {
+      "relation": [
+        "resembling",
+        "dn33",
+        "sf149"
+      ],
+      "audit_status": "chapter-11-bounded-original-open-print-apparatus"
+    },
+    {
+      "relation": [
+        "resembling",
+        "dn33",
+        "sf176"
+      ],
+      "audit_status": "chapter-11-scope-checked-metadata-only"
+    },
+    {
+      "relation": [
+        "resembling",
+        "dn33",
+        "sf253"
+      ],
+      "audit_status": "chapter-11-bounded-original-open-print-apparatus"
+    },
+    {
+      "relation": [
+        "resembling",
+        "dn33",
+        "sf62"
+      ],
+      "audit_status": "chapter-11-open-original-not-retrieved"
+    },
+    {
+      "relation": [
+        "resembling",
+        "dn33",
+        "sht-sutta22"
+      ],
+      "audit_status": "chapter-11-open-uncertain-fragment-assignment"
+    },
+    {
+      "relation": [
+        "resembling",
+        "ea24.5",
+        "sht-sutta60"
+      ],
+      "audit_status": "chapter-18-bounded-original-open-print-apparatus"
+    },
+    {
+      "relation": [
+        "resembling",
+        "ma133",
+        "sf109"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "ma133",
+        "sf281"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "ma133",
+        "sf97"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "AIBL's Journal asiatique digitization inventory confirms the 1925 vol206 part1 issue (Lévi Notes Indiennes pp27–30) absent from Gallica. Original remains not retrieved; selected apparatus citations in SHT X4193 not a substitute. https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/"
+    },
+    {
+      "relation": [
+        "resembling",
+        "ma171",
+        "up5.003"
+      ],
+      "audit_status": "chapter-07-bounded-original-open-independent-edition"
+    },
+    {
+      "relation": [
+        "resembling",
+        "ma210",
+        "up1.005"
+      ],
+      "audit_status": "chapter-16-bounded-original-open-independent-edition"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn12",
+        "sf142"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn12",
+        "sf60"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn12",
+        "sf91"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "Hartmann & Wille 1997 p163 identifies Stein Ch.VII,001 D leaf [117], Daśabalasūtra, as part of Dunhuang MS 3510, the same manuscript as SF96 (different leaves). Catalogue reports difference from edited DbSū I. Public 1911 JRAS scan identified, current image/page access failed; original pp1063–64 still not directly read. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=36"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn12",
+        "sf96"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "Hartmann & Wille 1997 p171 identifies Pelliot Sanskrit Rouge 14.7 fol119, Daśabalasūtra through verso 2, as another leaf of Dunhuang MS 3510 (SF91); verso 2–6 is Nagaropamasūtra, not the ten powers. Original Lévi 1910 pp443–44 still not read; AIBL confirms the relevant Journal asiatique issue is absent from Gallica. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=44"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn136",
+        "up5.003"
+      ],
+      "audit_status": "chapter-07-bounded-original-open-independent-edition"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn44",
+        "up1.005"
+      ],
+      "audit_status": "chapter-16-bounded-original-open-independent-edition"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn56",
+        "sf109"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn56",
+        "sf281"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn56",
+        "sf97"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "AIBL's Journal asiatique digitization inventory confirms the 1925 vol206 part1 issue (Lévi Notes Indiennes pp27–30) absent from Gallica. Original remains not retrieved; selected apparatus citations in SHT X4193 not a substitute. https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn60",
+        "sf44"
+      ],
+      "audit_status": "chapter-15-bounded-quotation-open-original-edition"
+    },
+    {
+      "relation": [
+        "resembling",
+        "mn95",
+        "sf49"
+      ],
+      "audit_status": "chapter-15-open-uncertain-original-not-retrieved"
+    },
+    {
+      "relation": [
+        "resembling",
+        "sf142",
+        "t757#t0591c16-#t0597c25"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "sf260",
+        "sn56.11"
+      ],
+      "audit_status": "chapter-18-bounded-digital-open-print-apparatus"
+    },
+    {
+      "relation": [
+        "resembling",
+        "sf260",
+        "t109"
+      ],
+      "audit_status": "chapter-18-bounded-digital-open-print-apparatus"
+    },
+    {
+      "relation": [
+        "resembling",
+        "sf60",
+        "t757#t0591c16-#t0597c25"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located"
+    },
+    {
+      "relation": [
+        "resembling",
+        "sf91",
+        "t757#t0591c16-#t0597c25"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "Hartmann & Wille 1997 p163 identifies Stein Ch.VII,001 D leaf [117], Daśabalasūtra, as part of Dunhuang MS 3510, the same manuscript as SF96 (different leaves). Catalogue reports difference from edited DbSū I. Public 1911 JRAS scan identified, current image/page access failed; original pp1063–64 still not directly read. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=36"
+    },
+    {
+      "relation": [
+        "resembling",
+        "sf96",
+        "t757#t0591c16-#t0597c25"
+      ],
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "series_bibliographic_note": "Hartmann & Wille 1997 p171 identifies Pelliot Sanskrit Rouge 14.7 fol119, Daśabalasūtra through verso 2, as another leaf of Dunhuang MS 3510 (SF91); verso 2–6 is Nagaropamasūtra, not the ten powers. Original Lévi 1910 pp443–44 still not read; AIBL confirms the relevant Journal asiatique issue is absent from Gallica. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=44"
+    }
+  ],
+  "remaining_gates": [
+    "Consolidate chapter-specific additional witnesses and independent editions outside these rows.",
+    "Final editorial review of all chapters and bilingual consistency; dependent checks.",
+    "Run builder and repository checks; verify live deployment of both languages."
+  ]
+}
