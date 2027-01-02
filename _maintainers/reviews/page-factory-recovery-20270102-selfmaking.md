@@ -1,0 +1,4 @@
+# Factory recovery — 2027-01-02, self-making study preparation
+
+At 8695b792f7ec024e0b626d0eb2fccd398987ae1f, factory plan blocked the created MN 2 and MN 9 requests. Compared the immutable creation inputs against their exact receipts/revisions: MN 2 de58b3111980b3818d001bdb90338bae9e8e6c7e; MN 9 383adb8e3e9a9e5a83d313e1f6b8372e8e060aef. The only differing input blobs were each connections fragment and Swedish draft map, adding a Dhamma Knowledge Map link for āsava. Both canonical articles already contain the exact English label and destination and their current canonical Swedish dictionaries contain the exact Swedish translation. Restored only those four immutable creation inputs. Canonical articles, active locale dictionaries, receipt registries, illustrations, and approval/verification guards unchanged. This restores factory ownership without removing the editorial updates.
+Factory plan verified locally: 43 preserved, 4 drafts, 1 ready, 0 blocked, no errors.
