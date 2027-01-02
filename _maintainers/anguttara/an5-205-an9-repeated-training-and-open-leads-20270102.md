@@ -34,3 +34,8 @@ EBS study/dhammavicaya/remaining-sht-scope.json contains 15 Saṅgīti SHT10 ent
 ## Propagation
 
 Updated AN register, public AN study in English and Swedish, One Path Many Perspectives canonical shared-qualities fragment and Swedish reader plus deployed page, Satipaṭṭhāna, Vīriya, Sammāvāyāma and Ethical Purification. No new separate Vinaya result. No publication or full local QA claim before checks.
+
+
+## Integrated-path follow-up IP-163
+
+All sixteen received AN9.63–92 units rechecked directly at the frozen Bilara pin, and all three frozen sc-data relation rows (465/466/875) for AN5.205/206 and AN9.63–92 assigned in the integrated-path witness register. AN9.66:1.3–2.1 is an explicit aggregate-to-satipaṭṭhāna link; 9.76 and 9.86 ordinal members of the range instructions apply right efforts and bases for the same purpose. Retain distinction between the aggregates and aggregates subject to grasping (SN22.48/SĀ55 and MN28/MĀ30); no expanded editions or loss of the differentiated practice definitions. See [IP-163](/one-path-many-perspectives.html#an9-aggregates-shared-training-round65).
