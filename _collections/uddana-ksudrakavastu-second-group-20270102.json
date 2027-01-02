@@ -1,24 +1,15 @@
 {
   "date": "2027-01-02",
-  "status": "Chinese second local group reviewed in full; Tibetan rule blocks and selected narrative controls directly reviewed; full Tibetan narrative, Peking and other recension controls pending",
+  "status": "Entire second local group substantively read in Derge and Chinese; Pāli named rule and mnemonic controls directly read; Peking text/print and other recensions pending",
   "prior_record": "_collections/uddana-ksudrakavastu-opening-20270102.json",
   "scope": {
     "derge": "D 6 tha 8a7–31a4, source lines 110–475, marker 10:110:127",
     "chinese": "T 1451, T XXIV 209b4–217b19, next marker 217b20",
     "reviewed_derge_ranges": [
-      "110–178 (8a7–12b3)",
-      "260–284 (17b5–19a5)",
-      "300–326 (20a5–21b7)",
-      "375–392 (25a–26a1)",
-      "459–475 (30a4–31a4)"
+      "110–475 (D 6 tha 8a7–31a4; entire second local group and next marker onset)"
     ],
-    "not_yet_read_derge_ranges": [
-      "179–259",
-      "285–299",
-      "327–374",
-      "393–458"
-    ],
-    "note": "Ranges include folio labels and context; 156 source lines in these five ranges (including 475 ending/next-marker line). No claim to full prose collation or print collation."
+    "not_yet_read_derge_ranges": [],
+    "note": "366 source lines inclusive, including folio label lines, preceding/next marker neighbours and the next marker onset. All prose of this group read over two rounds; this is a substantive alignment, not a word-by-word diplomatic collation."
   },
   "sources": [
     {
@@ -31,6 +22,15 @@
       "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1451.xml",
       "git_blob": "c4688ffb0b72190b31295305760380b864997d67",
       "range": "209b4–217b19; consulted electronic transcription, not manuscript/print"
+    },
+    {
+      "edition": "Theravāda Pāli Khandhaka 15 (Khuddakavatthu), Bilara root",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "git_blob": "bced814870ab8a0a29f7badc440dd11b0f7808e4",
+      "ranges": [
+        "5.2.1–12; 7.1.1–5; 8.1.1–8.2.27; 9.1.1–9.5.28; 27.1.1–27.6.10; 37.1.10–37.1.38 and 37.1.125–131"
+      ],
+      "note": "source pin from existing EBS register; selected sections actually read, not whole Kd15."
     }
   ],
   "mnemonic": {
@@ -66,28 +66,34 @@
       "result": "Illness/thirst after ghee; successive allowances for holding in mouth, chewing, swallowing. Both list āmalaka, harītakī, vibhītaka, pippalī and pepper; permitted at permitted or unpermitted times, sick or well. Historical received rule, not medical guidance."
     },
     {
-      "unit": "Fire-born (Me skyes/火生), prediction and context",
-      "d": "12a3–12b3 (opening only)",
-      "c": "210c7–212b6 (210c7 explicit continuation heading)",
-      "result": "Opening prediction and rival ascetic's concern align; Chinese includes extended praise, emitted rays, verses and other narrative expansions. Remaining D passage pending."
+      "unit": "Fire-born (Me skyes/火生), prophecy, rival ascetic and death of mother",
+      "d": "12a3–13b5 (lines 170–196)",
+      "c": "210c7–211b2",
+      "result": "Both retain same narrative sequence and the semantic reinterpretation of brightening the family as literal burning; neither version alone establishes a historical incident."
+    },
+    {
+      "unit": "Praise, emitted rays, verses, assemblies and procession",
+      "d": "13b5–17b4 (196–259)",
+      "c": "211b2–212c7",
+      "result": "Received praise contains the six pāramitās in both (D 14a1; C 211b7–8), compassionate surveys, supernatural rays, short exhortation verses, three distinct types of awakening prediction and an escort of disciples. D names four ray colours, C five; D spells out extensive hells and heavens, C compresses; D four characteristics sequence impermanence, suffering, emptiness, nonself, C suffering, emptiness, impermanence, nonself. Both retain an 18-benefit list, but item divisions differ (e.g. D separately lion, tiger and leopard, C groups wild animals; C separates Dhamma and food benefits, D combines material/Dhamma enjoyment). Not a separate Four Noble Truths list."
     },
     {
       "unit": "Fire-born, rescue and conversion list",
-      "d": "17b5–19a5",
-      "c": "212b7–213a19 (selected direct alignment rescue and aftermath)",
+      "d": "17b4–19a5 (259–284); continuing uncle episode 19a6–20a4 (285–299)",
+      "c": "212c7–213b (rescue, adoption, conversion and uncle)",
       "result": "Birth from lotus, Jīvaka, Bimbisāra, naming, audience outcomes. D 18b4–6 and C 213a10–14 include four fruits, warmth/summit/patience categories and aspirations for śrāvaka, pratyekabuddha and unsurpassed awakening. Shared received recensional narrative, not independent proof of earliest teaching or a date."
     },
     {
       "unit": "Return, monastery and bowl",
-      "d": "20a5–21b4",
+      "d": "19a6–21b4 (285–323)",
       "c": "213a16–213c27",
       "result": "Father/king handover and later monastery, precious sandalwood bowl offered for miraculous retrieval, Daśabala Kāśyapa extends arm, public display prohibited, bowl-material restrictions. Four precious bowls not accepted or retained: gold, silver, vaidūrya, crystal. Four more not newly accepted, already-held vessels may serve for medicine: brass, copper, bell-metal/white copper (material correspondence need lexical check), wood. Iron and earthenware permitted. D mnemonic indexes exactly this embedded rule rather than naming person. Narrative continues after rule."
     },
     {
       "unit": "Tax/bell, wealth and royal conflict",
-      "d": "21b4–7; 25a1–4 (selected)",
+      "d": "21b4–24b7 (323–374)",
       "c": "213c28–215b23",
-      "result": "Both contain supernatural tax bell and later royal conflict; full Tibetan intermediate account pending."
+      "result": "Both preserve tax bell, fabrics hidden in umbrella shaft, used/unworn textile distinction (250/500, full 1000 payment), cloth reaching Bimbisāra, remarkable residence, seven-day time lapse, Ajātaśatru's effort to obtain wealth and seven exchanges of residence. Shared narrative sequence across considerable digressions; D and C differ in detail/abbreviation. No extra mnemonic at these narrative episodes."
     },
     {
       "unit": "Going forth and arahant formula",
@@ -97,25 +103,113 @@
     },
     {
       "unit": "Past deed and aspiration",
-      "d": "25b6–26a1; 30a4–31a4 (opening and ending controls)",
+      "d": "25b6–31a4 (389–475)",
       "c": "215c18–217b19",
-      "result": "Narrative associates insulting a king in Vipassī's time with repeated burning and generosity/aspiration with wealth and eventual liberation. Both close with dark/white deed formula (D complete, C refers above). Recount received attribution, not an independently verifiable causal claim."
+      "result": "Both recount Vipassī, 91 aeons, 62,000 monks, competing invitation for three months' requisites, alternating meals, denied firewood, harsh speech, Sakka's help, apology, and aspiration. D gives extended karmic maturation formula at 26a2–3 (not in outer elements but in appropriated aggregates, elements and sense bases); C 215c23–24 refers above rather than repeating it. The closing dark/white/mixed deed formula is complete at D 31a3–4 but abbreviated in C 217b18–19. The narrative attributes repeated burning and prosperity to previous acts; not an independently verified causal account or proof that these formulations are earliest."
     }
   ],
   "counterevidence": [
-    "Two lists index divergent aspects of the same prose: a legal numeral and permissible types versus the named framing story. No missing rule or narrative follows from missing cue.",
+    "The D and C lists index divergent aspects of the same prose: a legal numeral and permissible types versus the named framing story. No missing rule or narrative follows from missing cue.",
     "The mnemonic is prospective at this position but the rule is nested well inside a much longer story, so cue order/occasion cannot be treated as an exhaustive text inventory.",
     "Explicit received awakening-aspiration and scholastic categories in both textual witnesses warrant stratigraphic caution; their co-occurrence with a legal rule is not a date for either, or proof of separate independent origins.",
     "Shared rules and sequence can result from common Mūlasarvāstivāda transmission, not independent evidence for the historical Buddha's precise wording.",
     "The story's critique of public display sits inside a miraculous narrative. That is a distinction between the transmitted legal scope and narrative genre, not a basis to suppress either.",
-    "The Chinese first fascicle ends at 210b28; the second fascicle explicitly resumes the remainder of the same second child summary at 210c7. This is direct evidence a book/fascicle boundary need not be a mnemonic boundary."
+    "The Chinese first fascicle ends at 210b28; the second fascicle explicitly resumes the remainder of the same second child summary at 210c7. This is direct evidence a book/fascicle boundary need not be a mnemonic boundary.",
+    "Different bam po/fascicle breaks within the same local group in D and C make physical segmentation an unreliable proxy for mnemonic division.",
+    "Pāli Kd 15.37.1.28–29 recalls sandalwood and varied bowls rather than either actor or eight-plus-two numeral. Same core legal issue but different origin legend, disposals, materials and mnemonic position (retrospective), so no simple reconstruction of one earliest index wording.",
+    "Pāli nail care is separately grouped and Pāli mango origin context is different. Similar topical vocabulary alone does not establish a narrative parallel.",
+    "Shared devotional and scholastic expansions of D/C do not establish chronological priority. Pāli shorter story may reflect different expansion or abbreviation; neither direction proven."
   ],
   "next": [
-    "Complete D 6 second group at source lines 179–259, 285–299, 327–374, 393–458; align each with exact Chinese spans.",
-    "Compare Peking Q equivalent, selected print folios including D tha 8a–b and 21b; check lexical and edition differences, and potential cross-recension bowl narratives (Pāli and other Chinese Vinayas) using EBS source registry first.",
-    "Then D 6 tha 31a4 (10:475:155), Chinese T XXIV 217b20 third child list; maintain formal versus substantive coverage separately.",
-    "Review related Vinaya/Going Forth references to bowl material, lay display, and ethical correction as needed, separating direct evidence from independent cross-recension claims."
+    "Locate and read P 1035/Q 1737 opening Kṣudrakavastu second child list and corresponding contents; verify precise volume and compare print folios before claiming edition readings.",
+    "Find other Vinaya-recension parallels to bowl retrieval and material restrictions, five-medicine and nail/mango rules, using EBS's parallel and source registers first; record exact differences and synopsis form; pursue Sanskrit and other available witnesses.",
+    "Proceed D 6 tha 31a4 (10:475:155), Chinese T XXIV 217b20 third child list; maintain formal versus substantive coverage separately.",
+    "Review related Vinaya and Going Forth studies; chapter 12 updated in this round for the distinct bowl-material rules and shared permitted categories."
   ],
-  "summary_sv": "Andra lokala minneslistan väljer delvis olika saker: i D 6 tha 8a7–8b1 nämns nagelvård, mango, āmalaka och åtta förbjudna/två tillåtna skåltyper. T 1451, 209b4–6 nämner i stället fem läkemedel och berättelsen om den eldfödde 火生. Båda bevarar skålregeln inne i den långa berättelsen (D 21b1–4; T 213c21–27). En utelämnad ledtråd bevisar därför inte en förlorad regel. De fyra första sakavsnitten och valda berättelseställen är direkt jämförda; hela kinesiska gruppen är genomläst, men inte hela tibetanska berättelsen.",
-  "limits": "Executor offline; pinned electronic sources retrieved directly following EBS register. No newly inspected Peking witness, facsimile or complete Tibetan prose review. No new formal candidate count. Generator and complete local QC unavailable. Do not equate electronic text with manuscript image or absolute earliest textual layer."
+  "summary_sv": "Andra lokala minneslistans hela text är nu läst i både Derge och kinesiska T 1451. Minnesorden skiljer sig: D nämner åtta förbjudna och två tillåtna skåltyper, C namnger berättelsen om den eldfödde 火生, medan pāli Kd 15.37.1.28–29 nämner sandelträ och olika skålar. Pāli bevarar en närbesläktad skålberättelse och samma tillåtna material (järn och lergods), men andra personer, olika hantering av träskålen och annan uppräkning av förbjudna material. Derge har två bam po-gränser inom gruppen, T 1451 en volymgräns på ett annat ställe. Både ordalydelse, minnesstruktur och materiell indelning måste därför jämföras separat. Pekingkatalogen identifierar P 1035 men originaltext och bilder kvarstår.",
+  "limits": "Executor offline; pinned electronic sources retrieved through GitHub connector, Peking OCR and direct catalogue unavailable. No newly inspected Peking witness or facsimile; substantive D/C comparison completed, not full diplomatic collation. No formal-marker count increase. Pāli selected sections only. Other recensions, Sanskrit and broader historical arguments remain open. Local generator/full QC not run.",
+  "review_rounds": [
+    {
+      "round": "opening and selected controls",
+      "reviewed_derge_ranges": [
+        "110–178 (8a7–12b3)",
+        "260–284 (17b5–19a5)",
+        "300–326 (20a5–21b7)",
+        "375–392 (25a–26a1)",
+        "459–475 (30a4–31a4)"
+      ],
+      "source_lines": 156
+    },
+    {
+      "round": "completion of remaining Derge prose and Pāli comparators",
+      "reviewed_derge_ranges": [
+        "179–259",
+        "285–299",
+        "327–374",
+        "393–458"
+      ],
+      "source_lines": 210
+    }
+  ],
+  "physical_division": [
+    {
+      "witness": "D 6",
+      "boundary": "tha 14a7 (line 206), bam po 2",
+      "context": "after compassionate-survey verses, before smiling and light-rays, within Fire-born story"
+    },
+    {
+      "witness": "D 6",
+      "boundary": "tha 27a5 (line 412), bam po 3",
+      "context": "after teaching to king in embedded Vipassī story, before his invitation"
+    },
+    {
+      "witness": "T 1451",
+      "boundary": "210b28–210c7, fascicles 1–2",
+      "context": "after five medicines, before Fire-born, explicit continuation of second child mnemonic"
+    }
+  ],
+  "pali_comparison": {
+    "prose": [
+      {
+        "pali": "Kd 15.8.1–8.2",
+        "related": "D 6 tha 20b7–21b2; T 1451 213b29–213c22",
+        "result": "Same high sandalwood bowl competition in Rājagaha and prohibition on showing supernatural feats before laypeople; Pāli donor unnamed, rival teachers named, Piṇḍola Bhāradvāja and Mahāmoggallāna instead of Daśabala Kāśyapa. Pāli Piṇḍola rises into air and circles city; D/C monk extends hand. Pāli order to break wooden bowl and give pieces for grinding eye ointment, D/C existing wood bowl may be medicine vessel; distinguish both legal regimes."
+      },
+      {
+        "pali": "Kd 15.9.1.1–17",
+        "related": "D 21b2–4; T 213c22–27",
+        "result": "Pāli has ten prohibited nonwood materials in the next origin case plus wood in prior rule; D/C eight prohibited total in two categories with different disposal. Both permit iron and earthenware. No one-to-one material equation beyond clear overlap; no unique original number recovered."
+      },
+      {
+        "pali": "Kd 15.5.2.1–12",
+        "related": "D tha 9b6–11a6; T 1451 209c18–210b7",
+        "result": "Pāli different mango narrative (communal meal, sliced/whole mangoes, five methods for permissible fruit); not full narrative parallel, same legal topic."
+      },
+      {
+        "pali": "Kd 15.27.1–2",
+        "related": "D tha 8b1–9b6; T 1451 209b7–209c17",
+        "result": "Different origin stories and trimming permissions: Pāli prohibits long nails, provides trimming implement and trimming to flesh, then prohibits decorative polishing of twenty nails and permits removing grime. Same practical contrast between ornament and hygiene, but remote textual position from bowl regulation."
+      }
+    ],
+    "mnemonic": [
+      {
+        "pali": "Kd 15.37.1.27–30",
+        "terms": "Ambapesisakalehi / ahicchindi ca candanaṁ; / Uccāvacā pattamūlā / suvaṇṇo bahalā valī.",
+        "result": "Retrospective mnemonic names mango slices/whole fruit, a separate intervening episode (Kd 15.7.1), sandalwood (8), various bowls (9.1), then bowl accessories (9.2). Sandalwood material, not actor or biography, indexes same legal-story nucleus. Do not equate mango episodes because labels are similar."
+      },
+      {
+        "pali": "Kd 15.37.1.127–130",
+        "terms": "Romasitthā nakhā dīghā / chindantaṅgulikā dukkhā; / Salohitaṁ pamāṇañca / vīsati dīghakesatā.",
+        "result": "Nail cues are much later in closing summary, matching Kd 15.27; does not follow the Mūlasarvāstivāda group order."
+      }
+    ],
+    "limits": "Three distinct indexing strategies; only D/C form one received Mūlasarvāstivāda recensional family. Pāli is a distinct transmission, but direction and relative dates of expansion or abbreviation require more witnesses."
+  },
+  "peking_access": {
+    "catalogue": "P 1035, 'dul ba de 1b1–ne 316a8 (Otani indexed catalogue result; catalogue witness not identical by assumption to Q 1737 physical copy)",
+    "url": "https://web.otani.ac.jp/cri/twrpe/peking/tibet.php?key=peking_vol&page=0&re_num=-1&word=dul+ba%2C+de",
+    "search_gap": "EBS prior Peking locator concerns P 1037/Q105–106, not D6/P1035. Exact opening Peking folios for the second group not verified. Candidate OCR volume Q103 URL attempted, not retrieved, not confirmed as the correct volume.",
+    "attempted_ocr": "https://www.rkts.org/data/etexts/1Q/103.txt",
+    "status": "catalogue search snippet retrieved; direct catalogue and OCR open inaccessible, local executor 502, no Peking source text or print consulted. No Peking word-level conclusion."
+  }
 }
