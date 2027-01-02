@@ -71,8 +71,53 @@
   ],
   "remaining": [
     "Senior 5 (Glass 2007 p.136 ll.18–19); S510 R1 (Stache-Rosen p.24); SHT I11/TM639 individual wording; S474 independent diplomatic collation not claimed.",
-    "Actual desktop/mobile browser review and publication; shared translation gate issue #170 and page factory failures other requests.",
-    "Public propagation reference #149 remains open; source/draft #159, Anattā/DN1 #162, Bhava #164 merged; deployment not yet demonstrated."
+    "Actual desktop/mobile browser review and publication. Local full page-factory plan clean after merged #178 and #180; translation-policy gate fixed by #182, zero new fingerprints/allowances. Runner audit jobs 164983743477 and 164987489976 queued, no artefacts available at checkpoint.",
+    "Research register and source-context audit #149 merged (ab6fa8446c44557b18257b75d69038780c094e17); main anchors verified. Anattā/DN1 #162, Bhava #164 and source/draft #159 merged. Actual live updates remain unverified."
   ],
-  "status": "bounded editorial synthesis reviewed; public final verification and access limitations open"
+  "status": "bounded editorial synthesis reviewed; public final verification and access limitations open",
+  "edition_access_followup": {
+    "date": "2027-01-02",
+    "status": "bibliographic/access-only — no new primary-text words",
+    "sht_i11": {
+      "ebs_prior_record": "_maintainers/satipatthana/sht-identity-review-20261229.md",
+      "catalogue": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0092/full/full/0/default.jpg",
+      "reason": "The newly identified Berlin SHT direct-scan route supplies the same catalogue p. 6 already checked by EBS, not TM639 individual manuscript apparatus. The separate Waldschmidt 1963 plate CLXIX a–b remains inaccessible.",
+      "facsimile_catalogue": "https://libcat.canterbury.ac.nz/Record/823191"
+    },
+    "s510_r1": {
+      "source": "Stache-Rosen, Dogmatische Begriffsreihen im älteren Buddhismus II,1 (1968), p.24",
+      "catalogue": "https://katalog.slub-dresden.de/id/0-1138372560",
+      "result": "SLUB identifies print volume 488 pp., shelfmark Z. 4. 4503.a-65,1, local use or copy delivery. No open original page obtained. Separate II,2 catalogue is commentary, not the targeted print page. No copy order placed."
+    },
+    "other_gaps": "Senior 5 and S474 unchanged; no repeated generic acquisition search."
+  },
+  "publication_checkpoint": {
+    "main": "ab6fa8446c44557b18257b75d69038780c094e17",
+    "related_merges": [
+      149,
+      159,
+      162,
+      164,
+      173,
+      178,
+      180,
+      182
+    ],
+    "translation_audit": "0 new fingerprints; 0 new baseline allowances. #170 closed; historical translation wording and attribution retained.",
+    "factory_plan": "draft 5, ready 1, created 0, preserved 43, blocked 0, changed files 4, errors []",
+    "request_status": "draft, not approved for publication",
+    "live_check": {
+      "https://earlybuddhismstudies.github.io/self-making-and-the-path-to-liberation.html": "HTTP 404",
+      "https://earlybuddhismstudies.github.io/research.html": "HTTP 200; new id selfmaking-edition-scope-20270102 absent",
+      "https://earlybuddhismstudies.github.io/study/source-context-audit.html": "HTTP 200; new id selfmaking-edition-scope-20270102 absent"
+    },
+    "workflow": {
+      "run_ids": [
+        53274837584,
+        53276009802
+      ],
+      "status": "queued; zero artifacts; main push page-factory and publication runs cancelled",
+      "limitations": "Local browser executable missing; do not mark desktop/mobile check performed."
+    }
+  }
 }
