@@ -4875,6 +4875,45 @@
       "href": "/texts/anguttara-studies.html#an5-217-218",
       "definitions": "/texts/anguttara-studies.html#an5-217-218",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-221-measured-travel",
+      "term": "Samavatthacāra",
+      "label": "Measured wandering",
+      "labelSv": "Avvägt kringvandrande",
+      "definition": "Measured wandering can preserve learning and attainment; EĀ 33.7 explicitly names samādhi retention.",
+      "definitionSv": "Avvägt kringvandrande kan bevara lärande och uppnåenden; EĀ 33.7 nämner uttryckligen bevarad samādhi.",
+      "definitionRefs": "AN 5.221–222 · EĀ 33.7 T II 688c05–15",
+      "definitionSource": "https://suttacentral.net/ea33.7",
+      "href": "/texts/anguttara-studies.html#an5-221-222",
+      "definitions": "/texts/anguttara-studies.html#an5-221-222",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-224-stinginess",
+      "term": "Macchariya",
+      "label": "Five domains of stinginess",
+      "labelSv": "Fem områden för snålhet",
+      "definition": "Stinginess concerning dwelling, families, gain, vaṇṇa and Dhamma. AN 5.256 requires abandonment of these five for first jhāna.",
+      "definitionSv": "Snålhet avseende bostad, familjer, materiella förmåner, vaṇṇa och Dhamma. AN 5.256 kräver att dessa fem överges för första jhāna.",
+      "definitionRefs": "AN 5.224 · AN 5.115 · DN 33:2.1.16–17 · AN 5.256",
+      "definitionSource": "https://suttacentral.net/an5.224/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-223-224",
+      "definitions": "/texts/anguttara-studies.html#an5-223-224",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-227-use-of-wealth",
+      "term": "Bhogā",
+      "label": "Constructive use of wealth",
+      "labelSv": "Konstruktiv användning av tillgångar",
+      "definition": "Material wealth used to support oneself, parents, dependents, friends and religious giving.",
+      "definitionSv": "Materiella tillgångar används för en själv, föräldrar, försörjningsberoende, vänner och religiöst givande.",
+      "definitionRefs": "AN 5.227:2.3 · AN 5.41 · EĀ 18.2",
+      "definitionSource": "https://suttacentral.net/an5.227/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-227-228",
+      "definitions": "/texts/anguttara-studies.html#an5-227-228",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -39747,6 +39786,82 @@
           "href": "https://suttacentral.net/an5.218/pli/ms"
         }
       }
+    },
+    {
+      "id": "an5-221-measured-travel-samadhi",
+      "from": "an5-221-measured-travel",
+      "to": "samadhi",
+      "type": "support",
+      "statement": "Measured travel is conducive to retention of attained collectedness in EĀ 33.7.",
+      "statementSv": "Avvägt resande främjar bevarande av uppnådd samling i EĀ 33.7.",
+      "limit": "This is not a claim that movement itself obstructs samādhi or that irreversible awakening can be lost.",
+      "limitSv": "Det är inget påstående att rörelse i sig hindrar samādhi eller att oåterkalleligt uppvaknande kan gå förlorat.",
+      "sources": [
+        "ea33-7-measured-wandering"
+      ],
+      "references": {
+        "ea33-7-measured-wandering": {
+          "label": "EĀ 33.7 T II 688c05–15; AN 5.221–222",
+          "href": "https://suttacentral.net/ea33.7"
+        }
+      }
+    },
+    {
+      "id": "an5-224-stinginess-first-jhana",
+      "from": "an5-224-stinginess",
+      "to": "first-jhana",
+      "type": "cessation",
+      "statement": "AN 5.256 says that without abandoning the five forms of stinginess one cannot attain first jhāna.",
+      "statementSv": "AN 5.256 säger att utan att överge de fem formerna av snålhet kan man inte uppnå första jhāna.",
+      "limit": "Abandonment is necessary, not sufficient; not a claim of their irreversible cessation in jhāna, nor a replacement for the five hindrances.",
+      "limitSv": "Övergivandet är nödvändigt, inte tillräckligt; inget påstående om oåterkalleligt upphörande i jhāna eller ersättning för de fem hindren.",
+      "sources": [
+        "an5-256-stinginess-jhana"
+      ],
+      "references": {
+        "an5-256-stinginess-jhana": {
+          "label": "AN 5.256 · AN 5.224 · AN 5.115",
+          "href": "https://suttacentral.net/an5.256/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-227-wealth-sukha",
+      "from": "an5-227-use-of-wealth",
+      "to": "sukha",
+      "type": "support",
+      "statement": "Appropriate uses of wealth bring happiness to oneself and others.",
+      "statementSv": "Lämpliga användningar av tillgångar ger lycka åt en själv och andra.",
+      "limit": "Household well-being, not jhāna-sukha or a promise of wealth.",
+      "limitSv": "Välbefinnande i hushållet, inte jhāna-sukha eller ett löfte om rikedom.",
+      "sources": [
+        "an5-227-wealth-use"
+      ],
+      "references": {
+        "an5-227-wealth-use": {
+          "label": "AN 5.227:2.3",
+          "href": "https://suttacentral.net/an5.227/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-227-wealth-nonremorse",
+      "from": "an5-227-use-of-wealth",
+      "to": "avippatisara",
+      "type": "support",
+      "statement": "Related AN 5.41 explicitly connects appropriate use of wealth and non-remorse.",
+      "statementSv": "Besläktade AN 5.41 förbinder uttryckligen lämplig användning av tillgångar med frånvaro av ånger.",
+      "limit": "AN 5.227 itself does not contain this additional formula.",
+      "limitSv": "AN 5.227 innehåller inte självt denna ytterligare formel.",
+      "sources": [
+        "an5-41-wealth-nonremorse"
+      ],
+      "references": {
+        "an5-41-wealth-nonremorse": {
+          "label": "AN 5.41:6.1–6.6",
+          "href": "https://suttacentral.net/an5.41/pli/ms"
+        }
+      }
     }
   ],
   "sources": [
@@ -43362,6 +43477,46 @@
       "noteSv": "Handlande, uppfyllelse av undervisningen, det egna sinnets och andras förtroende, senare efterliknande.",
       "study": "/texts/anguttara-studies.html#an5-217-218",
       "comparison": "/texts/anguttara-studies.html#an5-217-218"
+    },
+    {
+      "id": "ea33-7-measured-wandering",
+      "label": "EĀ 33.7 · Learning and retention",
+      "ref": "EĀ 33.7 T II 688c05–15; AN 5.221–222",
+      "original": "https://suttacentral.net/ea33.7",
+      "note": "Excessive wandering is associated with loss of attained samādhi; measured travel is conducive to retention.",
+      "noteSv": "Överdrivet kringvandrande förknippas med förlust av redan uppnådd samādhi; avvägt resande främjar bevarandet.",
+      "study": "/texts/anguttara-studies.html#an5-221-222",
+      "comparison": "/texts/anguttara-studies.html#an5-221-222"
+    },
+    {
+      "id": "an5-256-stinginess-jhana",
+      "label": "AN 5.256 · Abandonment of stinginess",
+      "ref": "AN 5.256 · AN 5.224 · AN 5.115",
+      "original": "https://suttacentral.net/an5.256/pli/ms",
+      "note": "Abandonment of the five is necessary, not sufficient, for first jhāna.",
+      "noteSv": "Övergivande av de fem är nödvändigt, inte tillräckligt, för första jhāna.",
+      "study": "/texts/anguttara-studies.html#an5-223-224",
+      "comparison": "/texts/anguttara-studies.html#an5-223-224"
+    },
+    {
+      "id": "an5-227-wealth-use",
+      "label": "AN 5.227 · Uses of wealth",
+      "ref": "AN 5.227:2.3",
+      "original": "https://suttacentral.net/an5.227/pli/ms",
+      "note": "Constructive use of wealth for happiness and support.",
+      "noteSv": "Konstruktiv användning av tillgångar för lycka och understöd.",
+      "study": "/texts/anguttara-studies.html#an5-227-228",
+      "comparison": "/texts/anguttara-studies.html#an5-227-228"
+    },
+    {
+      "id": "an5-41-wealth-nonremorse",
+      "label": "AN 5.41 · Appropriate uses and non-remorse",
+      "ref": "AN 5.41:6.1–6.6",
+      "original": "https://suttacentral.net/an5.41/pli/ms",
+      "note": "Related text explicitly links appropriate use of wealth to non-remorse regardless of increase or decline.",
+      "noteSv": "Den besläktade texten knyter uttryckligen lämplig användning av tillgångar till frånvaro av ånger oavsett ökning eller minskning.",
+      "study": "/texts/anguttara-studies.html#an5-227-228",
+      "comparison": "/texts/anguttara-studies.html#an5-227-228"
     }
   ],
   "routes": [
