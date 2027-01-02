@@ -19,12 +19,12 @@
     "D4094-ju": {
       "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_མངོན་པ།_ཇུ.txt",
       "sha256": "7c774ccd0fd12f963876618f6dfaddf3062347deab01e0f5b5a852c54864fec7",
-      "scope": "ju; targeted normalized title lexeme screen, no exact title match; not full semantic search"
+      "scope": "ju; targeted normalized title lexeme screen, no exact title match; not full semantic search Direct six-discourse labels and complete negative/affirmative great-standards quotation at ju162a.4–164b.6."
     },
     "D4094-nyu": {
       "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_མངོན་པ།_ཉུ.txt",
       "sha256": "acdf07df5339ccda81be36bb57189619d107f80cf5f730323012652954d87f0b",
-      "scope": "nyu 59b.6–60a.6 explicit quote; context through 60a.7–60b.1 confirms different subsequent source. D4094 ends nyu 95a.7; later texts not part of scope."
+      "scope": "nyu 59b.6–60a.6 explicit quote; context through 60a.7–60b.1 confirms different subsequent source. D4094 ends nyu 95a.7; later texts not part of scope. First Daśottara nyu33b.3–7; fourth related Gotama narrative nyu61b.2–62b.2; internal mnemonic references nyu77b.3–4."
     },
     "SF29": {
       "url": "https://archives.bukkyo-u.ac.jp/rp-contents/DD/0013/DD00130L017.pdf",
@@ -37,7 +37,7 @@
       "id": "upayika-d4094-nyu59b6-60a6",
       "status": "direct-partial-quotation",
       "source": "D4094-nyu",
-      "scope": "Named rtogs pa brjod pa chen po’i mdo, fifth of six. Scope eon, lifespan, social origin, clan. No trees/awakening. Later commentary carrier only; quoted discourse wording separate. Peking wording cited by Fukita p17 n1, but original Peking not directly consulted."
+      "scope": "Named rtogs pa brjod pa chen po’i mdo, fifth of six. Scope eon, lifespan, social origin, clan. No trees/awakening. Later commentary carrier only; quoted discourse wording separate. Peking wording cited by Fukita p17 n1, but original Peking not directly consulted. Honjō 1985 p.781 exact Peking Q5595 thu102a8 locator, original remains unchecked."
     },
     {
       "id": "sbv-birth-san",
@@ -115,5 +115,18 @@
       "chinese": "T1450 107b22–24 first verse; 108a26 immediately turns to Asita, no matching second mnemonic at that locus."
     }
   ],
-  "publication": "EBS source updates; live verification separate; central ledger issue #128 remains open"
+  "publication": "EBS source updates; live verification separate; central ledger issue #128 remains open",
+  "collection_position_followup": {
+    "dossier": "_page_requests/dn14/upayika-six-discourse-locators.md",
+    "position_status": "First and last directly named; fifth existing direct quotation; fourth contextual; second and third unresolved by this carrier",
+    "primary_edition_status": "D direct electronic; Q Mahāvadāna locator only",
+    "related_fourth_text": "D4094 nyu61b.2–62b.2; related Gotama narrative, not new independent DN14",
+    "q_locator": {
+      "edition": "Q5595",
+      "folio": "thu102a8 onward",
+      "reprint": "v118 p259",
+      "source": "https://www.jstage.jst.go.jp/article/ibk1952/33/2/33_2_783/_pdf/-char/ja",
+      "status": "bibliographic-not-direct"
+    }
+  }
 }

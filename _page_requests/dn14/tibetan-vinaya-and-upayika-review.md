@@ -73,3 +73,7 @@ Hartmann 1989 pp41–43 reconstructed Daśottara, Arthavistara, Saṅgīti, Catu
 The late Upāyikā is a carrier of an explicitly identified earlier discourse quotation; later surrounding commentary is not early doctrinal proof. The group-position and variant list are positive evidence independent of the modern reconstruction, not proof of independent genealogical transmission. The SBV three versions are related witnesses of one Vinaya tradition, not direct full DN14 parallels. The birth story is not a universal injunction to lay celibacy. The SF29 PDF is now directly verified at selected pages; note the first mnemonic half and water clause are reconstructed, and the edition does not replace SHT apparatus/facsimiles.
 
 Updated bilingual collection guide, Uddāna, Lay Teachings and Sīla; synchronized collection source manifest. Relevant general ethical studies retained their existing contextual limits. The central propagation issue #128 remains open and no full completion asserted. Remaining: direct Peking collation, earlier editions SF28/Waldschmidt, any remaining exact primary fragment and edition gaps, final draft and publication.
+
+## Follow-up: six-discourse labels and precise Peking locator
+
+See [the direct electronic Dergé and printed-source review](upayika-six-discourse-locators.md). Honjō 1985 p. 781 identifies Q5595 thu102a8 onward; Peking original remains open. No new independent DN14 witness counted.
