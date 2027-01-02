@@ -273,3 +273,6 @@ MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of fe
 
 
 - IP-171 cross-study handoff: direct SĀ771 T II201a26–b10 gives wrong/right eightfold path and only two shore stanzas; compare SĀ1051's ethical contrast and examination wording, AN10.117–118/169–170, SN45.34, SN46.17 and owner verse family (Dhp85–89/Patna261–265/Uv/T210–213). Shared liberation direction does not equate distinct path groups. AN10.60/D38 and SN45.155 contextual reciprocal development reconciled without harmonizing variants. See integrated-path evidence register IP-171; no new manuscript collation or changed graph grade.
+
+
+- IP-172 handoff: SĀ536 T II139b26–c10 directly read, three evaluative responses in all four satipaṭṭhānas (internal/external/both), SN52.1 five and arising/passing; MN152/SĀ282 and SHT VI1226 22Vc–24V (prior exact jhāna-owner printed review) related faculty development. Preserve missing Sanskrit words and adjacent fragment boundaries. AN5.121–122 and AN4.163/169 distinguish illness-adapted contemplations and difficult/pleasant practice modes; shared strengths/faculties, no exclusive jhāna claim. AN5.61/7.48/9.16/10.56 and EĀ46.9 variants retained. Cross-study source record IP-172, no new graph grade or manuscript collation.
