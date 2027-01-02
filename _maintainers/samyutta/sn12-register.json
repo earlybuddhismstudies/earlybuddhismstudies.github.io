@@ -2,11 +2,11 @@
   "schema": 1,
   "collection": "sn12",
   "date": "2027-01-02",
-  "status": "inventoried_seventh_family_review_in_progress",
+  "status": "all_received_pali_files_read_parallel_review_open",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
-    "scope": "75 received files representing 213 numbered locators, including three range files. 62 newly read + 1 previously verified. Do not count individual range members as independently read texts."
+    "scope": "75 received files representing 213 numbered locators, including three range files. 74 newly read + 1 previously verified; range members not independently expanded."
   },
   "received_units": [
     {
@@ -588,19 +588,25 @@
       "id": "sn12.82",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.82_root-pli-ms.json",
       "blob": "f04498fd7e15c6ddbd63a5d1c4b90b942c6fed5f",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_eighth_pass",
+      "segments": 11,
+      "note": "A teacher should be sought to know ageing-and-death, its origin, cessation and the path as they are; fourfold pattern explicitly expanded."
     },
     {
       "id": "sn12.83-92",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.83-92_root-pli-ms.json",
       "blob": "a43a9b646c6b55aa0f10b800e9300cc618f374dd",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_eighth_pass",
+      "segments": 18,
+      "note": "Teacher-seeking pattern from birth to formations; middle entries abbreviated; the four-truth pattern is to be applied throughout."
     },
     {
       "id": "sn12.93-213",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.93-213_root-pli-ms.json",
       "blob": "45bd940caf7d8defdd21c76e0838c5b7e418feb1",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_eighth_pass",
+      "segments": 40,
+      "note": "Eleven sets of eleven (ageing/death through formations) of training, application, desire, exertion, non-retreat, ardour, energy, continuity, mindfulness, clear comprehension and heedfulness; fourfold expansion indicated; not individually expanded discourses. Final uddāna counts twelve practice sets including teacher-seeking."
     }
   ],
   "numbered_locators": [
@@ -1617,14 +1623,18 @@
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html",
+      "alignment": "T I 7b04–c08 and 7c09–8b06: Vipassī, wise inquiry of all twelve factors in both directions, no reciprocal turn at consciousness; awakens upon seeing twelve conditions. Verse links aggregate observation and awakening; no ancient-city simile in this passage."
     },
     {
       "from": "dn14",
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json",
+      "alignment": "DN14:2.17–22: Vipassī in seclusion; wise attention discovers reciprocity in both arising and cessation, calls cessation path to awakening; subsequent contemplation of rise/fall of five grasping aggregates, release without clinging. No old-city simile in this targeted passage."
     },
     {
       "from": "dn14#2.18.1-#2.22.1",
@@ -1649,7 +1659,9 @@
       "relation": "full",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html",
+      "alignment": "T II 718a15–c15: all twelve links in arising and cessation, consciousness termed original head, old city, fourfold knowledge including ignorance; explicit final instruction to extinguish six bases, no numbered jhāna and no explicit eight-factor enumeration."
     },
     {
       "from": "ea46.3",
@@ -1665,7 +1677,9 @@
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea48/ea48.4.html",
+      "alignment": "T II 790a07–791b29: seven Buddha names, lifespans, lineages and future Buddhas, no causal inquiry or old-city narrative. Indirect Mahāpadāna-family resemblance, not substantive parallel of Nagarasutta."
     },
     {
       "from": "ea49.5",
@@ -1782,7 +1796,9 @@
       "relation": "resembling",
       "to": "sn12.21-22",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn12_root-pli-ms.json",
+      "alignment": "MN12:9–27 explicitly enumerates ten powers and four confidences; formula of lion's roar and turning Brahma wheel corresponds, not the combined aggregate/conditionality exposition in SN12.21–22. Targeted comparison, not full discourse alignment."
     },
     {
       "from": "mn148#7.1",
@@ -1931,7 +1947,9 @@
       "relation": "full",
       "to": "sn12.55-56",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "alignment": "Previously read for SN12.58: shared large-tree nourishment and destruction; Chinese introduces consciousness pursuing name-and-form and expanded contemplation, Pāli SN12.55–56 starts at craving."
     },
     {
       "from": "sa284",
@@ -1956,7 +1974,9 @@
       "relation": "resembling",
       "to": "sn12.53-54",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa285.html",
+      "alignment": "Prior read, T II 80 vicinity (see pinned source): pre-awakening inquiry and lamp with delight versus five contemplations, non-fixation. Shares lamp and craving mechanism, not same narrative frame/order."
     },
     {
       "from": "sa286",
@@ -2044,7 +2064,9 @@
       "relation": "full",
       "to": "sn12.35-36",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa297.html",
+      "alignment": "T II 84c12–85a10 Great Emptiness: ownership questions, same/different life and body rejected; middle right view; emergence of knowledge as ignorance fades, links uprooted. Form closer to SN12.36 monologue than SN12.35 dialogue."
     },
     {
       "from": "sa298",
@@ -2096,14 +2118,18 @@
       "relation": "full",
       "to": "sn12.24-25",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa343.html",
+      "alignment": "T II 93b25–94b01: Bhūmi speaks to wanderers, checks with Sāriputta, Ānanda reports; self/other/both/causeless declared unanswered; pleasure/pain depend on contact. Closer to SN12.25 in topic and protagonist, combines SN12.24 wanderer frame; ends with Ānanda's full conditionality summary, not Pāli SN12.25 volitional elaboration."
     },
     {
       "from": "sa345",
       "relation": "full",
       "to": "sn12.31-32",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa345.html",
+      "alignment": "T II 95b11–c16 matches SN12.31 Ajita quotation, initial silence, arisen/nutriment and cessation, trainee vs liberated, seven-day explanation and dharmadhātu. Does not preserve SN12.32 Kaḷāra dialogue; group label not two full correspondences."
     },
     {
       "from": "sa347",
@@ -2128,7 +2154,9 @@
       "relation": "full",
       "to": "sn12.49-50",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa350.html",
+      "alignment": "T II 98b23–28: learned noble disciple no longer asks what conditions arise or cease; knows conditionality and full chain compressed. Does not retain Pāli final titles of right view, stream of Dhamma and door to deathless."
     },
     {
       "from": "sa351",
@@ -2180,7 +2208,9 @@
       "relation": "full",
       "to": "sn12.71-81",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "alignment": "T II 99b20–c03: fourfold knowledge of six senses prerequisite for overcoming contact and later links; ends with compressed groups through formations. Different emphasis from SN12.71–81 defining true ascetics and realization, no separate verification of every numbered discourse."
     },
     {
       "from": "sa355",
@@ -2268,14 +2298,18 @@
       "relation": "full",
       "to": "sn12.83",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa367.html",
+      "alignment": "T II 101b09–16: diligent meditative reflection and inner calming show ageing/death through formations, their fourfold knowledge, impermanence, conditioned and influx-affected. SN12.83 is abbreviated teacher-seeking on birth, not identical practice wording; thematic correspondence, not one-to-one formula."
     },
     {
       "from": "sa368",
       "relation": "full",
       "to": "sn12.84",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa368.html",
+      "alignment": "T II 101b18–23: cultivate immeasurable samādhi with focused mindfulness; know ageing/death through formations as impermanent, conditioned and influx-affected. SN12.84 seeks teacher concerning becoming; significant mismatch of practice wording; catalogue full not a scholarly verdict."
     },
     {
       "from": "sa371",
@@ -2371,7 +2405,9 @@
       "relation": "resembling",
       "to": "sn12.55-56",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf151.html",
+      "alignment": "Tri2.1–11, tree and removal, hārakaṃ vijñānaṃ in name-and-form; substantial editorial supplements. Same underlying witness as SN12.58 alignment, not an additional independent witness."
     },
     {
       "from": "sf151",
@@ -2396,7 +2432,9 @@
       "relation": "resembling",
       "to": "sn12.53-54",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf152.html",
+      "alignment": "Tri3.1–17 preawakening inquiry, craving in graspable phenomena; most latter text supplied, actual simile not preserved (lacuna). Do not count as direct manuscript attestation of lamp image merely on title."
     },
     {
       "from": "sf154",
@@ -2484,7 +2522,9 @@
       "relation": "resembling",
       "to": "sn12.35-36",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf164.html",
+      "alignment": "Tri15.1–13 Mahāśūnyatā title, same ownership questions and two extremes, noble supramundane right view and abandonment through knowledge. Closer to SN12.36; no distinct dialogue in extant text."
     },
     {
       "from": "sf165",
@@ -2536,14 +2576,18 @@
       "relation": "resembling",
       "to": "sn12.24-25",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf171.html",
+      "alignment": "Tri22.1–26 agrees broadly with SĀ343: Bhūmika, wanderers, Sāriputra, dependent pleasure/pain and contact, Ānanda report and abbreviated cessation; supplied spans and inconsistent wording at Tri22.15 not silently corrected."
     },
     {
       "from": "sf173",
       "relation": "resembling",
       "to": "sn12.31-32",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf173.html",
+      "alignment": "Tri24.1–29 matches SN12.31, Ajita quotation and trainee versus no-clinging liberation from influxes; extensive editorial restoration; no SN12.32 narrative."
     },
     {
       "from": "sf238",
@@ -2645,7 +2689,9 @@
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "prior_verified_context",
+      "review_source": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm",
+      "alignment": "Reused from EBS paticcasamuppada/index.html#city-parallels-map: Bongard-Levin et al. 1996 NagSū I.4–15, 16–27, 34–37 composite edition: reciprocal arising, cessation to ignorance, eightfold path and fourfold knowledge. No fresh facsimile or edition inspection in eighth pass; overlapping fragments not independent."
     },
     {
       "from": "sf94",
@@ -3002,7 +3048,9 @@
       "relation": "resembling",
       "to": "mn12",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn12_root-pli-ms.json",
+      "alignment": "MN12:9–27 explicitly enumerates ten powers and four confidences; formula of lion's roar and turning Brahma wheel corresponds, not the combined aggregate/conditionality exposition in SN12.21–22. Targeted comparison, not full discourse alignment."
     },
     {
       "from": "sn12.21-22",
@@ -3016,7 +3064,9 @@
       "relation": "resembling",
       "to": "t757#t0591c16-#t0597c25",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0757.xml",
+      "alignment": "T17 591c16–597c25; relevant formula at 593b12–c10: ten powers and four fearlessnesses, lion's roar and Brahma wheel. Context is Sunakkhatta's accusations in a Mahāsīhanāda-like discourse, not the specific SN12.21–22 aggregate and conditionality exposition. Targeted passage review."
     },
     {
       "from": "sn12.22",
@@ -3198,14 +3248,18 @@
       "relation": "full",
       "to": "sa343",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa343.html",
+      "alignment": "T II 93b25–94b01: Bhūmi speaks to wanderers, checks with Sāriputta, Ānanda reports; self/other/both/causeless declared unanswered; pleasure/pain depend on contact. Closer to SN12.25 in topic and protagonist, combines SN12.24 wanderer frame; ends with Ānanda's full conditionality summary, not Pāli SN12.25 volitional elaboration."
     },
     {
       "from": "sn12.24-25",
       "relation": "resembling",
       "to": "sf171",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf171.html",
+      "alignment": "Tri22.1–26 agrees broadly with SĀ343: Bhūmika, wanderers, Sāriputra, dependent pleasure/pain and contact, Ānanda report and abbreviated cessation; supplied spans and inconsistent wording at Tri22.15 not silently corrected."
     },
     {
       "from": "sn12.25#10.1-#14.1",
@@ -3350,14 +3404,18 @@
       "relation": "full",
       "to": "sa345",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa345.html",
+      "alignment": "T II 95b11–c16 matches SN12.31 Ajita quotation, initial silence, arisen/nutriment and cessation, trainee vs liberated, seven-day explanation and dharmadhātu. Does not preserve SN12.32 Kaḷāra dialogue; group label not two full correspondences."
     },
     {
       "from": "sn12.31-32",
       "relation": "resembling",
       "to": "sf173",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf173.html",
+      "alignment": "Tri24.1–29 matches SN12.31, Ajita quotation and trainee versus no-clinging liberation from influxes; extensive editorial restoration; no SN12.32 narrative."
     },
     {
       "from": "sn12.32",
@@ -3391,14 +3449,18 @@
       "relation": "full",
       "to": "sa297",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa297.html",
+      "alignment": "T II 84c12–85a10 Great Emptiness: ownership questions, same/different life and body rejected; middle right view; emergence of knowledge as ignorance fades, links uprooted. Form closer to SN12.36 monologue than SN12.35 dialogue."
     },
     {
       "from": "sn12.35-36",
       "relation": "resembling",
       "to": "sf164",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf164.html",
+      "alignment": "Tri15.1–13 Mahāśūnyatā title, same ownership questions and two extremes, noble supramundane right view and abandonment through knowledge. Closer to SN12.36; no distinct dialogue in extant text."
     },
     {
       "from": "sn12.37",
@@ -3619,7 +3681,9 @@
       "relation": "full",
       "to": "sa350",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa350.html",
+      "alignment": "T II 98b23–28: learned noble disciple no longer asks what conditions arise or cease; knows conditionality and full chain compressed. Does not retain Pāli final titles of right view, stream of Dhamma and door to deathless."
     },
     {
       "from": "sn12.51",
@@ -3653,14 +3717,18 @@
       "relation": "resembling",
       "to": "sa285",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa285.html",
+      "alignment": "Prior read, T II 80 vicinity (see pinned source): pre-awakening inquiry and lamp with delight versus five contemplations, non-fixation. Shares lamp and craving mechanism, not same narrative frame/order."
     },
     {
       "from": "sn12.53-54",
       "relation": "resembling",
       "to": "sf152",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf152.html",
+      "alignment": "Tri3.1–17 preawakening inquiry, craving in graspable phenomena; most latter text supplied, actual simile not preserved (lacuna). Do not count as direct manuscript attestation of lamp image merely on title."
     },
     {
       "from": "sn12.55#2.1-#4.1",
@@ -3675,14 +3743,18 @@
       "relation": "full",
       "to": "sa284",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "alignment": "Previously read for SN12.58: shared large-tree nourishment and destruction; Chinese introduces consciousness pursuing name-and-form and expanded contemplation, Pāli SN12.55–56 starts at craving."
     },
     {
       "from": "sn12.55-56",
       "relation": "resembling",
       "to": "sf151",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf151.html",
+      "alignment": "Tri2.1–11, tree and removal, hārakaṃ vijñānaṃ in name-and-form; substantial editorial supplements. Same underlying witness as SN12.58 alignment, not an additional independent witness."
     },
     {
       "from": "sn12.55-56",
@@ -3875,7 +3947,9 @@
       "relation": "full",
       "to": "ea38.4",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html",
+      "alignment": "T II 718a15–c15: all twelve links in arising and cessation, consciousness termed original head, old city, fourfold knowledge including ignorance; explicit final instruction to extinguish six bases, no numbered jhāna and no explicit eight-factor enumeration."
     },
     {
       "from": "sn12.65",
@@ -3891,42 +3965,54 @@
       "relation": "full",
       "to": "t713",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml",
+      "alignment": "T XVI 826b10–827b19: reciprocal consciousness/name-and-form in arising; cessation reaches ignorance; ancient city and fourfold knowledge explicitly including ignorance, old road not enumerated as eight factors here."
     },
     {
       "from": "sn12.65",
       "relation": "full",
       "to": "t714",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml",
+      "alignment": "T XVI 827c01–828c26: mind turns at consciousness, without explicit reverse link; cessation to ignorance; old path explicitly eight factors, fourfold knowledge ageing-and-death through formations."
     },
     {
       "from": "sn12.65",
       "relation": "full",
       "to": "t715",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml",
+      "alignment": "T XVI 829a10–830b10: collected observation (定心觀察) and reciprocal arising, cessation to ignorance; old road/armour/city identified with eightfold path. Unusual 829b18 consciousness conditions formations and 830b04 formations cessation followed by ignorance cessation retained as textual variants."
     },
     {
       "from": "sn12.65",
       "relation": "resembling",
       "to": "da1",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html",
+      "alignment": "T I 7b04–c08 and 7c09–8b06: Vipassī, wise inquiry of all twelve factors in both directions, no reciprocal turn at consciousness; awakens upon seeing twelve conditions. Verse links aggregate observation and awakening; no ancient-city simile in this passage."
     },
     {
       "from": "sn12.65",
       "relation": "resembling",
       "to": "dn14",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json",
+      "alignment": "DN14:2.17–22: Vipassī in seclusion; wise attention discovers reciprocity in both arising and cessation, calls cessation path to awakening; subsequent contemplation of rise/fall of five grasping aggregates, release without clinging. No old-city simile in this targeted passage."
     },
     {
       "from": "sn12.65",
       "relation": "resembling",
       "to": "ea48.4",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea48/ea48.4.html",
+      "alignment": "T II 790a07–791b29: seven Buddha names, lifespans, lineages and future Buddhas, no causal inquiry or old-city narrative. Indirect Mahāpadāna-family resemblance, not substantive parallel of Nagarasutta."
     },
     {
       "from": "sn12.65",
@@ -3963,7 +4049,9 @@
       "relation": "resembling",
       "to": "sf6",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "prior_verified_context",
+      "review_source": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm",
+      "alignment": "Reused from EBS paticcasamuppada/index.html#city-parallels-map: Bongard-Levin et al. 1996 NagSū I.4–15, 16–27, 34–37 composite edition: reciprocal arising, cessation to ignorance, eightfold path and fourfold knowledge. No fresh facsimile or edition inspection in eighth pass; overlapping fragments not independent."
     },
     {
       "from": "sn12.65",
@@ -3984,21 +4072,27 @@
       "relation": "resembling",
       "to": "t2",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t2.html",
+      "alignment": "T I 150a07–154b01: seven Buddhas and Vipassī's birth/childhood; 152a15–19 path-group list; no causal inquiry or ancient city. Paired narrative continuation is T3; indirect thematic family only."
     },
     {
       "from": "sn12.65",
       "relation": "resembling",
       "to": "t3",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t3.html",
+      "alignment": "T I 155c25–156c07: Vipassī repeatedly enters samādhi and scrutinizes both directions through ignorance, then unstable five aggregates and liberation/awakening. No numbered jhāna specified; no old-city narrative in target passage."
     },
     {
       "from": "sn12.65",
       "relation": "resembling",
       "to": "t4",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t4.html",
+      "alignment": "T I 159a27–160a29: seven Buddhas' names/families/lifespans/retinues and ship-pilot simile; no causal inquiry or old-city narrative. Indirect family resemblance."
     },
     {
       "from": "sn12.65",
@@ -4089,7 +4183,9 @@
       "relation": "full",
       "to": "sa354",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "alignment": "T II 99b20–c03: fourfold knowledge of six senses prerequisite for overcoming contact and later links; ends with compressed groups through formations. Different emphasis from SN12.71–81 defining true ascetics and realization, no separate verification of every numbered discourse."
     },
     {
       "from": "sn12.71-81",
@@ -4122,14 +4218,18 @@
       "relation": "full",
       "to": "sa367",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa367.html",
+      "alignment": "T II 101b09–16: diligent meditative reflection and inner calming show ageing/death through formations, their fourfold knowledge, impermanence, conditioned and influx-affected. SN12.83 is abbreviated teacher-seeking on birth, not identical practice wording; thematic correspondence, not one-to-one formula."
     },
     {
       "from": "sn12.84",
       "relation": "full",
       "to": "sa368",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa368.html",
+      "alignment": "T II 101b18–23: cultivate immeasurable samādhi with focused mindfulness; know ageing/death through formations as impermanent, conditioned and influx-affected. SN12.84 seeks teacher concerning becoming; significant mismatch of practice wording; catalogue full not a scholarly verdict."
     },
     {
       "from": "sn22.101#1.1",
@@ -4235,21 +4335,27 @@
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t2.html",
+      "alignment": "T I 150a07–154b01: seven Buddhas and Vipassī's birth/childhood; 152a15–19 path-group list; no causal inquiry or ancient city. Paired narrative continuation is T3; indirect thematic family only."
     },
     {
       "from": "t3",
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t3.html",
+      "alignment": "T I 155c25–156c07: Vipassī repeatedly enters samādhi and scrutinizes both directions through ignorance, then unstable five aggregates and liberation/awakening. No numbered jhāna specified; no old-city narrative in target passage."
     },
     {
       "from": "t4",
       "relation": "resembling",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t4.html",
+      "alignment": "T I 159a27–160a29: seven Buddhas' names/families/lifespans/retinues and ship-pilot simile; no causal inquiry or old-city narrative. Indirect family resemblance."
     },
     {
       "from": "t499",
@@ -4265,28 +4371,36 @@
       "relation": "full",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml",
+      "alignment": "T XVI 826b10–827b19: reciprocal consciousness/name-and-form in arising; cessation reaches ignorance; ancient city and fourfold knowledge explicitly including ignorance, old road not enumerated as eight factors here."
     },
     {
       "from": "t714",
       "relation": "full",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml",
+      "alignment": "T XVI 827c01–828c26: mind turns at consciousness, without explicit reverse link; cessation to ignorance; old path explicitly eight factors, fourfold knowledge ageing-and-death through formations."
     },
     {
       "from": "t715",
       "relation": "full",
       "to": "sn12.65",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml",
+      "alignment": "T XVI 829a10–830b10: collected observation (定心觀察) and reciprocal arising, cessation to ignorance; old road/armour/city identified with eightfold path. Unusual 829b18 consciousness conditions formations and 830b04 formations cessation followed by ignorance cessation retained as textual variants."
     },
     {
       "from": "t757#t0591c16-#t0597c25",
       "relation": "resembling",
       "to": "sn12.21-22",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_eighth_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0757.xml",
+      "alignment": "T17 591c16–597c25; relevant formula at 593b12–c10: ten powers and four fearlessnesses, lion's roar and Brahma wheel. Context is Sunakkhatta's accusations in a Mahāsīhanāda-like discourse, not the specific SN12.21–22 aggregate and conditionality exposition. Targeted passage review."
     },
     {
       "from": "uf10",
@@ -4304,6 +4418,10 @@
     {
       "path": "_maintainers/jhana/parallel-inventory-20261227/review-sn12-14-16-20261230.json",
       "scope": "Reuse SN12.68/SĀ351 with identical pins; no new review claimed."
+    },
+    {
+      "path": "study/paticcasamuppada/index.html#city-parallels-map",
+      "scope": "Reuse of SF6 composite original-text review. MAV2003 related but not exact Fukita 1982 SF28; no certification of that edition."
     }
   ],
   "direct_context": [
@@ -5339,15 +5457,257 @@
       "path": "html_text/lzh/vinaya/lzh-mg-bu-vb/lzh-mg-bu-vb-pc/lzh-mg-bu-vb-pc41.html",
       "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-mg-bu-vb/lzh-mg-bu-vb-pc/lzh-mg-bu-vb-pc41.html",
       "note": "Mahāsāṃghika Vinaya t0362b26–t0363b26: divine eye, past lives and formless asked, not four form jhānas; 法智 then 比智, not identical Pāli terms; Dhamma eye, probation and confession."
+    },
+    {
+      "pali": "sn12.21-22",
+      "witness": "mn12",
+      "scope": "targeted original-text passage",
+      "blob": "56ae6cd78b5af98c854154408e4af9ad2cae738a",
+      "path": "root/pli/ms/sutta/mn/mn12_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn12_root-pli-ms.json",
+      "note": "MN12:9–27 explicitly enumerates ten powers and four confidences; formula of lion's roar and turning Brahma wheel corresponds, not the combined aggregate/conditionality exposition in SN12.21–22. Targeted comparison, not full discourse alignment."
+    },
+    {
+      "pali": "sn12.21-22",
+      "witness": "t757",
+      "scope": "targeted original-text passage",
+      "blob": "a69eeaa35b0f19956ac5d9be1ec10e6b376d02ab",
+      "path": "T/T17/T17n0757.xml",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0757.xml",
+      "note": "T17 591c16–597c25; relevant formula at 593b12–c10: ten powers and four fearlessnesses, lion's roar and Brahma wheel. Context is Sunakkhatta's accusations in a Mahāsīhanāda-like discourse, not the specific SN12.21–22 aggregate and conditionality exposition. Targeted passage review."
+    },
+    {
+      "pali": "sn12.24-25",
+      "witness": "sa343",
+      "scope": "original-text body / group alignment",
+      "blob": "3552f1b13aee0f0a285b059370f71cc4c475fe77",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa343.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa343.html",
+      "note": "T II 93b25–94b01: Bhūmi speaks to wanderers, checks with Sāriputta, Ānanda reports; self/other/both/causeless declared unanswered; pleasure/pain depend on contact. Closer to SN12.25 in topic and protagonist, combines SN12.24 wanderer frame; ends with Ānanda's full conditionality summary, not Pāli SN12.25 volitional elaboration."
+    },
+    {
+      "pali": "sn12.24-25",
+      "witness": "sf171",
+      "scope": "original-text body / group alignment",
+      "blob": "caee2fda5e73bd891427e2f43a1fc5a42542d2a7",
+      "path": "html_text/san/sutta/sf/sf171.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf171.html",
+      "note": "Tri22.1–26 agrees broadly with SĀ343: Bhūmika, wanderers, Sāriputra, dependent pleasure/pain and contact, Ānanda report and abbreviated cessation; supplied spans and inconsistent wording at Tri22.15 not silently corrected."
+    },
+    {
+      "pali": "sn12.31-32",
+      "witness": "sa345",
+      "scope": "original-text body / group alignment",
+      "blob": "2d13333f5d0e4f050f5ef4781496619c6c1d1439",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa345.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa345.html",
+      "note": "T II 95b11–c16 matches SN12.31 Ajita quotation, initial silence, arisen/nutriment and cessation, trainee vs liberated, seven-day explanation and dharmadhātu. Does not preserve SN12.32 Kaḷāra dialogue; group label not two full correspondences."
+    },
+    {
+      "pali": "sn12.31-32",
+      "witness": "sf173",
+      "scope": "original-text body / group alignment",
+      "blob": "590a1669af69e990b2cb6fb98ab131fb4d805bde",
+      "path": "html_text/san/sutta/sf/sf173.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf173.html",
+      "note": "Tri24.1–29 matches SN12.31, Ajita quotation and trainee versus no-clinging liberation from influxes; extensive editorial restoration; no SN12.32 narrative."
+    },
+    {
+      "pali": "sn12.35-36",
+      "witness": "sa297",
+      "scope": "original-text body / group alignment",
+      "blob": "ac45368a8c8c1000f1e058c930004d472911fd56",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa297.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa297.html",
+      "note": "T II 84c12–85a10 Great Emptiness: ownership questions, same/different life and body rejected; middle right view; emergence of knowledge as ignorance fades, links uprooted. Form closer to SN12.36 monologue than SN12.35 dialogue."
+    },
+    {
+      "pali": "sn12.35-36",
+      "witness": "sf164",
+      "scope": "original-text body / group alignment",
+      "blob": "0557e0deddd0610799e3e1abe496742d846dc365",
+      "path": "html_text/san/sutta/sf/sf164.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf164.html",
+      "note": "Tri15.1–13 Mahāśūnyatā title, same ownership questions and two extremes, noble supramundane right view and abandonment through knowledge. Closer to SN12.36; no distinct dialogue in extant text."
+    },
+    {
+      "pali": "sn12.49-50",
+      "witness": "sa350",
+      "scope": "original-text body / group alignment",
+      "blob": "a6cb217cf947693d27cd100772dcacb64e16b3cf",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa350.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa350.html",
+      "note": "T II 98b23–28: learned noble disciple no longer asks what conditions arise or cease; knows conditionality and full chain compressed. Does not retain Pāli final titles of right view, stream of Dhamma and door to deathless."
+    },
+    {
+      "pali": "sn12.53-54",
+      "witness": "sa285",
+      "scope": "original-text body / group alignment",
+      "blob": "58d08b52cecaa0763922fce8ef9104c2b555293c",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa285.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa285.html",
+      "note": "Prior read, T II 80 vicinity (see pinned source): pre-awakening inquiry and lamp with delight versus five contemplations, non-fixation. Shares lamp and craving mechanism, not same narrative frame/order."
+    },
+    {
+      "pali": "sn12.53-54",
+      "witness": "sf152",
+      "scope": "original-text body / group alignment",
+      "blob": "93c0e6f1b152f051d2d5e7117b1d51a8820a91a2",
+      "path": "html_text/san/sutta/sf/sf152.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf152.html",
+      "note": "Tri3.1–17 preawakening inquiry, craving in graspable phenomena; most latter text supplied, actual simile not preserved (lacuna). Do not count as direct manuscript attestation of lamp image merely on title."
+    },
+    {
+      "pali": "sn12.55-56",
+      "witness": "sa284",
+      "scope": "original-text body / group alignment",
+      "blob": "7b7061937cf90a9b101f66a4f8bd6fb8e05cc43c",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "note": "Previously read for SN12.58: shared large-tree nourishment and destruction; Chinese introduces consciousness pursuing name-and-form and expanded contemplation, Pāli SN12.55–56 starts at craving."
+    },
+    {
+      "pali": "sn12.55-56",
+      "witness": "sf151",
+      "scope": "original-text body / group alignment",
+      "blob": "fb32ebfbb72ff23c227d1d527af5c5f2b7279fab",
+      "path": "html_text/san/sutta/sf/sf151.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf151.html",
+      "note": "Tri2.1–11, tree and removal, hārakaṃ vijñānaṃ in name-and-form; substantial editorial supplements. Same underlying witness as SN12.58 alignment, not an additional independent witness."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "ea38.4",
+      "scope": "original-text body / group alignment",
+      "blob": "84dd4b478d3b59aee61dd94ba019fc8fd107401a",
+      "path": "html_text/lzh/sutta/ea/ea38/ea38.4.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html",
+      "note": "T II 718a15–c15: all twelve links in arising and cessation, consciousness termed original head, old city, fourfold knowledge including ignorance; explicit final instruction to extinguish six bases, no numbered jhāna and no explicit eight-factor enumeration."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "dn14",
+      "scope": "targeted original-text passage",
+      "blob": "cedafa40199a91d827c61f553a83ce99d5da03cf",
+      "path": "root/pli/ms/sutta/dn/dn14_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json",
+      "note": "DN14:2.17–22: Vipassī in seclusion; wise attention discovers reciprocity in both arising and cessation, calls cessation path to awakening; subsequent contemplation of rise/fall of five grasping aggregates, release without clinging. No old-city simile in this targeted passage."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "da1",
+      "scope": "targeted original-text passage",
+      "blob": "4bdc868ee6d3c048bc03c2101c7326d5b5ffa6cd",
+      "path": "html_text/lzh/sutta/da/da1.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html",
+      "note": "T I 7b04–c08 and 7c09–8b06: Vipassī, wise inquiry of all twelve factors in both directions, no reciprocal turn at consciousness; awakens upon seeing twelve conditions. Verse links aggregate observation and awakening; no ancient-city simile in this passage."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "ea48.4",
+      "scope": "original-text body / group alignment",
+      "blob": "b4daee3c9b467c88c39aa166f7d9f66ff03d48c9",
+      "path": "html_text/lzh/sutta/ea/ea48/ea48.4.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea48/ea48.4.html",
+      "note": "T II 790a07–791b29: seven Buddha names, lifespans, lineages and future Buddhas, no causal inquiry or old-city narrative. Indirect Mahāpadāna-family resemblance, not substantive parallel of Nagarasutta."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "t2",
+      "scope": "original-text body / group alignment",
+      "blob": "dfb4479ba284c4a8f70e6c70fb747d31ec60202c",
+      "path": "html_text/lzh/sutta/da-ot/t2.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t2.html",
+      "note": "T I 150a07–154b01: seven Buddhas and Vipassī's birth/childhood; 152a15–19 path-group list; no causal inquiry or ancient city. Paired narrative continuation is T3; indirect thematic family only."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "t3",
+      "scope": "targeted original-text passage",
+      "blob": "c56789c769ae8a7f231cd59c41b68c565d6048ac",
+      "path": "html_text/lzh/sutta/da-ot/t3.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t3.html",
+      "note": "T I 155c25–156c07: Vipassī repeatedly enters samādhi and scrutinizes both directions through ignorance, then unstable five aggregates and liberation/awakening. No numbered jhāna specified; no old-city narrative in target passage."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "t4",
+      "scope": "original-text body / group alignment",
+      "blob": "0e293768c31c1d6a12ff0dcd8ed6785dcb68ec43",
+      "path": "html_text/lzh/sutta/da-ot/t4.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t4.html",
+      "note": "T I 159a27–160a29: seven Buddhas' names/families/lifespans/retinues and ship-pilot simile; no causal inquiry or old-city narrative. Indirect family resemblance."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "t713",
+      "scope": "original-text body / group alignment",
+      "blob": "0c25548284cef55b4ae14a762193e80adc357627",
+      "path": "T/T16/T16n0713.xml",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml",
+      "note": "T XVI 826b10–827b19: reciprocal consciousness/name-and-form in arising; cessation reaches ignorance; ancient city and fourfold knowledge explicitly including ignorance, old road not enumerated as eight factors here."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "t714",
+      "scope": "original-text body / group alignment",
+      "blob": "483b8217470a90a068ce73ae7b1ee87bc7215caf",
+      "path": "T/T16/T16n0714.xml",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml",
+      "note": "T XVI 827c01–828c26: mind turns at consciousness, without explicit reverse link; cessation to ignorance; old path explicitly eight factors, fourfold knowledge ageing-and-death through formations."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "t715",
+      "scope": "original-text body / group alignment",
+      "blob": "e7bbd4dfe8f6e30bb8e471b03f24837d250b5d96",
+      "path": "T/T16/T16n0715.xml",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml",
+      "note": "T XVI 829a10–830b10: collected observation (定心觀察) and reciprocal arising, cessation to ignorance; old road/armour/city identified with eightfold path. Unusual 829b18 consciousness conditions formations and 830b04 formations cessation followed by ignorance cessation retained as textual variants."
+    },
+    {
+      "pali": "sn12.71-81",
+      "witness": "sa354",
+      "scope": "original-text body / group alignment",
+      "blob": "8e72c9748e0ae2b31b19e5ad9ef329c4e4222290",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "note": "T II 99b20–c03: fourfold knowledge of six senses prerequisite for overcoming contact and later links; ends with compressed groups through formations. Different emphasis from SN12.71–81 defining true ascetics and realization, no separate verification of every numbered discourse."
+    },
+    {
+      "pali": "sn12.83",
+      "witness": "sa367",
+      "scope": "original-text body / group alignment",
+      "blob": "89c304c3535a839a3134e3fdd841e885b41fceaa",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa367.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa367.html",
+      "note": "T II 101b09–16: diligent meditative reflection and inner calming show ageing/death through formations, their fourfold knowledge, impermanence, conditioned and influx-affected. SN12.83 is abbreviated teacher-seeking on birth, not identical practice wording; thematic correspondence, not one-to-one formula."
+    },
+    {
+      "pali": "sn12.84",
+      "witness": "sa368",
+      "scope": "original-text body / group alignment",
+      "blob": "14518f2a1f3188aed7de0cb5fb466bcfed59c70c",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa368.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa368.html",
+      "note": "T II 101b18–23: cultivate immeasurable samādhi with focused mindfulness; know ageing/death through formations as impermanent, conditioned and influx-affected. SN12.84 seeks teacher concerning becoming; significant mismatch of practice wording; catalogue full not a scholarly verdict."
+    },
+    {
+      "pali": "sn12.65",
+      "witness": "sf6",
+      "scope": "reused earlier EBS electronic composite edition review",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm",
+      "note": "Reused from EBS paticcasamuppada/index.html#city-parallels-map: Bongard-Levin et al. 1996 NagSū I.4–15, 16–27, 34–37 composite edition: reciprocal arising, cessation to ignorance, eightfold path and fourfold knowledge. No fresh facsimile or edition inspection in eighth pass; overlapping fragments not independent."
     }
   ],
   "gaps": [
-    "3 received files not yet reviewed; 68 catalogue directions unreviewed; 8 SF254/255 unavailable, 2 SF256 opening-group exact alignment pending, 2 SF257 suspected bibliographic mislink, 44 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
+    "All 75 received Pāli files read/reused. 14 catalogue directions unreviewed; 8 SF254/255 unavailable, 2 SF256 opening-group exact alignment pending, 2 SF257 suspected bibliographic mislink, 44 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
   ],
   "source_gaps": [
     "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
     "SF256: Waldschmidt 1957a pp.372–401, DOI 10.25673/111205. SN12.57 alignment verified by diplomatic transcription pp.382–383 and restoration pp.383–388 (scans pp.382,383,386,388 inspected); SF150 is subsequent edition of same text, not independent. P.379 identifies Sūtra 16 with SĀ298 and SN12.2 but direct Sanskrit alignment for SN12.1–2 remains pending. Sūtra 2 fragments additionally match SN12.58/SF151. Editorial vibhava uncertain (p.386 n.2).",
     "SF257: legacy catalogue cites Waldschmidt 1957b, Sūtra 25 of the Nidānasaṃyukta, BSOAS 20:569–579, DOI 10.1017/S0041977X00062133. 1957a p.381 identifies Sūtra 25 with SĀ346 and AN10.76, not SN12.57. Full 1957b article not accessed; metadata mismatch pending, do not treat as additional independent witness.",
-    "SN12.65: extended resemblance/full catalogue witnesses DN14, DĀ1, EĀ38.4, EĀ48.4, T2–4, T713–715, SF6/10/28/35/94, SHT-Sutta1 and UF10 remain unreviewed in this pass; five SF files not located in pinned sc-data. Retrieve and distinguish overlap, editions and genuinely independent witnesses before closure."
+    "SN12.65 remaining editions: SF10 Cooper 1980 Pali Buddhist Review 5.3:53–58; SF28 Fukita 1982 Bukkyō Shigaku Kenkyū 24/2:26–43 (bibliography https://dlbs.liberal.ntu.edu.tw/jp/search/search_detail.jsp?seq=224216); SF35 Fukita 1988b Sankō Bunka Kenkyūsho Nenpō 20:27–49; SF94 Lévi 1910 Journal Asiatique 16:438–440; SHT Sutta 1 multi-fragment inventory; UF10 Shōgaito 1998:375–378. Catalogue metadata read via SuttaCentral API, no edition texts obtained in this pass. UF10 modern catalogue identifies SI1837/verso as DĀ1 T I 5a22–6b7, earlier than the causal inquiry T I 7b04–c08; exact source edition needed before verdict. See https://toyo-bunko.repo.nii.ac.jp/record/7510 (Catalogue of the Old Uyghur Manuscripts, vol 1, entry 0002). SF94 overlaps with Tripāṭhī's SF154 edition; no new manuscript count until diplomatic source collation.",
+    "SN12.21–22: SHT-Sutta36 not examined; MN12 and T757 targeted lion's-roar formula evaluated as resemblance. SĀ367/368 group catalogue alignment to SN12.83/84 is only thematic; assess additional SN12.93–213 contextual relations without fabricating catalogue links."
   ]
 }
