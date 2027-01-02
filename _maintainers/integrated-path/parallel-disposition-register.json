@@ -1762,11 +1762,11 @@
           "scope": "T II 183c27–184a07; wisdom roof ridge"
         },
         {
-          "id": "sa677-678",
+          "id": "sa677 / sa678 (sa677-678)",
           "relationship": "full",
           "status": "reviewed",
           "evidence": "IP-41",
-          "scope": "T II 185c20–186a01; both Chinese originals, trainee powers"
+          "scope": "T II 185c20–186a01; both Chinese originals, trainee powers; SĀ678 received abbreviated, both exact reader anchors now alias-mapped IP-177."
         },
         {
           "id": "ea32.1",
@@ -2193,7 +2193,7 @@
           "relationship": "full / full illness section",
           "status": "bounded",
           "evidence": "IP-102",
-          "scope": "Wal19.9 partly preserved; Wal14.13 supplied entirely; owner IP-43 other loci"
+          "scope": "Wal19.9 partly preserved; Wal14.13 supplied entirely; owner IP-43 other loci IP-60 Wal15.10 exact four-base/lifespan expression unmarked as supplied; Wal15.13 partly supplied, 16.13–15 sustaining/relinquishing distinct formations, verse absent at that locus."
         },
         {
           "id": "t1451.35 / t1451.36; D6",
@@ -2210,11 +2210,11 @@
           "scope": "Complete Pāli original; open teaching, own/Dhamma refuge defined through four establishments, no seven-group list"
         },
         {
-          "id": "an8.68–70",
+          "id": "an8.68 / an8.69 / an8.70 (an8.68–70)",
           "relationship": "resembling range",
           "status": "reviewed",
           "evidence": "IP-102",
-          "scope": "AN8.68 truthfulness in seeing/hearing etc; AN8.69 eight assemblies; AN8.70 owner IP-59; do not extend parallel to all three topics"
+          "scope": "AN8.68 truthfulness in seeing/hearing etc; AN8.69 eight assemblies; AN8.70 owner IP-59; do not extend parallel to all three topics; exact AN8.70 body reader anchor, direct full received AN8.70 IP-59, eight earthquake causes follow verse; not full match with SN51.10/Ud6.1."
         },
         {
           "id": "sn51.10 / ud6.1",
@@ -7727,15 +7727,75 @@
           "scope": "Restricted JSTOR chapter; lines1–6 practice locus reported, not directly read."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn51.10#18.1",
+        "ud6.1#17.1",
+        "an8.70#10.4",
+        "dn16#3.10.4"
+      ],
+      "notes": "Frozen row50 full verse-only anchor network, not full discourse or prose four-base list; row2368/6316 body relations separately dispositioned in DN16 scope and IP-175 earthquake family. Exact primary passage reviews reused, not fresh edition collation. T213 catalogue locus 26.34 is a different verse; original matching verse is 26.35.",
+      "endpoints": [
+        {
+          "id": "sn51.10#18.1 / ud6.1#17.1 / an8.70#10.4 / dn16#3.10.4",
+          "relationship": "full shared verse section",
+          "status": "reviewed",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "IP-59/62 direct received Pāli verse occurrences; AN8.70:10.4–7, DN16:3.10.4–7; kavacamivattasambhavan received wording; no independent language confirmation."
+        },
+        {
+          "id": "uv26#uv26.30",
+          "relationship": "full verse section",
+          "status": "bounded",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "Direct Sanskrit pinned blob c7246d429d3fe781e2e47dc870bfb6122b79d806; unclear notation retained, egg/shell imagery."
+        },
+        {
+          "id": "sag#sag28",
+          "relationship": "full verse section",
+          "status": "bounded",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "Direct Sanskrit blob 93e91425269a0f6011f07189ea6a45ae1f18516e, verse scope only."
+        },
+        {
+          "id": "uv-kg26#vuv578",
+          "relationship": "full verse section",
+          "status": "bounded",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "Direct Tibetan blob 6085e0518b89133de744080e8d9177eacbad24a8, egg/shell imagery; received translation not independent manuscript collation."
+        },
+        {
+          "id": "t212.27#vgns27.30",
+          "relationship": "full verse section",
+          "status": "bounded",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "Direct Chinese T IV735c03–04, blob 00d7bf37412f8924370d023d409ad257ab85f750, egg/membrane imagery."
+        },
+        {
+          "id": "t213.26#vgns26.34",
+          "relationship": "catalogue wrong verse",
+          "status": "excluded",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "Direct T IV791a26–27 is an entirely different verse; excluded as attestation of row50 verse, not unreviewed."
+        },
+        {
+          "id": "t213.26#vgns26.35",
+          "relationship": "corrected full verse section",
+          "status": "bounded",
+          "evidence": "IP-177 reuse IP-59/60/62 exact original reviews and frozen row50",
+          "scope": "Direct T IV791a28–29, blob f97119fd40c493c7e1822dee49f01f6aeeda6805; exactly matches T212 wording, not proof of independent recensions."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 84,
+    "families": 85,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 413,
-      "bounded": 450,
+      "reviewed": 414,
+      "bounded": 455,
       "unavailable": 48,
-      "excluded": 69,
+      "excluded": 70,
       "pending": 0
     }
   },
@@ -7782,6 +7842,7 @@
     "IP-173: five groups: aggregate/sense collectedness, AN10.2/11.2/MĀ43, MN2 body/formula, DN18 support/progression with six exact SHT-sutta37 print constituents and directly reread verse. 74 families/858 dispositions; no new physical collation; further reader-link reconciliation and remaining Tripāṭhī exact transcriptions/live QA.",
     "IP-174: four groups AN5.168 family 19 bodies, AN5.134–136 contextual aspirations, AN5.115/256 stinginess with selected Chinese/formula and SF253 supplied exclusion, AN5.170/SĀ484. Six pinned Pāli units directly rechecked; remaining prior direct owner originals reused. 78 families/896 dispositions; open MN115 body and other reader-link reconciliation, Tripāṭhī exact edition/visual/live QA.",
     "IP-175: MN115 family with original-owner reuse, AN1.268–277 and DN28/MN115 sections direct, Q963/Q5595 limited prior printed checks; MN112/MĀ187, DN26/DĀ6/MĀ70 and SHT V1333/1334 exact prior print, MĀ36/EĀ42.5 earthquake context. 81 families/924 dispositions. Short later quotation leads and exact T1509 locus unreviewed, no early list attestation claim; remaining reader-link groups DN2, DN3/DN8, AN3.21, plus exact Tripāṭhī and visual/live final QA.",
-    "IP-176: DN2/DN3/DN8 source-link body groups, exact known print constituents and AN3.21 contextual owner review reconciled. Preserve differing king/teacher outcomes and distinct lists; no new original Tibetan or manuscript collation. Exact D6 da191a, Peking ce238a, SF1, full Pelliot and Saindhavī text remain unavailable or unacquired in prior dossiers. Re-audit current reader links and final bilingual/live QA."
+    "IP-176: DN2/DN3/DN8 source-link body groups, exact known print constituents and AN3.21 contextual owner review reconciled. Preserve differing king/teacher outcomes and distinct lists; no new original Tibetan or manuscript collation. Exact D6 da191a, Peking ce238a, SF1, full Pelliot and Saindhavī text remain unavailable or unacquired in prior dossiers. Re-audit current reader links and final bilingual/live QA.",
+    "IP-177: all 291 normalized direct SC/SC-data/Bilara reader source IDs reconciled after exact sa678 and an8.70 alias correction, verse-only row50 seven dispositions with corrected T213 locus. Static reader QA at 585975046cb3b327ba61c50d1e16e17a7fe03db7: 54 local links path-resolve, 31 cross-page anchored links exact id/name verified across 10 current target files, 119 unique IDs and no dangling same-page hash. Locale JSON valid, 739 nonempty string entries, 337 selected textual elements scan with split status lead only among eligible >50-char unlinked matches. Runtime visual/locale and actual live still unverified; executor/browser unavailable. No blanket corpus exhaustiveness conclusion."
   ]
 }
