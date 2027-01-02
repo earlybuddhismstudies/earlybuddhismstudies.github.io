@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-02",
+  "status": "bounded substantive cross-recension control; all six received major Vinaya lineages represented, not all passages or independent witnesses collated",
+  "previous": "uddana-ksudrakavastu-second-group-20270102.json",
+  "scope": "Four additional Chinese Vinaya recensions; directly read the entire specified local bowl-law sections and origin stories; candidate and physical-juan boundaries distinguished. Previous directly read Pāli and Mūlasarvāstivāda D/C comparisons reused; not new independent readings of those witnesses.",
+  "sources": {
+    "previous_ebs_pin": "uddana-remaining-recensions-20261229.json and uddana-vinaya-and-dirgha-20261229.json: CBETA xml-p5 revision 7a838f655fbcc8232caccf9c155857e658452779; earlier general marker screening, no specific bowl locators",
+    "current": "DILA CBETA normalized Taishō line-numbered text, pin below; alternative electronic representation, not a second independent textual tradition; prior XML edition not rechecked for this passage",
+    "mahisasaka": {
+      "repository": "DILA-edu/cbeta-normal-text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1421/026.txt",
+      "blob_sha": "2caaf5de7d6540c8b5e410a8fe71590b28191900",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1421/026.txt"
+    },
+    "dharmaguptaka_51": {
+      "repository": "DILA-edu/cbeta-normal-text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1428/051.txt",
+      "blob_sha": "046ebfefd89c43328f460b4d9d6a0e42c2ee0928",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1428/051.txt"
+    },
+    "dharmaguptaka_52": {
+      "repository": "DILA-edu/cbeta-normal-text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1428/052.txt",
+      "blob_sha": "c8e90a2fc6d935002e4278a7528e07b3138adb5e",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1428/052.txt"
+    },
+    "sarvastivada": {
+      "repository": "DILA-edu/cbeta-normal-text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T23/T23n1435/037.txt",
+      "blob_sha": "685411517528afbadfbb932bb2baa2c94858a4dc",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1435/037.txt"
+    },
+    "mahasamghika": {
+      "repository": "DILA-edu/cbeta-normal-text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1425/029.txt",
+      "blob_sha": "35e264a0cbcb8f1da0e2efec418e86ec3e41a1c7",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1425/029.txt"
+    }
+  },
+  "comparisons": [
+    {
+      "witness": "Mahīśāsaka T 1421 juan 26, fifth division miscellaneous",
+      "read": [
+        "T XXII 169c14–170a17",
+        "170a17–170c24"
+      ],
+      "bowl": "Setting Sumā: bowl manufacture 169c14–21. Prohibits gold, silver, seven treasures, ivory/tooth, copper, stone, wood; dukkaṭa for gold through stone, thullaccaya for wooden bowl; after separate nun's copper-bowl case explicitly permits three named kinds (iron, earthenware, Sumā; 170a1–3). Sumā need not be a third material: compare Dharmaguptaka explicit reduction.",
+      "origin": "Two distinct Licchavi sandalwood gifts: first ordinary donation in Vesālī, rejected by Buddha as outsider bowl, community may break for incense; second on high pole for person with power, Piṇḍola and Moggallāna dialogue, Piṇḍola takes and gives to community, same reuse as incense (170a3–17). No reprimand or public-display rule in that immediate bowl episode.",
+      "separate_rule": "Adjacent different story, 170a17–170c24: four monks seek to convert Bhaddiya and his sister, the latter threatened by airborne stone; Piṇḍola rebuked and displaying supernatural powers prohibited with dukkaṭa at 170c21–24. The rock motif is in this episode, not the bowl retrieval, unlike Dharmaguptaka. This is a concrete alternative arrangement, not proof one version split or merged the stories.",
+      "mnemonic": "No local verse summary adjoining these cases or at juan end (176c22–23); narrow cue-marker scan only, do not infer no summary in the tradition."
+    },
+    {
+      "witness": "Dharmaguptaka T 1428 juan 51–52, miscellaneous skandhaka",
+      "read": [
+        "T XXII 946b13–946c25 (following rival challenge opening through 947a10)",
+        "951c21–952c23"
+      ],
+      "origin": "Unnamed Rājagṛha wealthy householder, disciple of six teachers; Piṇḍola urged by Moggallāna, flies seven times carrying rock, receives bowl and food. Reprimand, dukkaṭa for public display to laypeople, possession of sandalwood bowl prohibited, already made bowl may be broken/shared for eye medicine (946c17–25), closely comparable to Pāli. Subsequent rival challenge narrative intervenes.",
+      "bowl": "Separate juan 52 block palace timber offered by Bimbisāra: wooden bowl prohibited as outsider practice; stone reserved to Tathāgata with thullaccaya for monks; precious materials disallowed (951c21–952a15). Iron permitted 952b20–22. Sumā manufactured from clay, additional named kinds, six explicitly listed, then reduced to two (iron and earthenware) 952c3–23. Red bowl allowed here.",
+      "mnemonic": "Story and materials separated by intervening prose, including physical fascicle break; 雜揵度 continuation at 951b12; no local verse summary identified in selected passages or endings, not comprehensive negative finding.",
+      "related": "Licchavi jewel bowl filled with sandalwood powder, Buddha declines container but accepts powder; offered to Saccaka, fatal insult narrative and five speech principles with verse (952a16–952b19). Compare Mahāsāṃghika jewel story and Mahīśāsaka first sandalwood gift, but distinguish material, outcome, and type of verse."
+    },
+    {
+      "witness": "Sarvāstivāda T 1435 juan 37, sixth recitation miscellaneous",
+      "read": [
+        "T XXIII 268c12–269b14"
+      ],
+      "origin": "Named wealthy householder Jyotiṣka (樹提), wood from seagoing trader, challenge not using ladder/staff, rivals withdraw; Piṇḍola in concentration extends hand from seat, unlike Pāli/Dharmaguptaka airborne retrieval and like D/C hand extension although monk differs. Public-display rebuke followed by lifetime ban on living in Jambudvīpa and transfer in the story to Godānīya (瞿耶尼), 269a25–b5. Do not equate this narrative sanction with the Pāli/Dharmaguptaka offence formula.",
+      "bowl": "Separate assembly soon afterwards prohibits eight: gold, silver, glass/vaidūrya term 琉璃, maṇi jewels, copper, tin/white metal 白鑞, wood, stone; dukkaṭa, two allowed iron and earthenware (269b5–8). No reuse instruction in this local bowl account. Earthenware repair follows 269b8–14.",
+      "mnemonic": "Immediate eight-plus-two legal enumeration, not shown to be a separate uddāna; selected fascicle closing 271c6 is book/recitation label. No local verse summary identified in read block."
+    },
+    {
+      "witness": "Mahāsāṃghika T 1425 juan 29",
+      "read": [
+        "T XXII 461b19–462c5, entire locally headed bowl-law section",
+        "464c3–6, fifth varga closing mnemonic and adjacent boundary"
+      ],
+      "origin": "Bowl-law begins with Buddha's four stone bowls from guardians, then clay permission, manufacture, regional bowls and iron permission. Ajātaśatru's new hall inspected by monks, timber scraps prompt wooden bowls gift; prohibited for accumulating grease/dirt and outsider emblem (462a6–14), not a Piṇḍola high-pole episode. Licchavi gem bowl also declined and given to Saccaka, ending in fatal insult account and references to prior-birth stories (462a14–b15). No high-pole competition in the complete local bowl-law section; other locations not exhaustively searched.",
+      "bowl": "Iron and earthenware expressly allowed (462a28), jewel bowl forbidden, red bowl disallowed (461c19–20, contrast Dharmaguptaka). No one common numerical prohibition list in this block; distinct origin stories articulate similar material restrictions.",
+      "mnemonic": "鉢法 topical heading at 461b19–20 and closure 是名鉢法 at 462c4–5; fifth varga retrospective mnemonic at 464c3–6, second line includes 沙彌法鉢法 ('novice rules, bowl rules'), followed by porridge and other food/drink rules. This indexes the complete topical block without naming the actors, story, material count or individual rules."
+    }
+  ],
+  "cross_recension_results": [
+    "The same iron/earthenware permission is directly attested in all six received major recensions examined, while Mahīśāsaka names Sumā as a third type and Dharmaguptaka explicitly has six named types reducible to two material classes. Do not conflate taxonomic levels or treat Sumā as a separate material by default.",
+    "The Mahīśāsaka placement of the public-power prohibition after a distinct conversion story and the airborne stone motif there counter the assumption that the disciplinary rule has invariant origin or mnemonic index; Pāli/Dharmaguptaka put the motif in the bowl episode.",
+    "Dharmaguptaka and Mahāsāṃghika separately attested palace-timber and Licchavi jewel-bowl stories, with differing kings/details; Mahīśāsaka first gift is sandalwood. Contextual relationship is stronger than identity of entire narratives; direction or date unresolved.",
+    "Mahāsāṃghika's topic-level closing mnemonic is a fourth strategy alongside D numerical/legal cue, C narrative title, and Pāli material cues. Sarvāstivāda's eight and two are legal enumerations, not demonstrated mnemonic verses. Distinct sanctions and material taxonomies prevent doctrinal/legal homogenization.",
+    "The shared restraint over prestige objects, avoidance of outsider marks and simple usable materials is described by these sources in distinct ways. Received origin stories and legal stipulations are not direct records of event date, sequence or universal practice."
+  ],
+  "limits": [
+    "Specific positive primary text passages read; selected chapter-end and narrow formal marker searches do not establish absence anywhere else. No new formal count.",
+    "No independent Sanskrit, Gāndhārī, Peking Q or manuscript image retrieved in this round; Peking P 1035 catalogue identified previously but original text and folios remain unavailable.",
+    "No full diplomatic recollation of CBETA XML or print; current alternate electronic transcription pinned. No local generator or full site QC because executor inaccessible."
+  ],
+  "next": [
+    "Check Mahāsāṃghika alternative names and locations for high-pole and public display story; screen relevant Sanskrit/Gāndhārī witnesses; check Peking P 1035 (Q actual volume to be determined) and direct images.",
+    "Trace full mnemonic sections and corresponding material rules rather than extend a local negative search to an entire lineage.",
+    "Resume third child group D 6 tha 31a4; T 1451 217b20. Other medicine/nail/mango recensions still require content review."
+  ],
+  "summary_sv": "Fyra ytterligare kinesiska Vinayatraditioner granskade: Mahīśāsaka, Dharmaguptaka, Sarvāstivāda och Mahāsāṃghika. Alla sex jämförda huvudtraditioner tillåter järn och lergods, men klassifikationen skiljer sig. Mahīśāsaka nämner tre skåltyper inklusive Sumā; Dharmaguptaka anger sex och sammanför dem uttryckligen till två material. Mahīśāsaka placerar stenmotivet och förbudet mot uppvisning av övernaturliga förmågor i en annan, angränsande berättelse. Mahāsāṃghikas avslutande ämnesminneslista anger 鉢法 (skålregler) och inte en viss berättelse eller ett antal skålar. Fyra mnemoniska strategier är därmed belagda för besläktat material; de är inte bevis för en gemensam ursprunglig ordning."
+}
