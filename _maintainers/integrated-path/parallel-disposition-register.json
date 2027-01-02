@@ -3830,14 +3830,51 @@
           "scope": "Later reception, selected excerpts read by G17, not independent early witnesses."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn22.102",
+        "sa270"
+      ],
+      "notes": "IP-31 whole Pāli and Chinese bodies reviewed previously; IP-139 newly identified D4060 quotation from ethical-purification owner, not unique full discourse or later commentary authority. Q5561 exact edition not collated.",
+      "endpoints": [
+        {
+          "id": "sn22.102",
+          "relationship": "seed / full",
+          "status": "reviewed",
+          "evidence": "IP-31",
+          "scope": "Whole received Pāli :1.2–12.7; aggregate development and distinctive list/similes"
+        },
+        {
+          "id": "sa270",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-31",
+          "scope": "T II 70c02–71a03 whole original; distinct practice instruction and list"
+        },
+        {
+          "id": "d4060#shi22a5-23a3",
+          "relationship": "newly identified partial quotation (owner)",
+          "status": "bounded",
+          "evidence": "IP-139",
+          "scope": "Derge electronic text owner direct review lines331–345; six abandoned items and eight similes; not concluding aggregate instructions"
+        },
+        {
+          "id": "q5561#corresponding-quotation",
+          "relationship": "edition counterpart (not independent discourse)",
+          "status": "unavailable",
+          "evidence": "IP-139",
+          "scope": "Exact Peking printed corresponding locus not collated in owner review; no independent variant claim"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 42,
+    "families": 43,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 182,
-      "bounded": 203,
-      "unavailable": 50,
+      "reviewed": 184,
+      "bounded": 204,
+      "unavailable": 51,
       "excluded": 48,
       "pending": 0
     }
@@ -3853,6 +3890,7 @@
     "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings.",
     "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation.",
     "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open.",
-    "IP-137: G17 owner truth-oriented thought, speech, collectedness and gradual/non-gradual penetration; grouped exact body/formula and later mention dispositions. No new physical edition access."
+    "IP-137: G17 owner truth-oriented thought, speech, collectedness and gradual/non-gradual penetration; grouped exact body/formula and later mention dispositions. No new physical edition access.",
+    "IP-139: SN22.102/SĀ270 bounded D4060 quotation identified by ethical-purification owner; Q5561 printed edition open. IP-140 Arthavistara contextual learning support, owner full AvDh edition/fragment work continuing; not an asserted path-list parallel."
   ]
 }

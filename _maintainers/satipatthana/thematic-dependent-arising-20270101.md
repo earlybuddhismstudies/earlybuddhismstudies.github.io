@@ -175,3 +175,7 @@ T6 T I178c27–179a21 owner G18 directly connects four efforts, four internal/ex
 
 ### #90 cross-study checkpoint 40
 G17 direct owner SN56.7/SĀ409–410 and SN56.10/SĀ411 show redirection of thought and speech toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness and seclusion expressly cultivated toward truth knowledge. Distinct from universal satipaṭṭhāna definition. SN56.30 truth entailment and SN56.32/SĀ397/SĀ435 differ in gradual penetration wording; do not identify entailment with timed simultaneity. IP-137.
+
+
+### #90 cross-study checkpoint 44
+IP-139: D4060 shi22a5–23a3 partial Tibetan quotation correlates strongly with SĀ270 six abandoned items and eight similes in order; SN22.102 has different lists. Full Pāli/Chinese concluding practice aggregate arising/disappearance or impermanence IP-31 not preserved in Tibetan quotation. Supports conditional contemplation and relinquishment; no unique twelve-link or satipaṭṭhāna identity. IP-140 Arthavistara listening toward confidence, joy, collectedness and ending doubt in D318/T97/T98, not D4060 excerpt sequel; other training context not labelled satipaṭṭhāna. Source owner retains exact edition gaps.
