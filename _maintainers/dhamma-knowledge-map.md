@@ -278,3 +278,7 @@ IP-128 confirms individually failed original-text routes for 30 SHT entries and 
 
 ### Integrated-path #90 checkpoint 38 — consolidated adjudication
 Strong coordinated-training thesis, qualified functional diagnostic/conditional/contemplative/developmental synthesis, no exclusive twelve-link definition of satipaṭṭhāna. SN22.56/SĀ41, SN22.89/SĀ103, SN45.155/SN47.40 and MN149/SĀ305 maintain distinct scope, stages and explicit fulfilment. Research Findings RV-02, CP-06, CO-01, CO-02, CO-10 and Early Buddhist Path guide now carry bounded source-linked updates. Public map already distinguishes conditionality, designation, appropriation and remaining I-am; no graph-edge or grade promotion. IP-130–132.
+
+
+### Integrated-path #90 checkpoint 39 — owner reconciliation
+SF285 Wille2002 pp17–24 exact print access resolved by True Dhamma owner, bounded five groups/four manuscripts; SF268 aliases MPS §25 digital original, print open. T6 Ambapālī instruction explicitly four efforts/four contemplations/ethical discernment, also seated collectedness; DN16 different placement. SN35.245/SĀ1175/Up6078 city mapping varies, received Chinese 正觀 vs editorial 止觀; related RS20.1 six sensory gates/conditioned feelings/guard inference, not full counterpart. Relations: functional integration, context, differentiated metaphor; no identity or universal order. IP-133–135.

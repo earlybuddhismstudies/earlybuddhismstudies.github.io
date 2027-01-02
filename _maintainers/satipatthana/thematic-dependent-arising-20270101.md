@@ -167,3 +167,7 @@ IP-128: the 30 SHT-sutta5 catalogue constituents and five SF289 printed pages st
 
 ### #90 cross-study checkpoint 38 — consolidated assessment
 Conditional contemplation is a major function of the four establishments, not an exclusive definition as twelve-link contemplation. The aggregate and sensory domains provide directly overlapping objects/functions in selected texts; MN149/SĀ305 differs in full understanding object; SN22.89/SĀ103 differentiates remaining conceit and attainment. MN118/SĀ810 and SN47.42/SĀ609 preserve distinct objects and conditions. Parent summary and Research Findings CP-06/CO-01 now reflect qualified adjudication; #82 retains its source ownership and unresolved access gaps. IP-130–132.
+
+
+### #90 cross-study checkpoint 39
+T6 T I178c27–179a21 owner G18 directly connects four efforts, four internal/external contemplations and distinguishing what should/should not be done with a concrete sensory encounter, monastic anti-lust setting; T6 also positively names seated collectedness. SN35.245/SĀ1175/Up6078 G19 shows contrasting city-simile assignments and seated reflection or inner equipoise; SĀ received 正觀 separate from editorial 止觀; related Gāndhārī RS20.1 lacks explicit establishment or messenger mapping. Do not equate all sense contemplation with an exclusive twelve-link or passive/technical definition. IP-134–135.
