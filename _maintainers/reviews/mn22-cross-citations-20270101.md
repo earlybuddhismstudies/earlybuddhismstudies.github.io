@@ -39,3 +39,7 @@ Chinese source checksums (EBS registered source files, not transcript copies):
 - sa269: f9e76f2d52903bb262d05fb233a9d5f224be8a8e35baa9a4eb12e3f56c01424b
 - sa274: 311b626fbd0049b4289079d9129801dd638450211714ba86c839f956bafa0fe0
 - sa1172: 51017b698405b40a324ff2c9d72911d0689afd14151c8083e9319187b39fabdb
+
+## 2027-01-02 catalogue lead
+
+[Senior 5, CKM237](https://gandhari.org/main/plugins/catalog/?search=CKM0237&section=manuscripts) has been identified in the Baums–Glass catalogue (birch bark; catalogue date 140 CE; frame 5.1–2; University of Washington). The catalogue listing and bibliographic record were actually consulted, not the original lines Glass 2007 p.136 ll.18–19. The earlier unreviewed-source designation therefore remains.
