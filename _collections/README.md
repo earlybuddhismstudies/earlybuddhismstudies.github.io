@@ -126,3 +126,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Systematic explicit-question screen
 
 [uddana-uttaragrantha-peking-prose-screen-20270102.json](uddana-uttaragrantha-peking-prose-screen-20270102.json) records 130/192 eligible candidate groups, 1,574 approximate pairs, 1,086 recognizable answer incipits on both sides, two diagnostic candidates and five direct print checks. Replayed against existing EBS registers with identical results. 62 groups and unclassified or unmatched responses remain open; a class match is not a full-text match.
+
+## 2 January 2027 — Direct boundary controls and expanded screen
+
+[uddana-uttaragrantha-peking-image-bounds-20270102.json](uddana-uttaragrantha-peking-image-bounds-20270102.json) records 24 new controls including the short colophon, on 22 Peking images; [uddana-uttaragrantha-peking-image-screen-20270102.json](uddana-uttaragrantha-peking-image-screen-20270102.json) reports 190/192 bounded candidate groups and four new direct print diagnostics on eight folios. 130 strict and 60 image-assisted groups are distinguished, 2,214 candidate pairs / 1,548 both classifiable. Short 25–26, unmatched/uncertain cases and longer continuation remain open. No relative edition severity or normative legal inference.
