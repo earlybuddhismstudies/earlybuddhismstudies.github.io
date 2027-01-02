@@ -4693,6 +4693,32 @@
       "href": "/study/indriya/index.html",
       "definitions": "/study/indriya/index.html#faculties-powers-map",
       "studyKind": "context"
+    },
+    {
+      "id": "sa495-xinle",
+      "term": "信樂",
+      "label": "Confidence/delight",
+      "labelSv": "Tillit/glädje",
+      "definition": "The initial positive affect in SĀ 495 after established conduct and supporting conditions; not equated with a verbal Pāli regret term.",
+      "definitionSv": "Den inledande positiva affekten i SĀ 495 efter etablerat handlande och stödvillkor; likställs inte med ett pāliord för ånger.",
+      "definitionRefs": "SĀ 495 · T II 129a18–25",
+      "definitionSource": "https://suttacentral.net/sa495/lzh/taisho#t0129a18",
+      "href": "/texts/anguttara-studies.html#an5-168",
+      "definitions": "/texts/anguttara-studies.html#an5-168",
+      "studyKind": "context"
+    },
+    {
+      "id": "sa495-huanxi",
+      "term": "歡喜",
+      "label": "Rejoicing",
+      "labelSv": "Glädje",
+      "definition": "Rejoicing named in the SĀ 495 conditional sequence after confidence/delight; no claim of exact Pāli lexical identity.",
+      "definitionSv": "Glädje som nämns i SĀ 495:s betingade följd efter tillit/glädje; inget påstående om exakt lexikal pāliidentitet.",
+      "definitionRefs": "SĀ 495 · T II 129a18–25",
+      "definitionSource": "https://suttacentral.net/sa495/lzh/taisho#t0129a18",
+      "href": "/texts/anguttara-studies.html#an5-168",
+      "definitions": "/texts/anguttara-studies.html#an5-168",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -38719,6 +38745,481 @@
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa658.html"
         }
       }
+    },
+    {
+      "id": "an5-168-short-conditions-edge-1",
+      "from": "sila",
+      "to": "sammasamadhi",
+      "type": "conditional",
+      "statement": "Conduct provides the supporting condition for right collectedness.",
+      "statementSv": "Handlande ger stödvillkoret för rätt samling.",
+      "limit": "The received text does not state every intermediate condition or a fixed chronology of attainment.",
+      "limitSv": "Den mottagna texten anger inte varje mellanliggande villkor eller en fixerad kronologi för förverkligande.",
+      "sources": [
+        "an5-168-short-conditions"
+      ],
+      "references": {
+        "an5-168-short-conditions": {
+          "label": "AN 5.168:2.1–4",
+          "href": "https://suttacentral.net/an5.168/pli/ms#2.1"
+        }
+      }
+    },
+    {
+      "id": "an5-168-short-conditions-edge-2",
+      "from": "sammasamadhi",
+      "to": "yathabhutananadassana",
+      "type": "conditional",
+      "statement": "Right collectedness supports knowing and seeing as things are.",
+      "statementSv": "Rätt samling stöder kunskap och seende såsom det är.",
+      "limit": "The received text does not state every intermediate condition or a fixed chronology of attainment.",
+      "limitSv": "Den mottagna texten anger inte varje mellanliggande villkor eller en fixerad kronologi för förverkligande.",
+      "sources": [
+        "an5-168-short-conditions"
+      ],
+      "references": {
+        "an5-168-short-conditions": {
+          "label": "AN 5.168:2.1–4",
+          "href": "https://suttacentral.net/an5.168/pli/ms#2.1"
+        }
+      }
+    },
+    {
+      "id": "an5-168-short-conditions-edge-3",
+      "from": "yathabhutananadassana",
+      "to": "nibbidaviraga",
+      "type": "conditional",
+      "statement": "Knowing and seeing as things are supports disenchantment and dispassion.",
+      "statementSv": "Kunskap och seende såsom det är stöder avsmak och lidelsefrihet.",
+      "limit": "The received text does not state every intermediate condition or a fixed chronology of attainment.",
+      "limitSv": "Den mottagna texten anger inte varje mellanliggande villkor eller en fixerad kronologi för förverkligande.",
+      "sources": [
+        "an5-168-short-conditions"
+      ],
+      "references": {
+        "an5-168-short-conditions": {
+          "label": "AN 5.168:2.1–4",
+          "href": "https://suttacentral.net/an5.168/pli/ms#2.1"
+        }
+      }
+    },
+    {
+      "id": "an5-168-short-conditions-edge-4",
+      "from": "nibbidaviraga",
+      "to": "vimuttinanadassana",
+      "type": "conditional",
+      "statement": "Disenchantment and dispassion support knowledge and vision of release.",
+      "statementSv": "Avsmak och lidelsefrihet stöder kunskap och seende om befrielsen.",
+      "limit": "The received text does not state every intermediate condition or a fixed chronology of attainment.",
+      "limitSv": "Den mottagna texten anger inte varje mellanliggande villkor eller en fixerad kronologi för förverkligande.",
+      "sources": [
+        "an5-168-short-conditions"
+      ],
+      "references": {
+        "an5-168-short-conditions": {
+          "label": "AN 5.168:2.1–4",
+          "href": "https://suttacentral.net/an5.168/pli/ms#2.1"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-1",
+      "from": "sila",
+      "to": "avippatisara",
+      "type": "conditional",
+      "statement": "Observing conduct supports non-regret.",
+      "statementSv": "Att hålla sig till etiskt handlande stöder ångerfrihet.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-2",
+      "from": "avippatisara",
+      "to": "pamojja",
+      "type": "conditional",
+      "statement": "Non-regret supports gladness.",
+      "statementSv": "Ångerfrihet stöder glädje.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-3",
+      "from": "pamojja",
+      "to": "piti",
+      "type": "conditional",
+      "statement": "Gladness supports joy.",
+      "statementSv": "Glädje stöder välbehag.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-4",
+      "from": "piti",
+      "to": "passaddhi",
+      "type": "conditional",
+      "statement": "Joy supports calming.",
+      "statementSv": "Välbehag stöder stillning.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-5",
+      "from": "passaddhi",
+      "to": "sukha",
+      "type": "conditional",
+      "statement": "Calming supports happiness.",
+      "statementSv": "Stillning stöder välbefinnande.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-6",
+      "from": "sukha",
+      "to": "samadhi",
+      "type": "conditional",
+      "statement": "Happiness supports collectedness.",
+      "statementSv": "Välbefinnande stöder samling.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-7",
+      "from": "samadhi",
+      "to": "yathabhutananadassana",
+      "type": "conditional",
+      "statement": "Collectedness supports seeing as it is and knowing truly.",
+      "statementSv": "Samling stöder seende såsom det är och sann kunskap.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-8",
+      "from": "yathabhutananadassana",
+      "to": "nibbida",
+      "type": "conditional",
+      "statement": "Seeing and knowing support disenchantment.",
+      "statementSv": "Seende och kunskap stöder avsmak.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-9",
+      "from": "nibbida",
+      "to": "viraga",
+      "type": "conditional",
+      "statement": "Disenchantment supports dispassion.",
+      "statementSv": "Avsmak stöder lidelsefrihet.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-10",
+      "from": "viraga",
+      "to": "vimutti",
+      "type": "conditional",
+      "statement": "Dispassion supports liberation.",
+      "statementSv": "Lidelsefrihet stöder befrielse.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "ma48-conduct-tree-edge-11",
+      "from": "vimutti",
+      "to": "nibbana",
+      "type": "conditional",
+      "statement": "Liberation supports nibbāna.",
+      "statementSv": "Befrielse stöder nibbāna.",
+      "limit": "The ordered Chinese series is represented by contextual concept correspondences, not a reconstruction of Pāli or an automatic timetable.",
+      "limitSv": "Den ordnade kinesiska följden återges genom kontextuella begreppsmotsvarigheter, inte genom rekonstruktion av pāli eller ett automatiskt tidsschema.",
+      "sources": [
+        "ma48-conduct-tree"
+      ],
+      "references": {
+        "ma48-conduct-tree": {
+          "label": "MĀ 48 · T I 486c12–18",
+          "href": "https://suttacentral.net/ma48/lzh/taisho#t0486c12"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-1",
+      "from": "sila",
+      "to": "sa495-xinle",
+      "type": "conditional",
+      "statement": "Established conduct and support condition confidence/delight.",
+      "statementSv": "Etablerat handlande och stödvillkor betingar tillit/glädje.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-2",
+      "from": "sa495-xinle",
+      "to": "sa495-huanxi",
+      "type": "conditional",
+      "statement": "Confidence/delight supports rejoicing.",
+      "statementSv": "Tillit/glädje stöder glädje.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-3",
+      "from": "sa495-huanxi",
+      "to": "passaddhi",
+      "type": "conditional",
+      "statement": "Rejoicing supports calming.",
+      "statementSv": "Glädje stöder stillning.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-4",
+      "from": "passaddhi",
+      "to": "sukha",
+      "type": "conditional",
+      "statement": "Calming supports happiness.",
+      "statementSv": "Stillning stöder välbefinnande.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-5",
+      "from": "sukha",
+      "to": "samadhi",
+      "type": "conditional",
+      "statement": "Happiness supports peaceful collectedness.",
+      "statementSv": "Välbefinnande stöder fridfull samling.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-6",
+      "from": "samadhi",
+      "to": "yathabhutananadassana",
+      "type": "conditional",
+      "statement": "Peaceful collectedness supports knowing and seeing as it is.",
+      "statementSv": "Fridfull samling stöder kunskap och seende såsom det är.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-7",
+      "from": "yathabhutananadassana",
+      "to": "nibbida",
+      "type": "conditional",
+      "statement": "Knowing and seeing supports disenchantment.",
+      "statementSv": "Kunskap och seende stöder avsmak.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-8",
+      "from": "nibbida",
+      "to": "viraga",
+      "type": "conditional",
+      "statement": "Disenchantment supports dispassion.",
+      "statementSv": "Avsmak stöder lidelsefrihet.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-9",
+      "from": "viraga",
+      "to": "vimutti",
+      "type": "conditional",
+      "statement": "Dispassion supports liberation.",
+      "statementSv": "Lidelsefrihet stöder befrielse.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
+    },
+    {
+      "id": "sa495-conduct-tree-edge-10",
+      "from": "vimutti",
+      "to": "nibbana",
+      "type": "conditional",
+      "statement": "Liberation leads to rapid nibbāna without remainder.",
+      "statementSv": "Befrielse leder till snabbt nibbāna utan återstod.",
+      "limit": "The Chinese series differs from the Pāli non-regret and release-knowledge formulations; contextual concept matches do not establish lexical equivalence.",
+      "limitSv": "Den kinesiska följden skiljer sig från pāliformlerna om ångerfrihet och befrielsekunskap; kontextuella begreppsmotsvarigheter etablerar inte lexikal identitet.",
+      "sources": [
+        "sa495-conduct-tree"
+      ],
+      "references": {
+        "sa495-conduct-tree": {
+          "label": "SĀ 495 · T II 129a18–25",
+          "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        }
+      }
     }
   ],
   "sources": [
@@ -42124,6 +42625,36 @@
       "noteSv": "Derge elektronisk originaltext. Uppkomst vänder vid medvetandet, upphörande till okunnighet; 109b.2 tillblivelse i svar om begär, vanlig sammanfattning 110a.2. Åttafaldig väg och fyrfaldig kunskap fram till formationer. Närbesläktad Vinaya-tradition, inte oberoende av Gilgit; Eimers apparat inte läst.",
       "study": "/study/paticcasamuppada/index.html#vinaya-city-20270102",
       "comparison": "/one-path-many-perspectives.html#nagara-vinaya-round25"
+    },
+    {
+      "id": "an5-168-short-conditions",
+      "label": "AN 5.168 · Sāriputta’s tree simile",
+      "ref": "AN 5.168:2.1–4",
+      "original": "https://suttacentral.net/an5.168/pli/ms#2.1",
+      "note": "Short positive supporting-condition series, with negative counterpart and tree-leaf simile. The received transition from conduct to right collectedness has no ellipsis. AN 5.24 shares this wording; longer AN 10.3–4, 11.3–4 supply separate affective links, not wording to insert here.",
+      "noteSv": "Kort positiv följd av stödvillkor, med negativ motsvarighet och trädlövsliknelse. Den mottagna övergången från handlande till rätt samling saknar förkortningsmarkör. AN 5.24 delar ordalydelsen; längre AN 10.3–4, 11.3–4 ger separata affektiva led, inte ord att infoga här.",
+      "study": "/texts/anguttara-studies.html#an5-168",
+      "comparison": "/texts/anguttara-studies.html#an5-168"
+    },
+    {
+      "id": "ma48-conduct-tree",
+      "label": "MĀ 48 · conduct and the tree roots",
+      "ref": "MĀ 48 · T I 486c12–18",
+      "original": "https://suttacentral.net/ma48/lzh/taisho#t0486c12",
+      "note": "Sāriputta’s tree-root simile with conduct, non-regret, gladness, joy, calming, happiness, collectedness and further links through liberation to nibbāna. Compare shorter AN 5.168; Pāli nodes represent contextual correspondences, not reconstructed Indic wording. Seeing as it is and knowing truly appear as two adjacent expressions.",
+      "noteSv": "Sāriputtas trädröttersliknelse med handlande, ångerfrihet, glädje, välbehag, stillning, välbefinnande, samling och ytterligare led genom befrielse till nibbāna. Jämför kortare AN 5.168; pālinoderna är kontextuella motsvarigheter, inte rekonstruerad indisk ordalydelse. Seende såsom det är och sann kunskap står som två intilliggande uttryck.",
+      "study": "/texts/anguttara-studies.html#an5-168",
+      "comparison": "/texts/anguttara-studies.html#an5-168"
+    },
+    {
+      "id": "sa495-conduct-tree",
+      "label": "SĀ 495 · conduct and confidence/delight",
+      "ref": "SĀ 495 · T II 129a18–25",
+      "original": "https://suttacentral.net/sa495/lzh/taisho#t0129a18",
+      "note": "Sāriputta’s positive tree-root series includes confidence/delight (信樂), rejoicing (歡喜), calming, happiness, peaceful collectedness, knowing and seeing as it is, disenchantment, dispassion, release and rapid nibbāna without remainder. It has no explicit non-regret term; Chinese affective nodes are retained separately.",
+      "noteSv": "Sāriputtas positiva trädröttersföljd omfattar tillit/glädje (信樂), glädje (歡喜), stillning, välbefinnande, fridfull samling, kunskap och seende såsom det är, avsmak, lidelsefrihet, befrielse och snabbt nibbāna utan återstod. Den har inget uttryckligt ångerord; de kinesiska affektiva noderna bevaras separat.",
+      "study": "/texts/anguttara-studies.html#an5-168",
+      "comparison": "/texts/anguttara-studies.html#an5-168"
     }
   ],
   "routes": [
@@ -61897,6 +62428,58 @@
       "kind": "network",
       "edges": [
         "ancient-eightfold-path-knowledge"
+      ]
+    },
+    {
+      "id": "an5-168-short-conditions-route",
+      "label": "Conduct to release-knowledge: short series",
+      "labelSv": "Handlande till befrielsekunskap: kort följd",
+      "source": "an5-168-short-conditions",
+      "nodes": [
+        "sila",
+        "sammasamadhi",
+        "yathabhutananadassana",
+        "nibbidaviraga",
+        "vimuttinanadassana"
+      ]
+    },
+    {
+      "id": "ma48-conduct-tree-route",
+      "label": "Conduct to nibbāna: MĀ 48",
+      "labelSv": "Handlande till nibbāna: MĀ 48",
+      "source": "ma48-conduct-tree",
+      "nodes": [
+        "sila",
+        "avippatisara",
+        "pamojja",
+        "piti",
+        "passaddhi",
+        "sukha",
+        "samadhi",
+        "yathabhutananadassana",
+        "nibbida",
+        "viraga",
+        "vimutti",
+        "nibbana"
+      ]
+    },
+    {
+      "id": "sa495-conduct-tree-route",
+      "label": "Conduct to nibbāna: SĀ 495",
+      "labelSv": "Handlande till nibbāna: SĀ 495",
+      "source": "sa495-conduct-tree",
+      "nodes": [
+        "sila",
+        "sa495-xinle",
+        "sa495-huanxi",
+        "passaddhi",
+        "sukha",
+        "samadhi",
+        "yathabhutananadassana",
+        "nibbida",
+        "viraga",
+        "vimutti",
+        "nibbana"
       ]
     }
   ],

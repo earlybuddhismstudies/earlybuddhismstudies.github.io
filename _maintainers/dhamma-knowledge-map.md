@@ -234,3 +234,11 @@ SN46.2/51–53 with SĀ715,713,714 (owner register): distinguish **nourishes** f
 
 ### Integrated-path #90 checkpoint 27 — distinct tasks and relinquishment
 MN77:15–23 distinguishes seven groups, eight liberations and eight mastery domains; MĀ207 T I 783b16–22 omits these catalogues and names recollection/influx-ending knowledge. Sectional spokes to DN34:2.1.159–206 distinguish directly knowing mastery domains and realizing liberations. AN10.29:14 explicitly turns even highest mastery perception toward disenchantment/dispassion; see From the Gross to the Subtle. AN7.71 shares SN22.101's seven-group cultivation/similes but lacks aggregate opening. MN149:10–11 explicitly distinguishes full understanding of aggregates, abandoning ignorance/craving for existence, cultivating calm/insight, and realizing knowledge/release. Record functional relations, not equivalences (IP-99–101).
+
+
+### Integrated-path #90 checkpoint 28 — recension-specific enumeration
+DN16:3.50, DĀ2, T5–7 differ in grouping, with T6 explicit mapping to efforts, establishments, dhyānas and truths and T7 explicit thirty-seven. SN47.9/DN16:2.25–26 refuge through four establishments is a distinct teaching locus, not the seven-group list. Preserve recensional variation and local absence; see IP-102–104 and the register's constituent access queue.
+
+
+### Integrated-path #90 checkpoint 29 — four truths and four qualities
+DN16:2.2–3/SN56.21/Kd6:29.2 and DN16:4.2–3/AN4.1 use related long-wandering/end-of-becoming formulas for four truths and four noble qualities; DĀ2 T I13a02–08 places four qualities at earlier locus. T5 162b,163b distinguishes four pains, eight practical counsel and twelve-link arising/cessation; T7 195b names ignorance AND craving as roots; T6 187c15–17 includes four fields under mindfulness and four dhyānas under collectedness. Relations: shared result, diagnostic function, inclusion; no pairwise equivalence. See IP-105–106.
