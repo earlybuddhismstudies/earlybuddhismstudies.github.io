@@ -378,6 +378,15 @@ def legacy_january2_checkpoint(r):
         'an5-231-240-resident-monks-compassion-and-discernment-20270102': (
             '071b019e3abefe3dc93b45e06eff59be48173612',
             '4073f745c3f0b0b5ad8f3368e754c0024f974cd6d994255b1ea45ce374e00667'),
+        'arthavistara-hoernle-pelliot-catalogues-20270102': (
+            '4e2448bfe580804d18bdcc1b39cc8cae7e671a62',
+            '9e26c3b31f7f98e4071e9d269d5099c7a6b5d69603b7ae7f6c6804190cb8ad31'),
+        'arthavistara-phugbrag-mongolian-excerpts-20270102': (
+            'a035f4f0072e550524eafcd6d00bbd74b458e615',
+            'e9f2d2b9593cf3b0ee5f5ab5c9030b43a8e2ba54011bab1970791133ba6fd909'),
+        'an5-241-250-ethical-conduct-and-personal-confidence-20270102': (
+            '2dbbe0048801a0e9416fcc350dcc05112c88c961',
+            '87da102bc02a54a7e50338887c7b62d2b8d162f22b9a8501d4047438adc57e78'),
         'arthavistara-turfan-bilingual-reflections-20270102': (
             '116027573b17710d5c720e38e791927685170e80',
             '23b3bbdf6b9eb8a1b9a3fa99e60b605e39fd01e6c0f79e9ac53eea4c1293078d'),
@@ -432,7 +441,15 @@ def legacy_january2_checkpoint(r):
                         for p, v in original_blobs.items()}
     normalized_blobs.update(blob_corrections.get(r['id'], {}))
     revision = revision_corrections.get(r['id'], r['revision'])
-    page_labels = r['pages'] if 'pages' in r else r['targets']
+    # Two exact pinned catalogue/excerpt checkpoints supplied neither pages
+    # nor targets, but all 3/15 historical fingerprints match their declared
+    # trees. Use the actual fingerprinted reader HTML paths as derived scope;
+    # the original immutable record and remaining access limits are retained.
+    page_labels = r.get('pages', r.get('targets'))
+    if page_labels is None and r['id'] in (
+            'arthavistara-hoernle-pelliot-catalogues-20270102',
+            'arthavistara-phugbrag-mongolian-excerpts-20270102'):
+        page_labels = sorted(p for p in normalized_blobs if p.endswith('.html'))
     provenance = {}
     if normalized_blobs != original_blobs:
         provenance['legacy_original_blobs'] = original_blobs
@@ -453,6 +470,8 @@ def legacy_january2_checkpoint(r):
               're-reviewed by this technical compatibility repair.'))
     if r.get('next'):
         limits += ' Original next step: ' + r['next']
+    if r.get('remaining'):
+        limits += ' Original remaining scope: ' + r['remaining']
     if r.get('publication'):
         limits += ' Original publication note: ' + r['publication']
     # Preserve the original separate bibliographic labels and page labels.
