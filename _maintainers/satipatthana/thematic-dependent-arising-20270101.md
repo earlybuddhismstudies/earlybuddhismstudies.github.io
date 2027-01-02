@@ -159,3 +159,7 @@ SN22.33/SĀ269 and SN35.101/138/SĀ274 apply same nonownership simile and relinq
 
 ### #90 cross-study checkpoint 36
 SN22.89:11–12/SĀ103 T II30b27–c04 explicitly continuing observation of five clinging aggregates' arising and cessation removes residual I-am conceit/desire/tendency despite nonself/nonmine insight. Pāli states lower fetters abandoned; Chinese not explicit. SN22.45/SĀ84 connects impermanence/nonself contemplation to release; SN35.85/SĀ232 identifies sensory world as empty of self-owned, includes contact-conditioned feeling. These are direct functional bridges to conditional contemplation but no exclusive satipaṭṭhāna identification or mandatory twelve-link formula. IP-124–126.
+
+
+### #90 cross-study checkpoint 37
+IP-128: the 30 SHT-sutta5 catalogue constituents and five SF289 printed pages still unread have explicit unavailable-in-current-environment statuses after the individual access audit; not negative evidence. No new satipaṭṭhāna relationship or reinterpretation of existing primary-text results.

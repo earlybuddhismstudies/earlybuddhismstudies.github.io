@@ -270,3 +270,7 @@ SN22.33–34, SN35.101–102/138–139, SĀ269 T II70b–c and SĀ274 T II73a pr
 
 ### Integrated-path #90 checkpoint 36 — stages of non-identification
 SN22.89/SĀ103 distinguish no self/self-owned in the aggregates from remaining I-am conceit, desire and tendency; further contemplation of arising and cessation uproots them. Pāli explicitly five lower fetters gone and elders liberated, Chinese does not specify those fetters and elders obtain Dharma-eye. SN22.45/SĀ84 impermanence/dukkha/nonself to nonappropriation and release; SN35.85/SĀ232 empty world through sense-contact-conditioned feeling, Chinese adds explicit emptiness of permanence/constancy/invariance. Relations: staged task differentiation, shared nonappropriation, different domains and wording. IP-124–126.
+
+
+### Integrated-path #90 checkpoint 37 — coverage access
+IP-128 confirms individually failed original-text routes for 30 SHT entries and five exact SF289 print pages. These are unavailable in current environment, not inspected and not negative evidence; no new doctrinal edge or grade change. Scoped evidence register has no pending disposition, but further edition access and wider discovery remain open. IP-129 live deployment not verified.
