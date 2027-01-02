@@ -1,0 +1,71 @@
+# Lay teachings — 41st research batch: bounded SHT and surviving Sanskrit edition evidence
+
+Date: 2 January 2027. Starting main: bbb8c76b562dec69e0f98b8ecf14c5a37a19c896; incorporated concurrent updates through 192f55688567dc61bd1af9f66e35922c96707690. The frozen thematic inventory is 109 seeds and 1,154 catalogue relation rows, not an independent-witness count. EBS pinned Pāli original segment archive and existing EBS edition registers consulted first. Five additional bounded dispositions; SF268 cross-study exact digital reconstruction was already dispositioned in main. 1,137 dispositioned; 17 still open. There is no new complete received discourse or whole-manuscript collation.
+
+## Findings by relation
+
+### sht-sutta1
+Pass 41: bounded edition-group assessment, reusing verified Fukita 2003 SF36 critical edition and earlier targeted readings, with the printed register pp172–181 and EBS Jhāna DN14 dossier read. SHT catalogue Sūtra 1 enumerates 3, 768, 685 (94–119V), 690, 916, 165.41, 412.34, 1592, 2009, 2032, 2033, 2034, 2172, 2446, 2995, cf IX393ff; not fifteen independent full witnesses. Further official SHT catalogue/OCR examined: I 685 pp311–312 (fol.110 explicitly described as Buddha/Dharma/Saṅgha recollection; catalogue synopsis, not letter-by-letter reading); IX2995 p322 V y–z/R1 directly visually checked (https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1500/0/00000338.jpg): partly supplied bhūyasyā mātra, guṇān=anuprayaccha, kā[magu]ṇa; apparatus compares MAV8b.12–8c.2, king intensifies sensual provision for Vipaśyin, compare DN14:2.4.3–5, 2.8–9, 2.12–13. Not household financial instruction or evidence that wealth inherently prevents liberation. SHT IX 2009/2032/2033/2034/2172/2446 catalogue and transcriptions where exposed were screened, with earlier Fukita concordance; 768 explicitly another text despite old catalogue. Earlier selected original edition and surviving fragments reused, no full new folio collation, no restoration counted as surviving. Further separate earlier publications remain restricted. Group relation assessed within these bounds.
+
+### sht-sutta5
+Pass 41: bounded 34-identifier edition-group assessment. Reused the complete 34-entry EBS Dhammavicaya registry and Vīriya 107-page joint screen (not a whole independent witness); rechecked selected official ALTO ranges of 402, 425, 427, 513, 618/619, 685, 788–791, 1271, with earlier visual readings of 425/587/588/498/618 and IX2508. I 402 p183 bR3–6 visually checked (https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000269.jpg): Mallas with women/men and family, homage and damaged but readable śikṣāpadāni (R6, preceded by damaged singular -cchāmi); compare composite MPS Wal37.5–38.8, especially 38.4 collective refuge and undertaking training rules, versus DN16:5.19–22 family homage without explicit refuge/precept formula. Do not recover the precise count or formula from lacunae. I425 p191 V2–6 giving food by Āmrapālī; I427 p193 b V2–3, R6 nondecline groups and knowing assembly/relative persons; I788 p339 R x–z mindfulness/collection partially supplied; I790 p341 V6/R2–5 Varṣākāra/Vṛjis and seven nondecline qualities (visual check https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000427.jpg). Correction: I791 starts below 790, p341–342, V y–z/R1–3, MPS32.17–25 (Ānanda, bed and consolation), NOT MPS1.10–15, which belongs to I790; p342 ALTO transcribed. I618 b V1–2 Putkasa promises support and salutes; 1271 p59 damaged satkṛtya, not complete instruction. SHT V1024/SF272 original 1968 edition remains inaccessible; prior catalogue, plates and secondary excerpt not elevated into full text. Other folio apparatus and composite limits retained; no whole manuscript collation.
+
+### sht-sutta16
+Pass 41: indirect mention verified. SN41.3:2.4,3.6,4.12–13 explicitly cites the 62 views proclaimed in Brahmajāla; Isidatta links views to sakkāyadiṭṭhi and five-aggregate identification at 5–6 (Citta's question, not the Buddha's direct instruction). Sanskrit SHT III803 pp4–7 direct edition OCR (V7 partially surviving eighteen views; V8–R12 consciousness/nonconsciousness/neither), III882b pp131–132 printed older copy (visual check https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000146.jpg; b Ad/ Bd–e partial param ity eke abhi and neither-perception, original not re-found postwar, tentative affiliation), V1571 pp262–263 V3,5/R2 contact-impossibility formula, R3–6 emerging/net comparison, VII p300 correction R3 and R5 (https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000314.jpg); VI1248 pp47–48 V2,4,6 ignorance/craving, R5 eternal self/world and R6 impossibility (editor suggests abbreviation); VI1356 p95 V1–2 nonperception, ignorance/craving, R3–4 damaged sthānaṃ vidyate and pratityasamutpannam tad=bata na pratitya (visual https://content.staatsbibliothek-berlin.de/dms/PPN1879631806/1500/0/00000113.jpg); compare DN1 PTS I pp27–32,39–45. Not a Sanskrit SN41.3 witness and not a complete list of 62 surviving views; the direct lay discussion is SN41.3, the Sanskrit fragments witness its cited text. Restorations and tentative affiliations retained.
+
+### sht-sutta33
+Pass 41: bounded related group, not a direct DN14 witness. Reused EBS Jhāna and Vīriya published-transcription analyses of III997B, IV33.17–28+35, IV165.20–24, IV180.1–2, VI1361/1373a, IX2063d; rechecked exact range ALTO (IV pp163–170,174 and 194–198,211–213; III pp258–259; VI pp96–97,103; IX pp80–81). IV180.1 p212 V1–9/R1–5 visually checked (https://content.staatsbibliothek-berlin.de/dms/PPN1879614596/1500/0/00000226.jpg): skills horses/chariot/sword/bow then elephant, negative and positive qualities paired one by one (n7 distinguishes Pāli grouping), ārabdhavīrya V9; partly supplied prādhānikāṅga R2; influx destruction R4 damaged. MN85:56–59 teaches the lay prince by analogy, final application explicitly bhikkhu; MN85:44–45 shares Brahmā request with DN14:3.1–7, but surviving listed fragment ranges do not establish that precise Brahmā episode in Sanskrit. IV33.24–28 and IV165.24 preserve refuge context, and MN100 begins IV33.28 R2/IV165.24 V9; not same discourse throughout. Preserve disputed IV33.21+22/26+27 membership. No full direct Sanskrit DN14 parallel or inference of absence from missing leaves.
+
+### sf285
+Pass 41: direct bounded published fragment transcription, rest original unavailable. Wille 2002 BMSC II pp17–24 still inaccessible. Braarvig/Liland eds 2010 Traces of Gandhāran Buddhism pp7–9 (https://hermesorder.no/docs/TracesGandharanBuddhism.pdf#page=43), p9 folio2 recto lines1–3 visually checked: Sanskrit Brāhmī, not neighbouring Gāndhārī. Relinquishment of becoming formations and damaged egg-shell image, Ānanda approaches/pays homage, heavenly drums and eight causes/conditions. Compare DN16:3.10.1–7,3.11–19; SF245 Wal16.14–17.4 and cross-study Jhāna dossier. The explicit inward-collectedness phrase cannot be established from this excerpt. Catalogue p7 describes other pieces (Vṛji nondecline, Putkasa and two Mahāsudarśana pieces), not directly transcribed here. Not a complete edition review, nor additional independent GF20 witness; GF20 published article still inaccessible. SHA256 75750aa11d12d535dac9b1fa613f53ac4137ffee0ee34f67917df48462641815.
+
+## Evidence crosswalk
+
+- [Earlier DN14 review](../jhana/parallel-inventory-20261227/review-dn14-20270102.md), [DN16 routing](../jhana/parallel-inventory-20261227/review-dn16-final-routing-20270102.md), [Vīriya mixed edition reconciliation](../viriya/mixed-edition-reconciliation-20270101.md), [Dhammavicaya component scope](../../study/dhammavicaya/remaining-sht-scope.json). Corrected I791 to MPS32.17–25 there. The adjacent 790 retains the nondecline passage. This correction applies to any Dhamma-factor inference from that entry.
+- SN41.3:2.4,3.6,4.12–13,5–6: identity-view question of Citta; Sanskrit fragments of cited DN1, not his own speech. Relevant to self-making and insight, not a reconstruction of SN41.3. 
+- MN85:44–45,56–59: direct lay prince audience but spiritual attainment application addresses a bhikkhu; shared first-teaching narrative not necessarily preserved on related fragments. See also T6 five qualities, AN8.54 and AN5.179 (previous round). IV180.1 V9 confirms the effort quality and footnote 7 records compositional difference. 
+- DN16:5.19–22 vs SF245 Wal37.5–38.8: precept undertaking vs homage, not a claim that one recension excludes a lay community or that the exact list survives on I402. SF245 Wal25.1–24 relic devotion/merit is separate from highest honour (DN16:5.3) and final liberating insight. Other lay studies and narrative projects may reuse only the qualified findings.
+- SF285 p9 preserves only bounded Sanskrit excerpt; compare prior GF20 digital CKM66 reading and catalogue photo. Do not equate Gāndhārī with Sanskrit, infer complete coextensive texts, or treat inaccessible BMSC II content as reviewed.
+- Source limitations remain: 17 open relation rows and prior separately registered supplementary manuscripts/edition gaps. These are not negative doctrinal evidence.
+
+## Source reproducibility
+
+Official SBB volumes I–IX ALTO files, in sequence: https://content.staatsbibliothek-berlin.de/dc/PPN{1879627078,187941239X,1879535238,1879614596,187961670X,1879631806,187953066X,1879660768,187963595X}.ocr.zip (braces enumerate separate PPNs). OCR lines were examined in assigned page context; OCR is not a diplomatic transcription and adjacent entries can contaminate a match. Targeted visual checks listed above; remaining fetched images are retrieval receipts, not proof of visual collation. Hash ledger: first nine rows volume, bytes, SHA-256; subsequent rows volume, scan, SHA-256, URL.
+
+```tsv
+1	6699150	954409407514d23d17af0f5f655c6f32c85789ff1f2d1970cd0492396bf941db
+2	2541897	9e45f34112b776bc1bbe16be2e82b49b88838ef5eaa873f63ff95f2c4093327c
+3	6273376	1185354f59739a837ae226f2795aeb86c989f98a9bd810ea4d2d24726fb7327f
+4	15380772	e7e5d4f6e212db9031e443159f510b5b4256aad8263558cb05a2d1bf8a80e5a7
+5	8534430	1e49487fa72b106ab6312aa9186b83f5474fb282b3d53c62efff7dc52f7524dd
+6	4959735	c542b662b2e7622bd09db0210dd37b1ef7e8ee8b57cdedad163fa7167b7e85b9
+7	8641828	44a4e4012e9c273752a151135d5d8933384fff02cb5fb734a7f1e830798a49d1
+8	4675931	49546610b1aa9132bebe0f258ca5052b17f31b2392ddecac5b7def7e7f9f77dc
+9	7817397	720ee9110ed7e1ac563276dbd030056bf7afb218e21fcf9ce757137fc9511e43
+3	18	9003c98cfdc9fcdf27fa3761d7ff9150d3cd6c33b819fd375510c7e500368e19	https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000018.jpg
+3	19	5ab189e2eae288c62b1c270fd02eefdd1dfa9d624d518d107387b9c0f8ad04c9	https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000019.jpg
+3	20	981a4c2a0641ec487332846e04663756badaeb97898923569ff87db6a0c404bb	https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000020.jpg
+3	21	3b6a53d7485cc914437014526f05a3d07acb377f3ac18af9ed2dfb8995b00097	https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000021.jpg
+3	145	efc6a790d42c7d9797f2eda29f1b55110f6647764ffaf3de85f8ce24f2097aaf	https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000145.jpg
+3	146	7e034aa71022fd6cee7ff95995c7d5492213bd7f77d8130c32c7c9f81f7b9643	https://content.staatsbibliothek-berlin.de/dms/PPN1879535238/1500/0/00000146.jpg
+5	274	050e2ebff0410e2396f40c52a7fb791b50eb927a9f28500152c030ecdaf8a010	https://content.staatsbibliothek-berlin.de/dms/PPN187961670X/1500/0/00000274.jpg
+5	275	f2fb940c60cecde3e56ee60fc0ceefe0c194bd9011871c466929e9f171dc810e	https://content.staatsbibliothek-berlin.de/dms/PPN187961670X/1500/0/00000275.jpg
+6	65	7d9accc6f2eb9ab3e8cd6640082e8cf77386d8917d8a5e5ca6bda728b75df5a7	https://content.staatsbibliothek-berlin.de/dms/PPN1879631806/1500/0/00000065.jpg
+6	66	e60b47cf80e834fa2a023109508fe648ba84742a56f8f37482bbc175e13e11ac	https://content.staatsbibliothek-berlin.de/dms/PPN1879631806/1500/0/00000066.jpg
+6	113	4a1b866dfff66fc60e79039c188a6f28430edbe256d895834442c60960850387	https://content.staatsbibliothek-berlin.de/dms/PPN1879631806/1500/0/00000113.jpg
+6	114	00bc8622a8f23705583dc53530140345ec5f859bb30f9059ea8a83a80240eb91	https://content.staatsbibliothek-berlin.de/dms/PPN1879631806/1500/0/00000114.jpg
+7	314	c4312705dd9cf13428aad51b7c4f83a37f8ab4df6a6090e813ba20f8c0786e5a	https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000314.jpg
+1	269	43582b8b4be8f133652339b6aaca91f29cf9400e76d4b8d5e284ef5e0a7090dd	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000269.jpg
+1	277	5a1b0a6aeb0e1c340d279ef3d38298d49d9e8f90fbbe0f5e9242728c8fa7a20a	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000277.jpg
+1	279	1a0351a072020c1979cefd493aa909941eda7806d617027326e532bfe6d8738d	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000279.jpg
+1	361	5f8d63857954362d817d063ae9f161c38134f78f270135378e06f53d1f3f5283	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000361.jpg
+1	425	8baee3109e2f44f98e26dc348de7c0a3a61aa0dfbc9883f21707067fdbee49cb	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000425.jpg
+1	427	5ff60cc51434ea5afd179af9cf669660edb608ed45922425073f014b3b4be12b	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000427.jpg
+6	77	d6edceff5c15aeadee74f0abc05b326d363da98d9d2101a87e095b58ae8338b8	https://content.staatsbibliothek-berlin.de/dms/PPN1879631806/1500/0/00000077.jpg
+1	398	3ee7530112bf8b35c0ab542dbaed72365264ed1afddac0d203c3f8dda7311a9d	https://content.staatsbibliothek-berlin.de/dms/PPN1879627078/1500/0/00000398.jpg
+9	338	4d8d690909a6db951da6b6b2fce3254aedf74c83807e2c1ba161c3a4dd837331	https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1500/0/00000338.jpg
+4	182	fa92955060e7aaa75d2bbfe09acee7c4a3b4910db13bfab8f9c2e844743eabae	https://content.staatsbibliothek-berlin.de/dms/PPN1879614596/1500/0/00000182.jpg
+4	184	3db6f3c1ce69082ecc768532a10e7d8c03e064a94eb9f29dc1755d4711b1bec6	https://content.staatsbibliothek-berlin.de/dms/PPN1879614596/1500/0/00000184.jpg
+4	226	a4bf9c6eb4bb1df586c10c9d151d2e99470f4c2a484bbbad5d5b096e0172d26c	https://content.staatsbibliothek-berlin.de/dms/PPN1879614596/1500/0/00000226.jpg
+```
+Wille catalogue PDF checksum and exact page reported above. 
