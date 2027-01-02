@@ -62,6 +62,19 @@
         "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260528.jpg/full/max/0/default.jpg"
       ],
       "limits": "Both Tibetan prints preserve affirmative grasping, historic original unresolved; no silent emendation. Reuse earlier EBS review in texts/mn106.html."
+    },
+    {
+      "claim": "Truthful acknowledgement of a fault without an instruction to fabricate identity",
+      "status": "new direct comparison of complete received AN 5.167 and SĀ 497; 12 CBETA apparatus anchors checked",
+      "sources": [
+        "https://suttacentral.net/an5.167/pli/ms#9.1",
+        "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa497.html#t0130a19",
+        "https://suttacentral.net/an5.167/pli/ms#7.1",
+        "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml",
+        "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/main/_maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md",
+        "https://suttacentral.net/sa497/lzh/taisho"
+      ],
+      "limits": "Pāli permits corrective regret; Chinese rightly reproached formula differs; CBETA versus Taishō variant at 129c25 concerns wrongly accused and should not be confused with 130a09–11. Self-reference not diagnostic of I-making."
     }
   ],
   "reader_improvements": [
@@ -169,5 +182,21 @@
     },
     "public_verification_method": "Actual HTTP 200 response body with each exact named id present at live earlybuddhismstudies.github.io on 2027-01-02, not merely main branch or CI status.",
     "remaining": "Main self-making-and-the-path-to-liberation.html returned HTTP 404. Page request remains draft. Browser unavailable and prior CI audit jobs queued without artifacts. Do not mark visual approval or final publication complete. Original Senior5, S510 R1, TM639 wording remain access gaps; new SHT V1141 identification/plate and SHT V1347 manuscript photograph uncollated."
+  },
+  "edition_access_followup_20270102_2": {
+    "status": "no further source wording after targeted attempts; treat as currently unavailable, not missing discourse content reconstructed from secondary works",
+    "finding": "Access follow-up (2 January 2027): the earlier CKM 237 electronic-edition review covered lines 33–40 only; the precise old address now returns HTTP 404, and both the Internet Archive availability lookup and CDX search found no snapshot of that address. The modern catalogue search returned a shell and the live browser connection failed before a page opened. The Glass 2007 print p. 136 lines 18–19 remains unread. Stache-Rosen 1968 II,1 is now identified in the publisher’s digital reprint (DOI 10.1515/9783112740293); its public contents show p. 24 falls in II. Der handschriftliche Befund, starting p. 15, but no public download for that section was offered. Waldschmidt 1957 CPS II is identified in the publisher’s digital reprint (DOI 10.1515/9783112734933); the public catalogue offers frontmatter, not the targeted manuscript apparatus at pp. 164–168. The separate 1963 facsimile plate CLXIX a–b remains unaccessed. These are access and bibliographic checks, not new readings of the manuscripts or printed lines. No purchase, copy order or access to a restricted item was made.",
+    "sources": [
+      "https://archive.org/wayback/available?url=gandhari.org/main/plugins/corpus/ckm0237",
+      "https://www.degruyterbrill.com/document/doi/10.1515/9783112740293/html",
+      "https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html"
+    ]
+  },
+  "browser_availability_followup": {
+    "attempts": [
+      "CUA getBrowser returned transport error, no tab opened",
+      "Official Playwright headless-shell install attempted; CDN HTTP 403, installation failed"
+    ],
+    "status": "no current revision visual approval; prior draft screenshots independently reviewed per parallel register"
   }
 }
