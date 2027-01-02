@@ -24,8 +24,9 @@
       "source": "_householder/reviews/02-source-audit-20270102.json",
       "read_base_blob": "7c38a7fd01e9abd819ac730303b9cd6dcb6f48ed",
       "flags": {
-        "remaining": "SF23 carried over; Upāli SF109/281/97, MN12 SF142/60/91/96, independent print comparison for SF244/262 composite, Tibetan print/Peking at 247a.1 remain open. No identified whole Gāndhārī counterpart in consulted EBS search (not evidence of absence). All 11 inherited chapter 2 pairs directly reaudited."
-      }
+        "remaining": "SF23 carried over; Upāli SF109/281/97, MN12 SF142/60/91/96, independent print comparison for SF244/262 composite, Derge print at 247a.1 remains open; Peking focal comparison completed. No identified whole Gāndhārī counterpart in consulted EBS search (not evidence of absence). All 11 inherited chapter 2 pairs directly reaudited."
+      },
+      "superseded_in_this_checkpoint": true
     },
     {
       "chapter": 3,
@@ -262,11 +263,12 @@
       "flags": {
         "outstanding": [
           "SF109, SF281 and SF97 separate editions in Upāli family, six relation-pairs: bibliographically located, not independently read; see chapter2 audit and apparatus scope.",
-          "Independent edition and image checks for D1/D6, Up4.096, SHT26/17 and SF43; earlier print/transcription evidence reused. SHT28 plates70/97 not newly collated.",
+          "Independent edition and image checks for D1/D6, Up4.096 Derge print (Peking focal check now completed in chapter 2), SHT26/17 and SF43; earlier print/transcription evidence reused. SHT28 plates70/97 not newly collated.",
           "Precise separate legacy lal17a locator not resolved; parent Lalitavistara17 original directly consulted; nonfocal.",
           "No verified Gāndhārī counterpart identified in bounded focal inventory; no claim of exhaustiveness beyond search scope."
         ]
-      }
+      },
+      "superseded_in_this_checkpoint": true
     },
     {
       "chapter": 18,
@@ -347,7 +349,7 @@
         18
       ],
       "status": "Derge-direct-bounded-Peking-edition-open",
-      "scope": "D4094 ju247a.1; Q5595 thu4b8–11b2; Q5595 thu1a1–4a8; Q5595 Up1.005 identities; Up4.096 and print images. Prior EBS Q map source and image scheme in _maintainers/contemplation-to-meditation-technique/q5595-sensory-wisdom-review-20270102.md; e-text paths 157/158 tested 404 for other loci, no global absence. Update: Q5595 tu7b3–8a8 identity locus directly inspected; wider dialogue and Derge printed identity locus remain distinct open checks. Other Peking loci remain open. Update: Q5595 thu1b1–4a8 MN64 quotation now visually checked, no new Derge print collation; MN136 and other Peking loci remain open. Update: Q5595 thu4b8–5b and 9b1–11b2 directly visually checked for MN136; the central anomalies are shared. Q6a–9a and Derge printed folios still open, as are the remaining Upāli and other Peking loci."
+      "scope": "D4094 ju247a.1; Q5595 thu4b8–11b2; Q5595 thu1a1–4a8; Q5595 Up1.005 identities; Up4.096 and print images. Prior EBS Q map source and image scheme in _maintainers/contemplation-to-meditation-technique/q5595-sensory-wisdom-review-20270102.md; e-text paths 157/158 tested 404 for other loci, no global absence. Update: Q5595 tu7b3–8a8 identity locus directly inspected; wider dialogue and Derge printed identity locus remain distinct open checks. Other Peking loci remain open. Update: Q5595 thu1b1–4a8 MN64 quotation now visually checked, no new Derge print collation; MN136 and other Peking loci remain open. Update: Q5595 thu4b8–5b and 9b1–11b2 directly visually checked for MN136; the central anomalies are shared. Q6a–9a and Derge printed folios still open, as are the remaining Upāli and other Peking loci. Update: Q5595 tu281a.4–283b.1 (Up4.096) directly visually checked; anomaly shared with electronic Derge. Derge printed folios remain open."
     },
     {
       "group": "Śuka/Subha wider D338/Q1005 and SF87",
@@ -669,5 +671,55 @@
     ],
     "findings": "Up 5.003: D4094 ju 262b.1–5, 266b.1–268a.6 electronic, and direct visual focal Q5595 thu 4b8–5b, 9b1–11b2; Q9b1–8 rejects universal/exclusive inference but Q10a6–8 affirms it (as D267a.4–5). Q11a1–2 retains unwholesome residual actions in the good-conduct case (D267b.6); Q11a6–8 contains mixed conduct wording, with sexual misconduct not explicit in the final two lists (D268a.3–4). Q10b1–11a3 connects prior actions and deathbed view with unexpected outcomes. One quoted discourse in two editions; no silent emendation. Q6a–9a and Derge printed folios not collated; no full diplomatic collation.",
     "limits": "Only the opening and connected concluding loci inspected; Q6a–9a scans 0015–0021 downloaded but not collated here. Derge electronic text previously read; original Derge print not newly inspected. Shared anomalies are not proof of their origin or doctrinal assertions."
+  },
+  "peking_upali_checkpoint": {
+    "source": "Up4.096 Peking Q5595 tu281a.4–283b.1",
+    "access": "Direct visual focal reading of six folio-face images from BDRC, rKTs tu map SHA256 d14263e69eff040326810187649ac51bc2b75cea4c6117fa0a2e27b1f0e7fb00. Contrast-enhanced split crops and enlarged Q281b.8 line; raw-image hashes retained.",
+    "images": [
+      {
+        "folio": "281a",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260565.jpg/full/max/0/default.jpg",
+        "sha256": "05b15384340e5e50b45f2157d31105a9f2132b54fcdc7bab4a206612f506a344"
+      },
+      {
+        "folio": "281b",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260566.jpg/full/max/0/default.jpg",
+        "sha256": "dcb498bb282523f1ac762fb05ce6a795b47423975f71bf85f4822db48b0fd9fc"
+      },
+      {
+        "folio": "282a",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260567.jpg/full/max/0/default.jpg",
+        "sha256": "de8a200da19c34026b5a5ee4101bb04db188c55cce1afeccbc5bfc96aa50bf9d"
+      },
+      {
+        "folio": "282b",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260568.jpg/full/max/0/default.jpg",
+        "sha256": "bf0d3eea3d72f62b3276972ac8034eaf7962abe5293e3ff5bfdb341e26af9abf"
+      },
+      {
+        "folio": "283a",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260569.jpg/full/max/0/default.jpg",
+        "sha256": "e2e21c39fc729297b050dd2014f912db5afdfee2355f5524746edcfcf1431bd8"
+      },
+      {
+        "folio": "283b",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260570.jpg/full/max/0/default.jpg",
+        "sha256": "0d0822da6ad645910ebee4cf7c2c40119690e6d6de6403da04c2206e68df86e9"
+      }
+    ],
+    "findings": "Up4.096 D4094 ju246a.6–248b.2 pinned electronic, and Q5595 tu281a.4–283b.1 printed focal visual review (BDRC I1KG13326 scans 0565–0570). The walking case precedes water; Q281b.8 and D247a.1–2 both deny then affirm a great offence for deliberate action. Q282a.1 explicitly identifies intention with mental action; MN56:12.5–9 asañcetanikaṁ and ceteti, and MĀ133 T I629b25–28 若思者有大罪，若無思者無大罪也 / 意業, contrast intentional and nonintentional conduct. Q282a.3–5 cold-water and attachment at death, Q282a.7–282b.8 Nālandā examples, Q283a.3–8 forest question, silence and reflection; Q283b.1 confidence and new quotation. No refuge or gradual instruction survives in this cited excerpt. One quotation in two editions; no silent emendation. Derge printed folios and full diplomatic collation remain open.",
+    "primary": [
+      {
+        "source": "MN56:12.5–9",
+        "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "blob": "5cffea070a8c71a1b9080f403beec130b9106c06"
+      },
+      {
+        "source": "MĀ133 T I629b25–28",
+        "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "blob": "8ff2839638574ff3b61567a30bf626eab2ced26e"
+      }
+    ],
+    "limits": "Focal reading across all six relevant folio faces, not a diplomatic transcription of every syllable. No physical Derge check. Two further downloaded images 284a/b belong after quotation boundary and not read. Two catalogue links already bounded; no change to 28 flagged."
   }
 }
