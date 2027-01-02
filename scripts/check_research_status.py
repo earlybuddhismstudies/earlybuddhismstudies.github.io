@@ -1,6 +1,8 @@
 """Report explicit editorial evidence independently of citation proximity."""
 from collections import Counter
+from functools import lru_cache
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
@@ -23,6 +25,53 @@ ANAPANASATI_PILOT_CHAPTERS = (
     'liberation', 'textual-traditions', 'research-findings', 'comparative-studies')
 
 
+class SectionSpans(HTMLParser):
+    """Locate balanced section bodies without changing their reviewed bytes."""
+
+    def __init__(self, page):
+        super().__init__(convert_charrefs=False)
+        self.offsets = [0] + [match.end() for match in re.finditer(r'\n', page)]
+        self.stack = []
+        self.starts = Counter()
+        self.spans = {}
+        self.feed(page)
+        self.close()
+
+    def source_offset(self):
+        line, column = self.getpos()
+        return self.offsets[line - 1] + column
+
+    def handle_starttag(self, tag, attrs):
+        if tag != 'section':
+            return
+        name = dict(attrs).get('id')
+        if name is not None:
+            self.starts[name] += 1
+        self.stack.append((name, self.source_offset() + len(self.get_starttag_text())))
+
+    def handle_startendtag(self, tag, attrs):
+        # A self-closing section cannot be a container for reviewed material.
+        if tag == 'section':
+            name = dict(attrs).get('id')
+            if name is not None:
+                self.starts[name] += 1
+
+    def handle_endtag(self, tag):
+        if tag == 'section' and self.stack:
+            name, start = self.stack.pop()
+            if name is not None:
+                self.spans[name] = (start, self.source_offset())
+
+
+@lru_cache(maxsize=16)
+def section_spans(page):
+    parser = SectionSpans(page)
+    # Reject duplicate or unclosed section IDs, even if a reviewed anchor occurs
+    # once. Only a uniquely identified, balanced enclosing section is eligible.
+    return {name: span for name, span in parser.spans.items()
+            if parser.starts[name] == 1}
+
+
 def block(page, section, spec, pattern, editorial_pilot=False):
     key = spec['id']
     require(page.count(f'id="{key}"') == 1, 'Missing or duplicate anchor ' + key)
@@ -32,9 +81,9 @@ def block(page, section, spec, pattern, editorial_pilot=False):
     sections = ANAPANASATI_PILOT_CHAPTERS if editorial_pilot else (section,)
     match = None
     for name in sections:
-        part = re.search(r'<section\b[^>]*\bid="' + re.escape(name) + r'"[^>]*>(.*?)</section>', page, re.S)
-        if part:
-            body = part[1]
+        span = section_spans(page).get(name)
+        if span is not None:
+            body = page[span[0]:span[1]]
             if editorial_pilot and section == 'comparative-studies':
                 # A floating illustration can sit between the two reviewed nodes.
                 # Never consume a paragraph or another heading. Hash both nodes unchanged.
