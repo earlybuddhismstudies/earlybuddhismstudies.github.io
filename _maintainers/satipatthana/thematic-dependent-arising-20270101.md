@@ -147,3 +147,7 @@ T7 T I204a03–b04 separates eightfold-path instruction/Dharma eye, ordination, 
 
 ### #90 cross-study checkpoint 33
 MN43:13–17, MĀ211 T I790c25–791a27 and Up9.008 D4094 nyu81a4–b4 support integration of right view/truth knowledge, ethical conduct, stillness/insight, dependent arising and sense experience. MĀ211 explicitly contact conditions feeling; SĀ251 T II60c01–12 knowledge of six contact fields as impermanent and arising/ceasing. None explicitly defines satipaṭṭhāna exclusively as twelve-link contemplation; MN43:6.4 cultivation and full understanding are distinct tasks despite conjoined phenomena. IP-116.
+
+
+### #90 cross-study checkpoint 34
+SN22.56:1–15 explicitly applies fourfold aggregate/arising/cessation/path under noble eightfold way; SĀ41 T II9b–10a fivefold diagnostic variant. SĀ233 T II56c03–12 applies fourfold formula to world defined by six internal sense fields. SN12.43–44/SN35.106–107 conditional sense-field chains and SĀ218 T II54c–55a different reverse starting point (contact vs craving). SN46.3 recollection of heard Dhamma supports factors, with differing SĀ723/724 presentations and SĀ742 death recollection. Strong functional integration; none expressly defines every satipaṭṭhāna practice as the twelve links. IP-118–120.
