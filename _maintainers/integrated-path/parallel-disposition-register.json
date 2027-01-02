@@ -2,14 +2,14 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for twelve explicitly bounded families; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for thirteen explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
     "reviewed": "Direct relevant original text read or reused documented original review; scope in notes and evidence",
     "bounded": "Particular relevant section, fragment or owner record read; not whole carrier",
     "unavailable": "Known exact source inaccessible; no collation claim",
-    "excluded": "Later mention, not independent early discourse witness",
+    "excluded": "Later mention or demonstrably misidentified relation, not an independent early target-discourse witness",
     "pending": "Identified individual carrier with a plausible access route; target passage not yet inspected"
   },
   "families": [
@@ -1336,37 +1336,37 @@
         {
           "id": "SHT 3",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "DN14 owner's official ALTO/catalogue I pp1–2 and Fukita concordance: mixed CPS→MAV opening; not city passage; exact plates not collated"
         },
         {
           "id": "SHT 768",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "excluded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct SHT I p333 full printed transcription: lines1–16 physical marks and lines17–19 Tocharian B/words; older MAV6b.39–49 identification rejected by Fukita p180 as another textual parallel; no causal locus"
         },
         {
           "id": "SHT 690",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct SHT I p313 / II p56: X727a tentative MAV9b.13 (pratyudāv..., jarāmaraṇa); b/c specifically Nagarasūtra NidSa5.9–13 / fragment c (p313 5.11–18, p56 note compares 5.18 and 5.24). b edition Tripāṭhī pp75,96–97 nos119–120; c partially legible inquiry/cessation/bhava/name-form/wise attention. Do not equate group with one MAV leaf"
         },
         {
           "id": "SHT 916",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct III p172, K764 V a–c renunciation and giving up kāmaguṇas partly supplied, R a–c sick/dead/robe/uddāna; MAV8g.14–19; no causal locus"
         },
         {
           "id": "SHT 165.41",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "DN14 owner IV p107 and VIII correction, reuse lay visual assessment; not whole carrier, no target causal sequence established"
         },
         {
           "id": "SHT IV 412.34",
@@ -1378,58 +1378,58 @@
         {
           "id": "SHT 1592",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "DN14 owner VI p204/VIII p209 prior lay visual: Sanskrit pure abodes, Uyghur Brāhmī dating formula rather than separate Uyghur discourse"
         },
         {
           "id": "SHT 2009",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct IX p7 X1695, MAV10c A b damaged [t](i)hāryeṇa ānu[śā]sa, B mostly abraded; instruction/display contextual, no causal inquiry; p8 owner ALTO"
         },
         {
           "id": "SHT 2032",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct IX p60 X767, MAV4c.3–5a.1 partial maṇira[t](nam), āva[bh](ā), jewel/radiance, not causal locus"
         },
         {
           "id": "SHT 2033",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct IX pp60–61 X781, MAV10c, damaged māras=tiṣya, prat[i]h[ā], [h]āryaiḥ samya; not causal locus"
         },
         {
           "id": "SHT 2034",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct IX p61 X1304 MAV6a.9–14, vaiḍūrya, gandhasparśa, gold etc; not causal locus"
         },
         {
           "id": "SHT 2172",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct IX pp122–123 (=III943), MAV10e–f.5: damaged samyaksaṃbuddha, bhikṣusaṃ[gh], (ba)hujanasu[kh](ā), return/recitation only in comparison; no causal formula"
         },
         {
           "id": "SHT 2446",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "New direct IX pp205–206 X1022, MAV6b.29–45; child marks, brahmasvar[o]; p206 n1 expressly same leaf and joins I177 Hs90/91 and 98/99; no independent carrier"
         },
         {
           "id": "SHT 2995",
           "relationship": "constituent",
-          "status": "pending",
-          "evidence": "IP-92",
-          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+          "status": "bounded",
+          "evidence": "IP-94; DN14 SHT edition owner / lay round41",
+          "scope": "Reuse lay round41 direct visual IX p322, V y–z/R1, enhanced sensual provisions for Vipaśyin MAV8b.12–8c.2; no causal locus"
         },
         {
           "id": "SHT I399.3",
@@ -1465,23 +1465,113 @@
           "status": "excluded",
           "evidence": "IP-89",
           "scope": "later reception only"
+        },
+        {
+          "id": "D1 ka109a.2–112a.3",
+          "relationship": "embedded Tibetan Nagaropama discourse",
+          "status": "bounded",
+          "evidence": "IP-93",
+          "scope": "Direct Derge electronic original; arising ends at consciousness; cessation to ignorance; eight factors; fourfold through formations; four assemblies and other wanderers; 109b2 anomaly retains srid pa in craving response but summary 110a2 normal. Same Vinaya lineage as Gilgit; block print and Eimer 1983 apparatus not collated."
+        },
+        {
+          "id": "T1444 1036b03–c20",
+          "relationship": "Chinese contextual title mention in same Vinaya narrative",
+          "status": "bounded",
+          "evidence": "IP-93",
+          "scope": "Direct pinned CBETA original; 1036b24–27 ethical verse, 1036c01–03 title 城喻經 and third fruit; no embedded causal text; five benefits of going forth follow, not proof universal attainment."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "dn14 (SN12.65 related reverse spokes only)"
+      ],
+      "notes": "Not the entire DN14 family; exact frozen related reverse spokes only and reuse direct owner studies. See _page_requests/dn14/parallel-inventory.json for all 80 target UIDs and scope. SF28/SF36 already recorded under SN12.65.",
+      "endpoints": [
+        {
+          "id": "sf250",
+          "relationship": "DN14 related reverse spoke",
+          "status": "unavailable",
+          "scope": "Waldschmidt1953 exact edition not separately obtained; Fukita2003 p132 n1 earlier tenfold cessation restoration reported, not extra manuscript",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf29",
+          "relationship": "DN14 related reverse spoke",
+          "status": "bounded",
+          "scope": "DN14 owner direct 1985a printed pp17,21,35,36,45,46,50–52 birth loci; not separate causal passage",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf296",
+          "relationship": "DN14 related reverse spoke",
+          "status": "bounded",
+          "scope": "Jhana DN14 owner direct BLSF I pp94,98,144 Or15003/89,100,261, other MPS on verso of /89; marks/disciple verses not causal locus",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf30",
+          "relationship": "DN14 related reverse spoke",
+          "status": "bounded",
+          "scope": "DN14 owner reused lay original 1985 pp547–548 §4f.1–4g.1 SHT685 fol97V, SHT399 fol122V; exceptional maternal context",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf31",
+          "relationship": "DN14 related reverse spoke",
+          "status": "unavailable",
+          "scope": "Fukita1987a pp121–124 exact article not obtained; ch2 reconstruction note",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf32",
+          "relationship": "DN14 related reverse spoke",
+          "status": "unavailable",
+          "scope": "Fukita1987b pp20–19 (catalogue) exact print not obtained; related SHT498(18) owner/new SHT IX p397 visual, not causal locus",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf33",
+          "relationship": "DN14 related reverse spoke",
+          "status": "unavailable",
+          "scope": "Fukita1987c pp22–26 exact article not retrieved; first Saṅgha numbers, 2003 p41 apparatus discussion",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf34",
+          "relationship": "DN14 related reverse spoke",
+          "status": "unavailable",
+          "scope": "Fukita1988a pp5–22 exact publication not retrieved; birth legend not causal locus",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "sf56",
+          "relationship": "DN14 related reverse spoke",
+          "status": "unavailable",
+          "scope": "Hartmann1991 pp198–216 exact edition not obtained; references in composite and SHT IX not substitute",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
+        },
+        {
+          "id": "san-lo-mvu94",
+          "relationship": "DN14 related reverse spoke",
+          "status": "bounded",
+          "scope": "Jhana DN14 owner original SC6–28 and SC29–56 Gotama post-awakening refusal/invitation, former teachers, Upaka; target verses SC13/25 rechecked; no Vipaśyin causal narrative",
+          "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
         }
       ]
     }
   ],
   "counts": {
-    "families": 12,
+    "families": 13,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
       "reviewed": 81,
-      "bounded": 66,
-      "unavailable": 8,
-      "excluded": 25,
-      "pending": 13
+      "bounded": 84,
+      "unavailable": 14,
+      "excluded": 26
     }
   },
   "next_scope": [
-    "SN12.65 SHT Sutta 1 pending constituents; DN14-only reverse spokes, including SF250/29/296/30–34/56 and san-lo-mvu94",
-    "Gilgit quotation Chinese and Tibetan counterparts; exact source gaps SF10/28/35/94/UF10",
+    "SHT690b exact Tripāṭhī pp75,96–97 and other accessible physical plates/edition apparatus (bounded group disposition is not full collation); Eimer critical Tibetan edition exact pp260–301 not yet obtained",
     "remaining path-group and gradual-training families; reconcile project owner registers",
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps"
   ]
