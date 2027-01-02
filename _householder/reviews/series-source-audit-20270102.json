@@ -101,7 +101,8 @@
         "dn33",
         "sht-sutta10"
       ],
-      "audit_status": "chapter-11-open-uncertain-fragment-assignment"
+      "audit_status": "chapter-11-open-uncertain-fragment-assignment",
+      "series_bibliographic_note": "Direct visual review of SHT VI pp127–128 now confirms the surviving 1414 text is not the six-recollection list. The editor labels the fragment unidentified and supplies a right-side lying formula in B4 (MPS comparisons); no confirmed assignment to Saṅgīti. Identity uncertainty retained; printed locus no longer uninspected."
     },
     {
       "relation": [
@@ -370,5 +371,14 @@
     "Final editorial review of all chapters and bilingual consistency; dependent checks.",
     "Static pure shared-renderer/locale/path checks passed after reconciliation (see static quality report). Actual CLI and repository quality gates, visual and live bilingual verification remain open."
   ],
-  "static_quality": "_householder/reviews/series-static-quality-20270102.json"
+  "static_quality": "_householder/reviews/series-static-quality-20270102.json",
+  "publication_checkpoint": {
+    "tested_merge": "b20026053092f5189dcdf0ef086d76c3e00f9a2c",
+    "all_http200": 42,
+    "exact": 15,
+    "not_current": 27,
+    "pages_run": 53299113140,
+    "run_conclusion": "failure before any jobs listed; precise cause not established",
+    "report": "_householder/reviews/series-static-quality-20270102.json"
+  }
 }
