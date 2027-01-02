@@ -146,7 +146,7 @@
       "read_base_blob": "76c9dbc3f1812a531b9bf2f8b47327f3a119655b",
       "flags": {
         "open": [
-          "SF149/SF253 same composite, separate 1968 print apparatus not retrieved; do not claim independent full manuscript reading. SF62 Hartmann dissertation unavailable. SHT10 1414 and SHT22 1646A uncertain assignment; prior mapped ranges of other identified fragments not six-recollection loci. SF176 print not accessible, but identified Nipāta II scope only. Broader Tibetan/Gāndhārī/Sanskrit witness census not established."
+          "SF149/SF253 same composite, separate 1968 print apparatus not retrieved; do not claim independent full manuscript reading. SF62 Hartmann dissertation unavailable. SHT10 1414 and SHT22 1646A uncertain assignment; prior mapped ranges of other identified fragments not six-recollection loci. SF176 print not accessible, but identified Nipāta II scope only. Broader Tibetan/Gāndhārī/Sanskrit witness census not established. CKM17 line321 lexical detail directly checked in publication; complete context and full sixfold passage remain unretrieved. SF176 host volume and 1989 translation identified, not the text."
         ]
       }
     },
@@ -272,7 +272,8 @@
       "read_base_blob": "163cd5339abf4685f96024bd93dab71a8cbbc7ac",
       "flags": {
         "remaining": [
-          "No open registered chapter19 relation-pair within audited scope. Additional independent editions, witnesses and series-wide verification still to be checked as applicable. No blanket claim of complete corpus search."
+          "No open registered chapter19 relation-pair within audited scope. Additional independent editions, witnesses and series-wide verification still to be checked as applicable. No blanket claim of complete corpus search.",
+          "CKM17 full four-quality section not retrieved; selected root-formula excerpt and commentary only."
         ]
       }
     },
@@ -346,7 +347,7 @@
         11
       ],
       "status": "uncertain-attribution-or-print-apparatus-open",
-      "scope": "SF149+253 same composite, digital seen; separate original print; SF176 metadata twofold not focal; SF62 Hartmann dissertation. Exact SHT assignments uncertain."
+      "scope": "SF149+253 same composite, digital seen; separate original print; SF176 metadata twofold not focal; SF62 Hartmann dissertation. Exact SHT assignments uncertain. SF176 host-volume contents confirmed correct Bechert 1985 and English 1989 translation located bibliographically; texts not obtained. CKM17/BL15 line321 partial published manuscript detail and editor's reading directly inspected; full list not verified; see new checkpoint."
     },
     {
       "group": "MN13/14 separate comparators",
@@ -450,5 +451,39 @@
     },
     "chapter14": "Heidelberg viewer located; full PDF inaccessible, original citation not read.",
     "sf87": "Official offprint Kudo2006a-First Three Folios.pdf and whole-volume ARIRIAB IX routes attempted; inaccessible in current retrieval. Existing documented pp33–40 review preserved; pp41–42 remain open."
+  },
+  "ckm17_checkpoint": {
+    "base": "18711a69fac4bc5645d60f23f44322defdd10740",
+    "chapters": [
+      11,
+      19
+    ],
+    "witness": "CKM17 = British Library roll 15 = SaṅgCm; dated by Baums to first century CE, commentary with root quotations",
+    "sources": [
+      {
+        "url": "https://stefanbaums.com/publications/baums_2024_1.pdf#page=7",
+        "scope": "pp13–14 text, p13 fig1.1 visual inspection; line321 lexical item, uncertain orthographic sign; no entire line/section"
+      },
+      {
+        "url": "https://stefanbaums.com/publications/baums_2024_4.pdf#page=2",
+        "scope": "pp42–45 printed reading/explanation, p43 images 1–2 visual; line182 separate §4.20 opening formula; no full four-list collation"
+      },
+      {
+        "url": "https://stefanbaums.com/publications/baums_2024_2.pdf#page=1",
+        "scope": "p19 reported preserved extent §3.7–7.5; earlier Salomon preliminary extent narrower"
+      },
+      {
+        "url": "https://gandhari.org/main/plugins/catalog/?search=CKM0017&section=manuscripts",
+        "scope": "catalogue route returned search UI only; full edition not retrieved"
+      }
+    ],
+    "nonconclusion": "No whole six-recollection list, no full stream-entry passage, no independent full early sutta claimed.",
+    "sf176": {
+      "host": "Bechert, Zur Schulzugehörigkeit von Werken der Hīnayāna-Literatur I (1985), 191–199",
+      "contents": "https://epub.ub.uni-muenchen.de/21121/1/21121.pdf#page=2",
+      "translation": "Amalā Prajñā (1989), starts p87, next contribution p97; pp87–96 inferred, not printed text inspected",
+      "catalogue": "https://dlbs.liberal.ntu.edu.tw/en/author/authorinfo.jsp?ID=20732&comefrom=bookdetail",
+      "status": "No change to open SF176 row."
+    }
   }
 }
