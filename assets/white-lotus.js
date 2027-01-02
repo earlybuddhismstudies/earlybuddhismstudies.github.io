@@ -279,6 +279,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn24","Fine sepia linework of an empty wooden relay chariot by a quiet path."],
  ["mn23","Fine sepia linework of a natural termite mound with sparse grass and open ground."],
  ["mn22","Fine sepia illustration of a simple raft of tied branches and grass left beside the river after crossing."],
  ["mn21","Fine sepia illustration of a tended sala grove: straight saplings, an earthenware watering vessel and a pruned branch."],
