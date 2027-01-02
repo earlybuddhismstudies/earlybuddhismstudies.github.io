@@ -214,14 +214,35 @@ def legacy_january2_checkpoint(r):
         'mn135-nepal-schoyen-20270102': (
             '2db734e6262763d4686b3b12c231a27ff91195f7',
             'afa2cedfa821a6c078d8ed0a000895f515b086131656e85218282f3753836ac4'),
+        'jh-mn35-saccaka-stream-20270102': (
+            '1f3c263dc3bfb4f63661024907c90cce59ba0600',
+            '5912743cd3e04f7604ba892ee760e21331731d82166f93e960f11c6faff753da'),
+        'mn135-nepal-t79-20270102': (
+            'd283c610c3040a6ae4dd0279d9c8ffc3bc572f74',
+            '84a72a76371fa6efbd0a136d39377717b69c921f9fff0d3e0acc099714de7c0d'),
+        'mn135-kudo-abcd-cambridge-20270102': (
+            'a7b83d2bd656fc02ef7138ffc96f26dd49a5bb8e',
+            '1f8b61d0fbd079a8764c3b9b3155204e123bfec957efbeaf46e8990c6a35030b'),
+        'jhana-dn28-mn38-mn50-mn95-20270102': (
+            'f6b618301a300643989a6b41a391ef83389b9136',
+            '0f27747e7d8b44e3b0d632a0214c1c20939aeb58cc7617f5799c424425746a56'),
+        'mn135-tibetan-derge-peking-20270102': (
+            '7cf03ac8c82883c5a91490d82b47b3d2dc358066',
+            '9f963855bcc796c1c9639e825200bdf573a6bf286a2415f17964a81f3d5daa07'),
+        'an5-141-150-discernment-perception-release-20270102': (
+            '0f02b032f45c9f13a745b931b97a1ece2e2d10f1',
+            '26090b9c9c750c358a6389071b1c8321ca433f0899e2a4b5a4e31da6838e76c1'),
+        'mn135-tib3-four-manuscripts-20270102': (
+            '342e766ff23e2cb5b17d1663224286c8b857f9ab',
+            '92049fc3abfbc0b175a005c2ad04277fac25ea2cbc7b6c7bd14a70eb7ac2070a'),
     }
     pin = pins.get(r['id'])
     if (not pin or r.get('revision') != pin[0]
             or sha256(encode(r).encode()).hexdigest() != pin[1]):
         return r
-    limits = ('Original checkpoint did not supply a separate limits field. '
+    limits = (r.get('limits') or ('Original checkpoint did not supply a separate limits field. '
               'Retained as open; the recorded finding is not independently '
-              're-reviewed by this technical compatibility repair.')
+              're-reviewed by this technical compatibility repair.'))
     if r.get('next'):
         limits += ' Original next step: ' + r['next']
     if r.get('publication'):

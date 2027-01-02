@@ -1,0 +1,119 @@
+{
+  "scope": "Bounded direct original comparison of recovered upayika citation and SF29 birth-story parallels; not a full new Tibetan sutta or separate doctrinal authorities",
+  "sources": {
+    "san-mu-kd17": {
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd17.html",
+      "sha256": "ce351fe0d2e79af55683b9d152f657573a3750b48df9b65a45253ef9e5b94ee6",
+      "scope": "SC 25–35 (Gnoli I pp. 40–46; actual birth motifs SC27–35); EBS cached HTML"
+    },
+    "T1450": {
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml",
+      "sha256": "89b8cdb22ae1629adf8a1e6b85d6a882c9320bbc9d59153a2049d325da6188f8",
+      "scope": "T XXIV 107b10–108a26; base edited CBETA text, notes and alternate readings not fully collated"
+    },
+    "D1-ga": {
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/003-tagged.txt",
+      "sha256": "8c3638a0429a811dd968c5845b32362ca4dd3beae9274893da32fcb12a095126",
+      "scope": "ga 278a.7–281a.3; especially 278b.4–281a.3; direct electronic source, not physical block print"
+    },
+    "D4094-ju": {
+      "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_མངོན་པ།_ཇུ.txt",
+      "sha256": "7c774ccd0fd12f963876618f6dfaddf3062347deab01e0f5b5a852c54864fec7",
+      "scope": "ju; targeted normalized title lexeme screen, no exact title match; not full semantic search"
+    },
+    "D4094-nyu": {
+      "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_མངོན་པ།_ཉུ.txt",
+      "sha256": "acdf07df5339ccda81be36bb57189619d107f80cf5f730323012652954d87f0b",
+      "scope": "nyu 59b.6–60a.6 explicit quote; context through 60a.7–60b.1 confirms different subsequent source. D4094 ends nyu 95a.7; later texts not part of scope."
+    },
+    "SF29": {
+      "url": "https://archives.bukkyo-u.ac.jp/rp-contents/DD/0013/DD00130L017.pdf",
+      "sha256": "25a45fee72110df7e4d86829a24650e75a2bdadb8f16e127b864e17604f8c6b5",
+      "scope": "Fukita 1985 pp17–52; OCR page-by-page headings/notes screened, selected printed images pp17,21,35,36,45,46,50–52 inspected; §4a.1–5g.5, not full line collation"
+    }
+  },
+  "witnesses": [
+    {
+      "id": "upayika-d4094-nyu59b6-60a6",
+      "status": "direct-partial-quotation",
+      "source": "D4094-nyu",
+      "scope": "Named rtogs pa brjod pa chen po’i mdo, fifth of six. Scope eon, lifespan, social origin, clan. No trees/awakening. Later commentary carrier only; quoted discourse wording separate. Peking wording cited by Fukita p17 n1, but original Peking not directly consulted."
+    },
+    {
+      "id": "sbv-birth-san",
+      "status": "related-partial-narrative",
+      "source": "san-mu-kd17",
+      "scope": "Gotama birth motif family, in context of named Mahāmāyā and Śuddhodana, not another full Vipassī Mahāvadāna. Already catalogue san-mu-kd17 SC155–157 and 175–189 for teaching; prior precise anchor review retained. New birth range is extra related locus."
+    },
+    {
+      "id": "sbv-birth-zh",
+      "status": "related-partial-narrative",
+      "source": "T1450",
+      "scope": "Chinese translation of same Mūlasarvāstivāda Vinaya tradition; base text 107b10–108a26. Do not multiply independent schools."
+    },
+    {
+      "id": "sbv-birth-bo",
+      "status": "related-partial-narrative",
+      "source": "D1-ga",
+      "scope": "Tibetan translation of same Mūlasarvāstivāda Vinaya tradition; ga 278a.7–281a.3. Not full Tibetan Mahāvadāna."
+    },
+    {
+      "id": "sf29-print",
+      "status": "edition-review-bounded",
+      "source": "SF29",
+      "scope": "Overlapping SHT materials, earlier joined/composite apparatus; §5g.5 is the uddāna, not §5g.4. No duplicate count."
+    }
+  ],
+  "comparisons": [
+    {
+      "locus": "Eon and lifespan",
+      "pali": "DN14:1.4,1.7: 91,31,a good eon; 80/70/60/40/30/20 thousand years, Gotama about 100",
+      "tibetan": "D4094 nyu59b.6–60a.4: same eons, 80/70/60/50/40/30 thousand, Gotama 100 or slightly more with good conditions",
+      "sanskrit": "SF36 §13,15: heavy restoration; catvāriṅśat etc. preserved for Krakasunda; §16.5 verse catvāriṃśat Krakasundasya. Do not use competing Tibetan list to silently replace actual letters.",
+      "chinese": "DĀ1 T I2a04–15 lists human lifespans, 80,000 prose / 84,000 verse for Vipassī, then 70/60/40/30/20 thousand."
+    },
+    {
+      "locus": "Caste and clan",
+      "pali": "DN14:1.5–6 first three kṣatriyas/Koṇḍañña, next three Brahmins/Kassapa, Gotama kṣatriya/Gotama",
+      "tibetan": "D4094 nyu60a.4–6 only Vipaśyin and Gotama kṣatriya; other five Brahmins. Vipaśyin clan ko ti byir (transcription uncertain); five others Kāśyapa, Gotama Gautama. No conversion of ko ti byir to exact Sanskrit from this alone.",
+      "sanskrit": "SF36 §17 partly reconstructed (first three kṣatriyas); §19 clan prose entirely lost, §34 mnemonic extant gotraṃ. Tibetan quotation verifies topic, not exact restored wording.",
+      "chinese": "DĀ1 T I2a16–27 first three kṣatriya, three Koṇḍañña-type clan; next three Brahmins/Kāśyapa; Gotama kṣatriya."
+    },
+    {
+      "locus": "Conception/light",
+      "pali": "DN14:1.17 mindful & comprehending; guardians; light",
+      "sanskrit": "SBV SC25–29 dream of white six-tusked elephant & other three dreams, Śakra guards; light at conception, interworld beings; SC28 two verses; no explicit Pāli mindfulness pair in SC27.",
+      "tibetan": "D1 ga278a.7–279a.1 four dreams, light and guardians; no SC28 verses at exact position.",
+      "chinese": "T1450 107b10–c03 four dreams, light and guards; no SC28 verses at exact position. Not identical carriers."
+    },
+    {
+      "locus": "Mother’s discipline",
+      "pali": "DN14:1.18 kāmesumicchācāra; 1.19 absence of desire; 1.20 access to pleasures",
+      "sanskrit": "SBV SC29 yāvajjīvaṃ pañcavratapadāni, abrahmacarya; SC30 explicit intercourse abstention, SC31–32 no sensual mental fixation. SF29 pp35–37 §4f.1–4g.1 partially restored; SHT685 139.4 retains [y]āvajjīvam=asya mātā ... brahmacaryaṃ=mṛṣāv...; p36 n4 prose in SBV may be verse, note direct D1 verse.",
+      "tibetan": "D1 ga279a.7–279b.4 explicit lifetime, mi tshangs par spyod pa, intercourse verse, no desire.",
+      "chinese": "T1450 107c10–13 five precepts, 不邪行, no explicit lifetime; absence of desire. Not universal lay celibacy."
+    },
+    {
+      "locus": "Purity, jewel, healthy pregnancy",
+      "pali": "DN14:1.21; 1.27 jewel and newborn; 1.22 death seven days, 1.23 ten months",
+      "sanskrit": "SBV SC29 jewel cloth before birth, eightfold beryl threaded five colors, untired; SC34 sword-sheath newborn; no 7-day death or ten-month detail in this compared range.",
+      "tibetan": "D1 ga279a.1–7 and 280b.3–4 parallel jewel, no fatigue, sword from sheath and standing birth.",
+      "chinese": "T1450 107c03–10 jewel threads with four named colors, 108a12–15 purity and standing. Absence of a motif within bounded range not entire Vinaya absence."
+    },
+    {
+      "locus": "Steps, speech and water",
+      "pali": "DN14:1.28 two sky streams for mother and child; 1.29 seven steps north, surveys directions, one utterance last birth etc.",
+      "sanskrit": "SBV SC34 seven steps, survey four directions, distinct four utterances, water for child and separate well for mother. SF29 §5e.1 p45, SHT 498 84.1 and 685 141.2–3 support fragments; Gnoli’s water clause e.g. ekā śītā ekā uṣṇā restored from Tibetan (p45 n4), not intact Gilgit manuscript. §5e.2 separate verse absent SBV/Tib/Chinese (p46 n1).",
+      "tibetan": "D1 ga280b.4–281a.1 seven steps each (gom pa bdun bdun), four directions, four utterances, streams from sky for child; spring for mother.",
+      "chinese": "T1450 108a15–23 seven steps and four declarations, nāgas bring cool/warm water, separate pool for mother. Not uniform narrative order."
+    },
+    {
+      "locus": "Uddāna",
+      "pali": "DN14:1.17–30 no corresponding internal mnemonic",
+      "sanskrit": "SBV SC26 before conception general motifs; SC35 after birth. SF29 pp50–51 §5g.5 combines cue groups; first half missing, metrically inferred; SHT685 142.3 keeps daṃ dve vāridhāre udapāna devatā, SHT498 85.2 has sap(t)apadaṃ dve vāridhāre...; do not reconstruct first half as attested.",
+      "tibetan": "D1 ga278b.4 and 281a.2–3 both mnemonic verses; second birth, standing, seven steps, two streams, spring, deities.",
+      "chinese": "T1450 107b22–24 first verse; 108a26 immediately turns to Asita, no matching second mnemonic at that locus."
+    }
+  ],
+  "publication": "EBS source updates; live verification separate; central ledger issue #128 remains open"
+}

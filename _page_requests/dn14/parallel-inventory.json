@@ -457,6 +457,11 @@
       "prior_jhana_review": {
         "row": 39,
         "status": "related-or-bounded-record"
+      },
+      "current_review": {
+        "status": "original-bounded-birth-locus-and-prior-teaching-review",
+        "scope": "SC25–35 new direct birth-locus review (Gotama); existing catalogue SC155–157 / 175–189 retained with prior anchor correction.",
+        "pointer": "tibetan-vinaya-and-upayika-review.json"
       }
     },
     {
@@ -517,6 +522,11 @@
       "edition_review": {
         "status": "printed PDF obtained; OCR screened, selected edition apparatus reviewed; full line-by-line collation remains open",
         "pointer": "pali-anchor-review.json"
+      },
+      "current_review": {
+        "status": "printed-edition-bounded-review",
+        "scope": "Full OCR page/heading and note screen; direct image-selected pp17,21,35,36,45,46,50–52. §4a.1–5g.5; earlier and later editions overlap; full line collation open.",
+        "pointer": "tibetan-vinaya-and-upayika-review.json"
       }
     },
     {
@@ -2740,6 +2750,34 @@
       "scope": "Fukita p168 note1 cites verse parallel to MAV 11.30. Pinned Bernhard HTML first line matches bearing discontent/delight, middle two lines lost, last fragment uprooting latent lust. No independent lodging/heedfulness wording. Not direct whole discourse.",
       "edition": "Bernhard 1965 Uv32.82; Fukita 2003 pp168–169",
       "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv32.html#uv32.82"
+    },
+    {
+      "id": "upayika-d4094-nyu59b6-60a6",
+      "status": "direct-partial-quotation",
+      "scope": "Named rtogs pa brjod pa chen po’i mdo, fifth of six. Scope eon, lifespan, social origin, clan. No trees/awakening. Later commentary carrier only; quoted discourse wording separate. Peking wording cited by Fukita p17 n1, but original Peking not directly consulted.",
+      "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_མངོན་པ།_ཉུ.txt",
+      "pointer": "tibetan-vinaya-and-upayika-review.json"
+    },
+    {
+      "id": "sbv-birth-san",
+      "status": "related-partial-narrative",
+      "scope": "Gotama birth motif family, in context of named Mahāmāyā and Śuddhodana, not another full Vipassī Mahāvadāna. Already catalogue san-mu-kd17 SC155–157 and 175–189 for teaching; prior precise anchor review retained. New birth range is extra related locus.",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd17.html",
+      "pointer": "tibetan-vinaya-and-upayika-review.json"
+    },
+    {
+      "id": "sbv-birth-zh",
+      "status": "related-partial-narrative",
+      "scope": "Chinese translation of same Mūlasarvāstivāda Vinaya tradition; base text 107b10–108a26. Do not multiply independent schools.",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml",
+      "pointer": "tibetan-vinaya-and-upayika-review.json"
+    },
+    {
+      "id": "sbv-birth-bo",
+      "status": "related-partial-narrative",
+      "scope": "Tibetan translation of same Mūlasarvāstivāda Vinaya tradition; ga 278a.7–281a.3. Not full Tibetan Mahāvadāna.",
+      "source": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/003-tagged.txt",
+      "pointer": "tibetan-vinaya-and-upayika-review.json"
     }
   ],
   "additional_witness_review_basis": {
@@ -2754,5 +2792,6 @@
     "status": "bounded; 48 Recension II line entries checked, 16 non-SHT object groups screened, direct selected transcriptions; no count of new complete witnesses",
     "not_added_to_frozen_counts": true
   },
-  "pali_anchor_review": "pali-anchor-review.json"
+  "pali_anchor_review": "pali-anchor-review.json",
+  "tibetan_vinaya_upayika_review": "tibetan-vinaya-and-upayika-review.json"
 }

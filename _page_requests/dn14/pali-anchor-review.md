@@ -39,7 +39,7 @@ EBS pinned Pāli root corpus: bilara-data f77b67d6433076bbde3649d0a7c733ca8ed5b4
 
 T. Fukita, The Mahāvadānasūtra: A Reconstruction of Chapter IV & V (1985), pp. 17–52; https://archives.bukkyo-u.ac.jp/rp-contents/DD/0013/DD00130L017.pdf; DOI 10.50927/DD00130L017. SHA-256: 25a45fee72110df7e4d86829a24650e75a2bdadb8f16e127b864e17604f8c6b5.
 
-printed PDF obtained; OCR screened, selected edition apparatus reviewed; full line-by-line collation remains open. pp. 17–21 introduction and marks; pp. 22–51 §§4a.1–5g.4; p. 52 manuscript register. Overlaps Fukita 2003 pp. 52–69.
+printed PDF obtained; OCR screened, selected edition apparatus reviewed; full line-by-line collation remains open. pp. 17–21 introduction and marks; pp. 22–51 §§4a.1–5g.5; p. 52 manuscript register. Overlaps Fukita 2003 pp. 52–69.
 
 - SHT 685 fols. 94–119 not available to earlier Waldschmidt edition; added to SHT 399-based reconstruction, with Saṅghabhedavastu as comparison (pp. 18–19).
 - p.52 lists SHT399 S360 fols.120–123 (W13–20), SHT498 S364 (W82–85), SHT652 X420 (W93), SHT177 K528n1 (W96–97), SHT685 X679 fols.95r–98r (W136–142). SHT652 W93 classified separately as Recension II in Fukita 2003 p.181.
@@ -56,3 +56,5 @@ printed PDF obtained; OCR screened, selected edition apparatus reviewed; full li
 ## Open items
 
 SF 29 full collation; SF 28 earlier edition and Waldschmidt printed volumes still unavailable for direct inspection; Upāyikā/Gilgit/Tibetan and Chinese Saṅghabhedavastu leads to verify, including exact passage scope. Remaining bounded prior witness dispositions and damaged apparatus need final cross-check; DN 14 Textual Study is not yet final or published.
+
+Follow-up: [direct Tibetan Upāyikā quotation and three Vinaya versions](tibetan-vinaya-and-upayika-review.md).
