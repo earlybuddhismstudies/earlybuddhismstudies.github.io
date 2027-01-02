@@ -36,3 +36,7 @@ Previously collected OCR archive SHT III, V, VI, VII, VIII, IX: 2,106 page texts
 
 ## Propagation
 Satipaṭṭhāna definition families (33, three extended), Sanskrit register, Vīriya coverage, Sati, Samādhi, Ānāpānasati, ethical purification research and Going Forth chapter 25 evidence. No claim of a necessary sequence or automatic jhāna.
+
+## Follow-up #90 round 14 — catalogue reconciliation
+
+All four SHT-sutta11 constituents were visually checked against their printed editions (I614 pp272–273; III862 p111; V1180 p174 and VII p286; IX3039 p333). I614 original lost according to edition n1; historical Pischel facsimiles remain uninspected. I614b explicitly closes dhamma contemplation then starts four right efforts, already arisen unwholesome states. III862 V2–3 adjacency of dependent origination and body contemplation remains syntactically incomplete. V1180 edition supplement confirms group context; IX3039 right-effort continuation remains editorial question. Catalogue relation resolved at printed-remnant level, not an intact MN10/DN22 or proof of all four fields as a single causal method. Full record with scan locators/hashes: [IP-51](../integrated-path/thematic-one-path-many-perspectives-20270102.md#round-14--sht-sutta11-grouping-first-sermon-fragments-and-sāti-apparatus-2027-01-02).
