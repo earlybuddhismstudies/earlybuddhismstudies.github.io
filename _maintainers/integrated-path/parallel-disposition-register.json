@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 51 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 52 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -5118,13 +5118,84 @@
           "scope": "IP-35 secondary references Anālayo notes227/242: later analytical/other quotation context, not independently established full EBT witness; no direct original reading claimed or doctrinal weight assigned. Reopen individually only if source-owner establishes a discrete early quotation or textual witness."
         }
       ]
+    },
+    {
+      "seeds": [
+        "an5.57 (frequent reflection; bounded related formula context)"
+      ],
+      "notes": "Frozen relationship/parallels.json zero-based rows 310 and 490, pin 9bb38e61575182ffecc36158a3a49655cdc4a6c5 blob 9c9c617472d192aa068e6305de091888e1d240d4. Both directions and grouping assessed; EĀ22.8 indirectly resembles in AN3.39 group. Owner reviews reused; contextual additional formula witnesses not frozen relations, not independent full early discourse. DN14/DĀ1/SF36 and AvDh D318/T97/T98/TT VIII G already scoped elsewhere; no duplicate count or review of all MN135-family routes here.",
+      "endpoints": [
+        {
+          "id": "an5.57",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "AN5 owner full 75 segments and lay full review; §§1–6 individual reflection weakens/abandons intoxication, desire and misconduct; §§7–11 noble disciple universalizes each topic and repeats path arising/cultivation, fetters/tendencies ended; §§12–16 verses. Pinned root SHA256 a89033b19f6d0ba46c169ab83798d78ceab2ce9f130144c4ba0712f4ded72a90."
+        },
+        {
+          "id": "an3.39",
+          "relationship": "resembling (rows 310/490)",
+          "status": "reviewed",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "Lay full original owner; §§3–5 vulnerability and reversal of revulsion, §§8–12 verses closely related; not complete fivefold universalization/repeated path formula."
+        },
+        {
+          "id": "ma117",
+          "relationship": "resembling (row 490); full to AN3.39 (row 310)",
+          "status": "reviewed",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "Lay full original owner; T I607c4–608b1, especially 608a, autobiographical reflection and prior first jhāna, no causal claim that reflections produced jhāna; verse illness/ageing/death, not complete AN5.57."
+        },
+        {
+          "id": "ea22.8",
+          "relationship": "resembling (row 310, related AN3.39 family)",
+          "status": "bounded",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "AN5 owner targeted T II608b18–c03; desirability of youth, health, life; inevitable ageing, illness, death and pursuit of deathless; no AN5.57 fivefold list."
+        },
+        {
+          "id": "mn135",
+          "relationship": "contextual fifth-reflection formula (not frozen AN5.57 relation)",
+          "status": "bounded",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "AN5.57 Textual Study owner §4.1 inheritance formula in answer to differences between beings; not repeated path refrain."
+        },
+        {
+          "id": "ma170",
+          "relationship": "contextual fifth-reflection formula (not frozen AN5.57 relation)",
+          "status": "bounded",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "AN5.57 Textual Study owner T I704c, acts and consequences; not repeated path refrain."
+        },
+        {
+          "id": "PK NS 181 + 221",
+          "relationship": "contextual Karmavibhaṅga joined folio (not frozen AN5.57 relation)",
+          "status": "bounded",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "Ethical Purification owner Huard2019 pp29–36,44–56,61–62 directly consulted; a3 two preserved inheritance/origin expressions, refuge compound conjectural, ownership/kin not preserved; no entire fivefold formula or early independent discourse. No original photo."
+        },
+        {
+          "id": "PK AS 7N",
+          "relationship": "contextual Karmavibhaṅga verse (not frozen AN5.57 relation)",
+          "status": "bounded",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "Ethical Purification owner Tamai2015 pp373–374 and CEToM digital edition, 7N a5–b7 death contemplation conducive to restraint; later γ, not direct discourse parallel."
+        },
+        {
+          "id": "PK AS 7K–7L",
+          "relationship": "contextual Karmavibhaṅga overlapping verse (not frozen AN5.57 relation)",
+          "status": "bounded",
+          "evidence": "IP-167; AN5-F03 source owner; lay inventory; AN5 pilot",
+          "scope": "Ethical Purification owner Tamai2015 and CEToM, 7K b5–7L a3 overlapping death contemplation and restraint, δ group; no independent early discourse claim."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 51,
+    "families": 52,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 219,
-      "bounded": 341,
+      "reviewed": 222,
+      "bounded": 347,
       "unavailable": 40,
       "excluded": 55,
       "pending": 0
@@ -5163,6 +5234,7 @@
     "IP-163: AN5.205–206, AN9.63–92 newly inventoried cross-study family, 16 received Pāli units directly reread, three frozen relation groups (465/466/875), source-owner Chinese and Sanskrit comparisons reused. 47 families, 623 entries, no pending. Exact Nagarasūtra SHT616/617/692/693 plate reattempt failed SBB 429/timeouts; Heidelberg digitization returns bot challenge, no new original read, stop retries. Continue remaining edition access and final cross-study QA/live verification.",
     "IP-164: MN28/MĀ30, SN22.48/SĀ55 and SN56.13–14/SN22.105/SĀ71 contextual group added; exact frozen relation rows 175/895/1723/1762/6795/6806/7187 and cross-reference 1876. 50 groups, 637 dispositions; no pending scoped entries, no new manuscript access. Distinguish grasping aggregates, structural truth analogy and formula parallels. MN38 related family and remaining exact edition/cross-study closure still open.",
     "IP-165: MN38/MĀ201/EĀ21.3/SHT-sutta48 whole/resembling family and exact 13 frozen body/formula/mention rows reconciled; IP-49/53 print, supplement and limited facsimile access already resolved, not new rereads. Eleven pinned Pāli roots consulted at selected sections; MN148/MN107 family crossreferences. 51 groups, 655 dispositions. No pending within inventory; later quotation leads not independent early parallels. Further exact edition access and final cross-study QA/live publication remain open.",
-    "IP-166: Heidelberg IIIF manifest and explicit full JPEGs recovered (pp75,76,78,100–106); visual reading pp100–104 complete for relevant composite scope. Read individual transcription pp75/76/78 and remaining pp105–106 after executor returns, then independently assign SHT I616/617/692/693. No status change for four; 51 families/655 dispositions. Earlier bot-challenge access result superseded, not erased."
+    "IP-166: Heidelberg IIIF manifest and explicit full JPEGs recovered (pp75,76,78,100–106); visual reading pp100–104 complete for relevant composite scope. Read individual transcription pp75/76/78 and remaining pp105–106 after executor returns, then independently assign SHT I616/617/692/693. No status change for four; 51 families/655 dispositions. Earlier bot-challenge access result superseded, not erased.",
+    "IP-167: AN5.57 related family frozen rows 310/490 and bounded fifth-reflection/Tocharian contextual controls dispositioned (owner original reviews reused, not fresh manuscript collation). DN14/DĀ1 and AvDh cross-referenced without duplicate counts. 52 families, 664 dispositions (222 reviewed,347 bounded,40 unavailable,55 excluded). SHT edition source pages remain inaccessible through current executor/browser/web; no source status promotion."
   ]
 }
