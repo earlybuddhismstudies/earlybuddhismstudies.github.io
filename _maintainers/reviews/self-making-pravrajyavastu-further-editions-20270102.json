@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "study": "self-making-and-the-path-to-liberation",
+  "scope": "Focal edition/handlist continuation, not a full diplomatic collation",
+  "ebs_first": {
+    "previous": "_maintainers/reviews/self-making-pravrajyavastu-editions-20270102.json",
+    "missing": "Images corresponding to the six identified OCR leads, correct L/V volume and focal loci, remaining A/U apparatus."
+  },
+  "method": "Fetched metadata and original images, visually inspected relevant full pages and magnified focal lines; retained reader uncertainty for worn or inaccessible passages. Electronic readings and exact locators separate from images. Prior D/Q/Sanskrit controls reused, not counted anew.",
+  "editions": [
+    {
+      "edition": "Lhasa",
+      "loci": "153a3–5; 153b6–7",
+      "status": "focal original images legible",
+      "feeling_to_craving": "sred pa twice, verified",
+      "mind_turn": "nga’i yid; de phan tshun du; verified",
+      "summary": "ordinary craving/becoming distinction visible",
+      "notes": "Focal only; preceding clinging answer present.",
+      "image_retrieval": {
+        "edition": "H",
+        "metadata_url": "https://www.rkts.org/data/collections/H/MW26071/4027.json",
+        "images": [
+          {
+            "locator": "153a",
+            "url": "https://iiif.bdrc.io/bdr:I4027::40270309.tif/full/max/0/default.jpg",
+            "sha256": "0d814bc433462d90957be167fd0d56a7ba108e5510b246980fedf320963608fb",
+            "size": [
+              1646,
+              425
+            ]
+          },
+          {
+            "locator": "153b",
+            "url": "https://iiif.bdrc.io/bdr:I4027::40270310.tif/full/max/0/default.jpg",
+            "sha256": "e4f9e036cad97f9707ef3fa9eac0d84e08421b159d0ef1869c2f94eccfc3ee93",
+            "size": [
+              1646,
+              425
+            ]
+          }
+        ],
+        "metadata_sha256": "eaf4adca908a0e9811a6b22c09fb06929dae902f9ffb0f0392197b523a380ffe"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1H/001.txt",
+        "sha256": "44c0617aa92a2f9829970662f8c26759ca69b8c77515508cd1b3eb86f6b7a75f"
+      }
+    },
+    {
+      "edition": "Lithang",
+      "loci": "113a5–7; 113b5–6",
+      "status": "focal original images legible",
+      "feeling_to_craving": "srid pa twice, verified (as in D)",
+      "mind_turn": "nga’i yid; de phan chad du; verified",
+      "summary": "ordinary craving/becoming distinction visible",
+      "notes": "Focal only; confirms D variant is not unique.",
+      "image_retrieval": {
+        "edition": "J",
+        "metadata_url": "https://www.rkts.org/data/collections/J/MW4CZ7445/1KG9868.json",
+        "images": [
+          {
+            "locator": "113a",
+            "url": "https://iiif.bdrc.io/bdr:I1KG9868::I1KG98680227.jpg/full/max/0/default.jpg",
+            "sha256": "9af9b733900533207574fb4c95311a27ed758151b53e607997d263ed4adae8de",
+            "size": [
+              2527,
+              797
+            ]
+          },
+          {
+            "locator": "113b",
+            "url": "https://iiif.bdrc.io/bdr:I1KG9868::I1KG98680228.jpg/full/max/0/default.jpg",
+            "sha256": "e69d9751631cbca7ff208e4e902095d4af0f157bb9eead1ac8f593f5d115a166",
+            "size": [
+              2527,
+              797
+            ]
+          }
+        ],
+        "metadata_sha256": "a2863ca6b2213ed7e88bdaa374ab978c4f6f437fe91965e5412a29df375dd5e3"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1J/001.txt",
+        "sha256": "9bd58188dddeb2e93b6fbb3c693123e412c30557c36e7fa3b91a53d3ad5e22bf"
+      }
+    },
+    {
+      "edition": "Cone",
+      "loci": "129a6–8; 129b7–8",
+      "status": "original images inspected, partly illegible",
+      "feeling_to_craving": "second srid pa legible; first occurrence OCR suggests sred pa, but faint image does not establish vowel securely",
+      "mind_turn": "yid and turn at consciousness visible; possessive not securely resolved in this worn image (OCR de’i yang is unreliable)",
+      "summary": "sred pa visible at craving-to-clinging end of 129b8; full summary continues on uninspected next folio",
+      "notes": "Mixed OCR cannot be treated as wholly verified; no normalization.",
+      "image_retrieval": {
+        "edition": "C",
+        "metadata_url": "https://www.rkts.org/data/collections/C/MW1PD96685/1PD105158.json",
+        "images": [
+          {
+            "locator": "129a",
+            "url": "https://iiif.bdrc.io/bdr:I1PD105158::I1PD1051580263.tif/full/max/0/default.jpg",
+            "sha256": "b9c20d23e90452f54faa105395b22a81cabf770b98db44e74086b7c6503f6698",
+            "size": [
+              7324,
+              2394
+            ]
+          },
+          {
+            "locator": "129b",
+            "url": "https://iiif.bdrc.io/bdr:I1PD105158::I1PD1051580264.tif/full/max/0/default.jpg",
+            "sha256": "d77e3d9d69ba73bdd966550d93c62605fcb44662baa148a9d72fbe80935af8e9",
+            "size": [
+              7324,
+              2393
+            ]
+          }
+        ],
+        "metadata_sha256": "1398e359deaf366811955ce1aa7d5d6fd8a37f05d156a13af4b76b2b000b0470"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1C/095.txt",
+        "sha256": "2c88b7a80ad4d4327915c48cef5f2a41847977461b963f2aab1ea5065ff74efb"
+      }
+    },
+    {
+      "edition": "Narthang",
+      "loci": "160b3–4; 161a5–7",
+      "status": "original images inspected, severe loss/overprinting; focal vowel and pronoun not securely resolved",
+      "feeling_to_craving": "OCR reads sred pa twice; incomplete visual reading",
+      "mind_turn": "OCR nga’i yod and de phan tshun; damaged line does not securely resolve yid/yod",
+      "summary": "OCR has srid in feeling-conditioned line at 161a6–7; image does not securely resolve it",
+      "notes": "Avoid ranking as confirmed reading; better image or apparatus required.",
+      "image_retrieval": {
+        "edition": "N",
+        "metadata_url": "https://www.rkts.org/data/collections/N/MW22703/5404.json",
+        "images": [
+          {
+            "locator": "160b",
+            "url": "https://iiif.bdrc.io/bdr:I5404::54040322.tif/full/max/0/default.jpg",
+            "sha256": "42344febbea4694eb7e594e5c1a0d533d4a87aa9702fa768b2eabe06cfe51c30",
+            "size": [
+              1931,
+              517
+            ]
+          },
+          {
+            "locator": "161a",
+            "url": "https://iiif.bdrc.io/bdr:I5404::54040323.tif/full/max/0/default.jpg",
+            "sha256": "dcd8fa629945fbb1819c636bf2ad14383935f9adf17c6649ca4beb261f26a459",
+            "size": [
+              1931,
+              517
+            ]
+          }
+        ],
+        "metadata_sha256": "10dfc6b24ac423a5e5461e94fa940819974cda72df691c72bc304dd1869f41ca"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1N/001.txt",
+        "sha256": "b170db81d2ab2e391ff763284233d39f6e98f72ef84c102ff80efb2e921212e4"
+      }
+    },
+    {
+      "edition": "Ragya",
+      "loci": "109b1–2; 110a1–2",
+      "status": "focal original images legible",
+      "feeling_to_craving": "sred pa twice, verified",
+      "mind_turn": "nga’i yid; de phan chad du; verified",
+      "summary": "ordinary craving/becoming distinction visible",
+      "notes": "Focal only.",
+      "image_retrieval": {
+        "edition": "R",
+        "metadata_url": "https://www.rkts.org/data/collections/R/MW2PD17098/2PD17265.json",
+        "images": [
+          {
+            "locator": "109b",
+            "url": "https://iiif.bdrc.io/bdr:I2PD17265::I2PD172650220.jpg/full/max/0/default.jpg",
+            "sha256": "ffba158e52f72bfe651a66757e5d3fc75b1d9a71e87b2a8ebcf6b10aec62a66a",
+            "size": [
+              2780,
+              620
+            ]
+          },
+          {
+            "locator": "110a",
+            "url": "https://iiif.bdrc.io/bdr:I2PD17265::I2PD172650221.jpg/full/max/0/default.jpg",
+            "sha256": "31003d10aa7eb9bac131eda8cb7b70541f1d24466acd9e702fd42a27dcc0c932",
+            "size": [
+              2785,
+              615
+            ]
+          }
+        ],
+        "metadata_sha256": "231560635708e909895b2a4f30995de4fd3437d88f66fb49bed2d7d2d6a0ecde"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1R/001.txt",
+        "sha256": "620af74e379d081cd858728bf413d91e9f7e3ab3611370f71cdef6f746aed72c"
+      }
+    },
+    {
+      "edition": "Stog",
+      "loci": "163b1–3; 164a4–6",
+      "status": "focal original images legible",
+      "feeling_to_craving": "sred pa twice, verified",
+      "mind_turn": "nga’i yid; de phan chad du; verified",
+      "summary": "ordinary craving/becoming distinction visible",
+      "notes": "Focal only.",
+      "image_retrieval": {
+        "edition": "S",
+        "metadata_url": "https://www.rkts.org/data/collections/S/MW22083/3708.json",
+        "images": [
+          {
+            "locator": "163b",
+            "url": "https://iiif.bdrc.io/bdr:I3708::37080334.tif/full/max/0/default.jpg",
+            "sha256": "6a7dae8c16c68a53e9daea058ffaef7b3b2b943e8f5a2d5f35922bafd9281645",
+            "size": [
+              2189,
+              456
+            ]
+          },
+          {
+            "locator": "164a",
+            "url": "https://iiif.bdrc.io/bdr:I3708::37080335.tif/full/max/0/default.jpg",
+            "sha256": "d20435393744e7fbaf2785c1f955edb1c5ad4ced81376d2418ad9adb4f1a3dcd",
+            "size": [
+              2189,
+              456
+            ]
+          }
+        ],
+        "metadata_sha256": "dd1e70b7cb3c46e88520d9dad7aa83e35efc8a7297558f384253359c2426682b"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1S/001.txt",
+        "sha256": "7cb4f25a27920868f077bef018bbc589992b99eb7ad49af659d93bc7122fd8bf"
+      }
+    },
+    {
+      "edition": "London (Shelkar manuscript)",
+      "loci": "L 5, volume cha 239b7–8; 240a1; 240b1–3",
+      "status": "focal manuscript images legible; earlier volume search corrected",
+      "feeling_to_craving": "sred pa twice, verified in 240a1",
+      "mind_turn": "nga’i yid; de phan tshun du; verified 240b1–2",
+      "summary": "feeling→craving→clinging→becoming preserved in 240b3",
+      "notes": "239b7–8 moves from what conditions becoming (answer clinging) to what conditions craving without separate clinging question and answer. 240b3 retains craving conditioning clinging. Repeated-formula omission is a plausible hypothesis, not a reconstruction or a doctrinal deletion.",
+      "image_retrieval": {
+        "edition": "L",
+        "metadata_url": "https://www.rkts.org/data/collections/L/MW3CN981/3CN988.json",
+        "images": [
+          {
+            "locator": "239b",
+            "url": "https://iiif.bdrc.io/bdr:I3CN988::I3CN9880477.jpg/full/max/0/default.jpg",
+            "sha256": "cf3519194b61a3e4e146909b70005cc97f0fc5aa5fbc196c048310dbab9ee091",
+            "size": [
+              1650,
+              588
+            ]
+          },
+          {
+            "locator": "240a",
+            "url": "https://iiif.bdrc.io/bdr:I3CN988::I3CN9880478.jpg/full/max/0/default.jpg",
+            "sha256": "2ceac386ecd45e1a769d1ed3c7aaf990e42cc36360bab36b807a5cfbfaa1ceaa",
+            "size": [
+              1650,
+              583
+            ]
+          },
+          {
+            "locator": "240b",
+            "url": "https://iiif.bdrc.io/bdr:I3CN988::I3CN9880479.jpg/full/max/0/default.jpg",
+            "sha256": "e41e3336c74a1ff4015c0b3524f776cd80e9f9ab70425df9b2baec355b3028de",
+            "size": [
+              1654,
+              588
+            ]
+          }
+        ],
+        "metadata_sha256": "eee2d9dda664562a35514fa3f6919b4ba1aac0be62ce71f486921a6344636d53"
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1L/006.txt",
+        "sha256": "82015c323dbcccaf7cbfa699644f6a60dd185dc9486888fb989cb1151a288933"
+      }
+    },
+    {
+      "edition": "Ulaanbaatar manuscript",
+      "loci": "V 5, volume cha 231b4–6; 232a5–7",
+      "status": "received electronic text directly checked; image requests returned HTTP 401 including corrected single bdr prefix; rKTs collection labels images unavailable",
+      "feeling_to_craving": "sred pa twice, electronic only",
+      "mind_turn": "nga’i yid; de phan chad du; electronic only",
+      "summary": "OCR has srid in feeling-conditioned position but retains sred pa’i rkyen gyis len pa; no image confirmation",
+      "notes": "231b4–6 same apparent omission of the independent clinging inquiry as L. OCR 231b3 also sred pa’i before birth, otherwise srid; do not infer original readings. Shared Thempangma affiliation per catalogue, not independent evidence of a separate Indic lineage.",
+      "image_retrieval": {
+        "edition": "V",
+        "metadata_url": "https://www.rkts.org/data/collections/V/MW1KG14700/1KG86231.json",
+        "images": [
+          {
+            "locator": "231b",
+            "url": "https://iiif.bdrc.io/bdr:bdr:I1KG86231::I1KG862310464.jpg/full/max/0/default.jpg",
+            "error": "HTTP Error 401: Unauthorized"
+          },
+          {
+            "locator": "232a",
+            "url": "https://iiif.bdrc.io/bdr:bdr:I1KG86231::I1KG862310465.jpg/full/max/0/default.jpg",
+            "error": "HTTP Error 401: Unauthorized"
+          }
+        ],
+        "metadata_sha256": "79f197de62609324aff4e027a795f07c490c6d942599b5ecffc1d2fead91f4cf",
+        "corrected_urls": [
+          {
+            "locator": "231b",
+            "url": "https://iiif.bdrc.io/bdr:I1KG86231::I1KG862310464.jpg/full/max/0/default.jpg",
+            "error": "HTTP Error 401: Unauthorized"
+          },
+          {
+            "locator": "232a",
+            "url": "https://iiif.bdrc.io/bdr:I1KG86231::I1KG862310465.jpg/full/max/0/default.jpg",
+            "error": "HTTP Error 401: Unauthorized"
+          }
+        ]
+      },
+      "electronic_source": {
+        "url": "https://www.rkts.org/data/etexts/1V/006.txt",
+        "sha256": "ab1d6a10115ce8562389534debe8be175f4dee2feef7fd083aaabc0498af6cb5"
+      }
+    }
+  ],
+  "handlists": [
+    {
+      "siglum": "L",
+      "url": "https://www.rkts.org/data/collections/L/L.xml",
+      "sha256": "825a33f7de188c02aefadbfe65a106c10ded6632b5fc9fc286cf6e12c56ac319"
+    },
+    {
+      "siglum": "V",
+      "url": "https://www.rkts.org/data/collections/V/V.xml",
+      "sha256": "b9a3e59d0850643aabe9be41899d4e9422fac7743eff12797c5943fc241412c5"
+    },
+    {
+      "siglum": "U",
+      "url": "https://www.rkts.org/data/collections/U/U.xml",
+      "sha256": "4c4b9f6f5549a47f96eb5a6060ffd2f48f7a28c3797dfc7a047c452e9047fd99"
+    },
+    {
+      "siglum": "A",
+      "url": "https://www.rkts.org/data/collections/A/A.xml",
+      "sha256": "fc2646d240320855c835e0a5aa24d6fb3949cb42a70b8a9fc4be5e9b48f5680f"
+    }
+  ],
+  "additional_catalogue_leads": [
+    {
+      "edition": "Pedurma A 1",
+      "locator": "first Vinayavastu volume MW1PD96682/1PD96784, p. 3.1–721.25; electronic A001 was short extract only, focal page not yet identified",
+      "status": "handlist inspected, no focal original text"
+    },
+    {
+      "edition": "Urga U 1",
+      "locator": "first Vinayavastu volume MW29468/5295, 1b1–312b5; rKTs collection notes no e-text, prior tested 1U/001.txt 404",
+      "status": "handlist inspected, no focal original text"
+    },
+    {
+      "edition": "Yongle",
+      "status": "rKTs collections catalogue lacks image/text/handlist; no absence of witness inferred"
+    }
+  ],
+  "findings": [
+    "Further original-image checks extend the Tibetan comparison. Lhasa H 153a5, Ragya R 109b2, Stog S 163b3 and London L 5 cha 240a1 read sred pa (craving) twice in the feeling-conditioned answer. Lithang J 113a7 reads srid pa (becoming) twice, confirming the same anomaly as Derge 109b2. Cone C 129a8 has a legible second srid pa, but the first vowel is not secure in the faded print. Narthang N 160b4 and 161a5–7 are worn; its electronic readings are not fully image-confirmed. H 153b6, J 113b5, R 110a1, S 164a4 and L 240b1–2 preserve the mind turning back from consciousness. Variation between phan chad and phan tshun does not introduce cessation of I-conceit. These are editions of one Tibetan translation, not additional independent Indic recensions.",
+    "A more consequential variation concerns the inquiry rather than the summary. London L 5 cha 239b7–240a1 passes directly from the answer that clinging conditions becoming to the question of what conditions craving, omitting the separate question and answer concerning what conditions clinging. Its summary at 240b3 explicitly retains craving conditioning clinging, and clinging conditioning becoming. The Ulaanbaatar V 5 cha electronic text at 231b4–6 has the same apparent omission; its original images at 231b and 232a returned HTTP 401, including after correction of a duplicated repository prefix. The V electronic summary at 232a7 also has an unverified srid/sred discrepancy. L and V belong to the Thempangma group in the rKTs catalogue. A repeated-formula omission is plausible; neither a doctrinal removal of clinging nor the exact common ancestor is established. The prior L/V keyword checks used the wrong Vinaya volume (001); handlist consultation identified volume 006. Pedurma A 1 and Urga U 1 are now catalogued to their first Vinayavastu volumes, but their focal page loci and the Eimer 1983 apparatus still require further work."
+  ],
+  "limits": [
+    "No count change: 39 families, 314 assignments, 310 unique directed triples.",
+    "Fifteen further folio images directly inspected; four of six previously located editions fully legible at the focal loci, two partially legible; London additional three images.",
+    "V original inaccessible: attempted listed URL and corrected duplicate prefix only; no bypass.",
+    "No stemmatic priority inferred; critical apparatus, Pedurma/Urga and wider manuscript collation remain open.",
+    "Direct image reading is focal, not a complete transcription."
+  ],
+  "publication": "draft; final bilingual browser and public verification pending"
+}
