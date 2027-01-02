@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "study": "self-making-and-the-path-to-liberation",
+  "scope": "Residual printed-edition access, repeat focal image checks; no textual status promotion",
+  "ebs_first": [
+    "_maintainers/reviews/self-making-sht-yamaka-20270102.json",
+    "_maintainers/reviews/self-making-edition-scope-20270102.json",
+    "_maintainers/reviews/self-making-rs5-bml-20270102.json",
+    "_maintainers/reviews/self-making-ksudraka-editions-20270102.json"
+  ],
+  "access": [
+    {
+      "target": "S 510 = SHT 416, Stache-Rosen 1968 p.24 R1",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112740293/html",
+      "result": "Publisher contents: manuscript evidence begins p.15, text p.41; focal page not openly downloadable. Catalogue identified; no direct text."
+    },
+    {
+      "target": "TM 639 = SHT 11, CPS §15.4–17, Waldschmidt 1952 p.56 nos.137–138, 1957 pp.164–168, Mouton 1963 pl. CLXIX a–b",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html",
+      "result": "Publisher frontmatter only open; focal pages not obtained. Mouton volume physical holding https://libcat.canterbury.ac.nz/Record/823191. SLUB holdings https://katalog.slub-dresden.de/en/id/0-1096786036."
+    },
+    {
+      "target": "SHT 416/SHT 11 exact digital image records",
+      "url": "https://turfan.bbaw.de/idp-berlin-en.html",
+      "queries": [
+        "site:idp.bl.uk/collection/ \"SHT 0416\"",
+        "site:idp.bl.uk/collection/ \"SHT 0011\""
+      ],
+      "result": "Institution identifies IDP as Sanskrit archive; specific records not found by these queries. Prior IDP access 403, Qalamos 503. Not evidence of physical absence."
+    },
+    {
+      "target": "Glass dissertation alternative to Senior 5 print apparatus",
+      "url": "https://asian.washington.edu/ebmp-publications",
+      "result": "Glass 2006 listed. www and non-www HTTPS author phd.php returned 503. Archive availability lookup returned 200 identifying archived snapshot, actual snapshot and CDX returned 503. No thesis/apparatus accessed.",
+      "archive_availability": {
+        "url": "www.andrewglass.org/phd.php",
+        "archived_snapshots": {
+          "closest": {
+            "status": "200",
+            "available": true,
+            "url": "http://web.archive.org/web/20211028104445/http://andrewglass.org/phd.php",
+            "timestamp": "20211028104445"
+          }
+        }
+      },
+      "snapshot": "https://web.archive.org/web/20211028104445/http://andrewglass.org/phd.php"
+    }
+  ],
+  "images": [
+    {
+      "file": "J-311b.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG9878::I1KG98780624.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "84ca2ccee7a928aced1f790db30c8e2f3fce062b69583ff6b2b278f99c42b7a5",
+      "bytes": 315618
+    },
+    {
+      "file": "J-312a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG9878::I1KG98780625.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "708ce7366e78a406a2d99b6e6531b4c2664c0c8c8a63aa2d186a4623a0b647ea",
+      "bytes": 301350
+    },
+    {
+      "file": "J-etext",
+      "url": "https://www.rkts.org/data/etexts/1J/011.txt",
+      "status": 200,
+      "sha256": "a7a14a2b28bca8128600b8afde8678e6841bb7e18723ca4262c03f404275519d",
+      "bytes": 1323146
+    },
+    {
+      "file": "C-366a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1PD105168::I1PD1051680735.tif/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "1e7ae4c54834c63d215c23d6a61817314452e392fc3e9be3d9898c530967cb68",
+      "bytes": 2425245
+    },
+    {
+      "file": "C-etext",
+      "url": "https://www.rkts.org/data/etexts/1C/105.txt",
+      "status": 200,
+      "sha256": "4ea34cbaffd3e5692c25fcc64a69727a9c757522cfa2c9e92cd6d74c463dbc08",
+      "bytes": 1096505
+    },
+    {
+      "file": "N-672b.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I5414::54141346.tif/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "8a990561da6f1fe8e04228db17314e7d07255d6c2186f65acf1d6b34cc10e317",
+      "bytes": 282601
+    },
+    {
+      "file": "N-673a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I5414::54141347.tif/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "7d17e0e0b50ceed98ace07df9933d756de71ed5ab6f1d02611ae2e96583f939f",
+      "bytes": 284797
+    },
+    {
+      "file": "N-etext",
+      "url": "https://www.rkts.org/data/etexts/1N/011.txt",
+      "status": 200,
+      "sha256": "f3fb828d31a11e4ac816fa8642a7a1ab43532db2ebf4754fc00dfc18aff3429e",
+      "bytes": 1746922
+    }
+  ],
+  "regions_visually_inspected": {
+    "C-count-left.jpg": "b9700c6df2bfb0aff3e6073e2dd109ab8233bf0e9458f8f18fb3a27002e504ae",
+    "C-count-right.jpg": "07b01e4ea4873e625383af86115ebe81a5245ef4b4d2434775f9e4fa883afe0d",
+    "C-positive-left.jpg": "6db0fe18cdae9c142124246534783f3af5645e1d168c207d0359eecf3563bad8",
+    "C-absence-left.jpg": "4aa12a63beb1adcee28eca709d8a4a92e434a20cc900b54ee866b1254fd00c1e",
+    "N-count.jpg": "3394bdbf946fc0353c799f7830a0cac899b14b4e3c4a4a355900d63811e6f116",
+    "J-line3.jpg": "a9a0c4eddbc19f155e9aca3c2ee075df148ab2cb45fe0a99a4bdfb51571c9d82",
+    "J-line5-6.jpg": "b4a7ebd84e9176997743923f887fedcd6d75d442dcbf24bbf37452b3069567dd",
+    "J-positive.jpg": "0e648e6c44a2cb521c024dea543cfc0908ff99830332f5954f1a1a050dbf1be6"
+  },
+  "image_outcome": {
+    "C": "Count region degraded toward right; no confident certification of exact count. Prior electronic five remains.",
+    "N": "Overprinted dark glyphs remain insufficient for exact count certainty; prior electronic five remains.",
+    "J": "Image has additional line segmentation/difference compared to electronic locus and faint red text; direct reading of disputed numeral not certified; Pedurma same-label conflict unresolved."
+  },
+  "conclusion": "Further edition-access checks: S 510 (SHT 416) and TM 639 (SHT 11) remain securely identified by catalogue, but not directly read at the focal loci. The publisher's online Stache-Rosen volume places p. 24 within the manuscript evidence section (pp. 15–40), without open access to that page; the Waldschmidt 1957 publisher route likewise exposes no focal text, and the Mouton plate volume is listed as a physical holding. The Berlin Turfan project identifies IDP as the Sanskrit fragment repository, but exact SHT 416 and SHT 11 public image records were not located. For Senior 5, the University of Washington bibliography identifies Glass's 2006 dissertation; the author's former dissertation link and its identified 2021 archive snapshot returned HTTP 503. These routes add no original wording to the already-read BML surviving text and plates. Fresh retrieval and enlargement of C 366a, N 672b–673a and J 311b–312a did not securely resolve C/N count glyphs or the J same-label discrepancy. Their electronic readings and prior image status remain unchanged. No absence of a passage or independent attestation is inferred from these access limits.",
+  "status": "Bounded public-access audit; retain limits, revisit if new edition/leaf access becomes available. No change to 39/314/310."
+}
