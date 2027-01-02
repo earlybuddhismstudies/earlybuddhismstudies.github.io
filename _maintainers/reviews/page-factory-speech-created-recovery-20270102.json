@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "purpose": "Restore immutable creation inputs for the existing Speech thematic page while preserving subsequent editorial propagation",
+  "verified_snapshot": "c8024ea17646da79371d6f40f13e3a63cb2703ac",
+  "base": "18257e129a6f922b3a388aaae2bbbdc98264fb6f",
+  "created_from_revision": "32cdaffa307415d3f555c844aca8f33df1e5e02f",
+  "created_receipt_digest": "510983a27714f972bc16d9b770298b65888de094809654631dfe210170f31c0a",
+  "request_blob": "0a6cc4bccd14d9501fa58f964b3b760636ded4c4",
+  "verification": "Read current page_factory.py request_inputs definition. Request JSON, seven other section fragments and illustration exactly match creation commit Git blob IDs. Only two section fragments changed; restore their original exact blobs. The two additions each match the canonical HTML paragraph, stable ID and ordered href byte-for-byte; both new prose strings and source label present in the active Swedish locale. No original paragraph removed. Verified no intervening changes in affected files before branching.",
+  "input_comparison": [
+    {
+      "path": "_page_requests/speech-in-early-buddhism/extended-summary.fragment",
+      "old": "a788b0bf0c93f92f53ede558026e8e89adf2cca5",
+      "current": "a788b0bf0c93f92f53ede558026e8e89adf2cca5",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/ethical-conduct.fragment",
+      "old": "7bd75f6b9986ee2ab63fabbe34c4d362d68888f4",
+      "current": "7bd75f6b9986ee2ab63fabbe34c4d362d68888f4",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/beneficial-speech.fragment",
+      "old": "96aaed830b6875056f0e0f630e01f87ed65bac97",
+      "current": "96aaed830b6875056f0e0f630e01f87ed65bac97",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/community.fragment",
+      "old": "a133514ed9be81337c8824822950246df1b2bdb3",
+      "current": "5008fc41eeb27085af9286fe255e2e0c0628aba4",
+      "match": false,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/talk-and-seclusion.fragment",
+      "old": "77ad473c5e31d10a790793e50769ac5dce0af306",
+      "current": "77ad473c5e31d10a790793e50769ac5dce0af306",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/meditative-silence.fragment",
+      "old": "4c54bab879623386631ef0ed3b040834e14d5849",
+      "current": "0caba415919349b175595fff418c8ce164a50f1c",
+      "match": false,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/verse-witnesses.fragment",
+      "old": "098c14fc84f8c5c67de5b2f37f2beb9eb5966cd6",
+      "current": "098c14fc84f8c5c67de5b2f37f2beb9eb5966cd6",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/coverage.fragment",
+      "old": "9e2351842dd04a1e4788984f3d7319474580706b",
+      "current": "9e2351842dd04a1e4788984f3d7319474580706b",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "_page_requests/speech-in-early-buddhism/connections.fragment",
+      "old": "679abd64d1af8ba4748e0dd75812e536a0d0913a",
+      "current": "679abd64d1af8ba4748e0dd75812e536a0d0913a",
+      "match": true,
+      "err": []
+    },
+    {
+      "path": "assets/lotus/themes/speech-in-early-buddhism.webp",
+      "old": "d8025966190ab8c6d1be15151d51b022d1ddc86e",
+      "current": "d8025966190ab8c6d1be15151d51b022d1ddc86e",
+      "match": true,
+      "err": []
+    }
+  ],
+  "canonical": "speech-in-early-buddhism.html",
+  "locale": "assets/language/sv/speech-in-early-buddhism.json",
+  "preserved_anchors": [
+    "matrka-teaching-duties-20270102",
+    "matrka-bathhouse-silence-20270102"
+  ],
+  "limitations": "Executor unavailable; factory digest not recomputed locally, CI pending. This patch restores identical original input bytes and leaves canonical text, translations, approvals, receipts, workflows and validation checks untouched. No publication or source-review claim."
+}
