@@ -65,4 +65,36 @@ class Policy(unittest.TestCase):
         self.assertFalse(i.findings)
         i=Inventory();i.script("pali/pericopes/translations.js",s+"read('ebs-pericope-translation-v2')")
         self.assertEqual(len(i.findings),1)
+# Bilingual inventory: explicit unchanged original-language nodes are not
+# translation-dictionary entries, because the public reader skips them.
+from check_bilingual_content import ScopeParser, coverage_keys
+
+class PreservedOriginals(unittest.TestCase):
+    def parser(self):
+        scope = ScopeParser('main')
+        scope.feed('<main><p>English</p><blockquote lang="pi">Pāli <i>original</i></blockquote><p lang="zh-Hant">原文</p></main>')
+        return scope
+
+    def test_explicit_originals_and_readable_nodes(self):
+        scope = self.parser()
+        locale = {'strings': {'English': 'Svenska'}, 'preservedOriginals': ['Pāli', 'original', '原文']}
+        self.assertEqual(coverage_keys(locale, scope), scope.texts)
+        self.assertEqual(scope.originals, {'Pāli', 'original', '原文'})
+        self.assertEqual(scope.readable, {'English'})
+
+    def test_legacy_pack_behavior_unchanged(self):
+        scope = self.parser()
+        self.assertEqual(coverage_keys({'strings': {'English': 'Svenska'}}, scope), {'English'})
+
+    def test_no_missing_readable_duplicate_or_overlapping_retention(self):
+        for preserved in (['absent'], ['English'], ['Pāli', 'Pāli'], ['Pāli']):
+            scope = self.parser()
+            strings = {'English': 'Svenska', 'Pāli': 'Pāli'} if preserved == ['Pāli'] else {'English': 'Svenska'}
+            with self.assertRaises(ValueError):
+                coverage_keys({'strings': strings, 'preservedOriginals': preserved}, scope)
+        scope = ScopeParser('main')
+        scope.feed('<main><p>same</p><i lang="pi">same</i></main>')
+        with self.assertRaises(ValueError):
+            coverage_keys({'strings': {}, 'preservedOriginals': ['same']}, scope)
+
 if __name__=="__main__":unittest.main()
