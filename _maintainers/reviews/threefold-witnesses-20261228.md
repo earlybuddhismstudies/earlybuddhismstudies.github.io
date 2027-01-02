@@ -474,3 +474,7 @@ EBS-first: reused the directly read Derge digital transcription and previously i
 
 ### Integrated-path #90 cross-check 32
 AvS40 vns40.1–2 directly read in pinned sc-data Sanskrit: śīla, samādhi, caraṇa, vidyā, ekāgratā; D6 da281a2–6 related list, T1451 396c06–19 related formulation, DĀ2 T I25b03–06 conduct/concentration/wisdom/practice/solitary reflection. DN16:5.27 lacks corresponding enumeration. SF245 Wal40.30 middle list editorially supplied; not independent preserved support. These are training descriptions juxtaposed with eightfold path, not an explicit factor allocation into the three trainings. SF289 BLSF I pp78,94,104,132,137 exact screenshots/OCR still inaccessible; prior p75 bounded only. IP-114–115.
+
+
+### Integrated-path #90 checkpoint 33
+MN43:14 and AN5.25 right view supported by conduct, hearing, discussion, stillness, insight; MĀ211 T I791a05–13 support list truth/conduct/learning/stillness/insight. Not a factor allocation into the three trainings. MN43:3.5 and MĀ211 T I790c01–03 wisdom knows truths; Up9.008 D4094 nyu81a4–b4 wisdom includes discrimination of wholesome/unwholesome and dependent arising. AN4.175:11.1–8 conduct accomplishment supports seeing as-is and ending, no end merely from possession of knowledge/conduct with clinging. Counter to exclusive reduction of wisdom to named post-samādhi factors, while not settling formal training groupings. IP-116.

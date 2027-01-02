@@ -3253,13 +3253,73 @@
           "mil7.2.6#7.1 (SN35.240 only)"
         ]
       }
+    },
+    {
+      "seeds": [
+        "mn43",
+        "ma211",
+        "an4.175",
+        "an5.25"
+      ],
+      "notes": "Frozen sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5: five directed object rows for MN43, MĀ211, AN4.175, Up3.064 and Up9.008; SĀ251 included in AN4.175/MĀ211 arrays. AN5.25 no exact index row; direct contextual formula duplicate of MN43:14. SĀ251 direct but relation to AN4.175 not a confirmed whole-discourse match. 2016 index lists MN43/AN4.175 and notes older SĀ251 parallel attribution contested. All indexed targets read at relevant source scope; Tibetan two extracts from same Upāyikā compilation, not two independent recensions.",
+      "endpoints": [
+        {
+          "id": "mn43",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-116",
+          "scope": "Whole received Pāli root. 2–6 wisdom = truths and cultivation vs consciousness full understanding; 13–14 right view conditioned by hearing/proper attention, five supports; 16–17 ignorance/craving and renewed existence; 18–20 first jhāna and five hindrances; 21–25 sense faculties and conditional relations; 26–37 distinct and convergent liberations."
+        },
+        {
+          "id": "ma211",
+          "relationship": "resembling (body)",
+          "status": "reviewed",
+          "evidence": "IP-116",
+          "scope": "Whole T I790b10–792b29 original. Reversed interlocutors; good/bad and roots opening, wisdom and right view both truths; mind objects consciousness; five supports truth, ethics, learning, stillness and insight; contact conditions feeling; feeling/perception/volition; local attainment differences. 792a23–26 explicitly emptiness, wishlessness, signlessness different both meaning and words."
+        },
+        {
+          "id": "up3.064",
+          "relationship": "resembling quotation",
+          "status": "bounded",
+          "evidence": "IP-116",
+          "scope": "Direct electronic D4094 ju165a4–165b6, 146_ mngon pa ju: feeling, volition, perception, consciousness associated; life and heat mutually connected with oil lamp; related MĀ211/MN43 passages not full discourse; Peking edition not collated."
+        },
+        {
+          "id": "up9.008",
+          "relationship": "resembling quotation",
+          "status": "bounded",
+          "evidence": "IP-116",
+          "scope": "Direct electronic D4094 nyu81a3–81b4: wisdom knows wholesome/unwholesome, blameworthy/blameless, inferior/superior, bright/dark and dependent arising with analysis; consciousness six sense objects; conjoined wisdom/consciousness. No four-truth list in quotation, not a full discourse; Peking not collated."
+        },
+        {
+          "id": "an4.175",
+          "relationship": "resembling via MĀ211; older catalogue contextual",
+          "status": "reviewed",
+          "evidence": "IP-116",
+          "scope": "Whole Pāli 11.1–8: no end merely through knowledge, conduct, or both with clinging; accomplished conduct enables knowing/seeing as is, ending. Distinct interlocutor; no equation of epistemic/conduct terms."
+        },
+        {
+          "id": "sa251",
+          "relationship": "indexed AN4.175 / MĀ211 related, contested as MN43 parallel",
+          "status": "reviewed",
+          "evidence": "IP-116",
+          "scope": "Whole T II60b22–c14: ignorance and knowledge defined as lack/presence of true knowing of impermanence and arising/ceasing at six contact fields. No AN4.175 dialogue about ending through knowledge and conduct; preserve uncertain relation, relevant thematic control."
+        },
+        {
+          "id": "an5.25",
+          "relationship": "contextual verbatim formula (no frozen index row)",
+          "status": "reviewed",
+          "evidence": "IP-116",
+          "scope": "Whole Pāli 1–2: five supports of right view as MN43:14; independent discourse in same Pāli transmission, not independent language witness."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 30,
+    "families": 31,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 141,
-      "bounded": 184,
+      "reviewed": 146,
+      "bounded": 186,
       "unavailable": 15,
       "excluded": 43,
       "pending": 35
@@ -3270,6 +3330,7 @@
     "DN16 remaining sectional edges beyond illness; SHT-sutta5 constituent editions, SF289 BLSF I pp78,94,104,132,137; exact SF268 and SF285 editions, SF54 and SF272 larger editions.",
     "SHT690b exact Tripāṭhī pp75,96–97 and other accessible physical plates/edition apparatus (bounded group disposition is not full collation); Eimer critical Tibetan edition exact pp260–301 not yet obtained",
     "Remaining path-group and gradual-training families, DN16 seven-group locus and recension-specific Sanskrit/Tibetan/Chinese inventory; SN45.8/SN45.21 body sets accounted IP-111; wider target discovery remains.",
-    "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps"
+    "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps",
+    "MN43/MĀ211, Up3.064/9.008 and contextual AN4.175/SĀ251/AN5.25 checked IP-116; Peking exact quotation edition not collated. SHT physical-page access remains open; 2016 catalogue confirmed and SBB ALTO URLs inaccessible in web-only mode, not a new text reading."
   ]
 }
