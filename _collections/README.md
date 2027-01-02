@@ -106,3 +106,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Uttaragrantha overlapping alignment
 
 [uddana-uttaragrantha-alignment-20270102.json](uddana-uttaragrantha-alignment-20270102.json) records 95 proposed pairs and two locally unpaired groups within the first 96 received mnemonic headings in each version, plus the complete version’s #97 continuation. Cue similarity is diagnostic, not semantic proof; 53 pairs have repeated first clauses. Direct prose controls show local grouping differences and a distinct offence-classification answer in closely corresponding construction questions, with wording differences to be tested. Replay: python3 scripts/check-uddana-uttaragrantha-alignment.py --source-dir /path/to/13/volumes. Full question-level and cross-language collation open.
+
+## 2 January 2027 — Uttaragrantha prose and recurrent-template audit
+
+[uddana-uttaragrantha-prose-20270102.json](uddana-uttaragrantha-prose-20270102.json) indexes all 192 overlapping spans and 2,496 explicit cir gyur markers with original offsets and text fingerprints. It tests eighteen direct primary-source controls including repeated case templates, question compression, nonmatching formulae, a one-to-many content correspondence and an observed silk-mat offence-wording difference with six-year control. Marker counts are not legal-case counts; semantic collation and edition/cross-language comparisons remain open. Replay: python3 scripts/check-uddana-uttaragrantha-prose.py --source-dir /path/to/13/volumes.
