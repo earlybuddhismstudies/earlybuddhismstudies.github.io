@@ -1,0 +1,708 @@
+{
+  "date": "2027-01-02",
+  "status": "open",
+  "scope": "D 7 complete version, pa, Q 1037 Q106, alternate non-mdor-na forms and two exceptional long gaps. Not new independent textual units.",
+  "prior": "uddana-uttaragrantha-peking-continuation-20270102.json",
+  "source_sha256": {
+    "uddana15/sources/013-tagged.txt": "46da67a819fca6b7974a42f3782b766d82b8102a3a847910fb61e4c304328dcb",
+    "uddana18/sources/Q106.txt": "6a6535bcb0136ec80ecff960de1a0c00eb41218706856bde7cc83f7f506a1f82",
+    "uddana16/repo/_collections/uddana-derge-variants-20270102.json": "ece6a405fd08a20f239e17e50476b9a20ff4e813a802f1a13a60180e9458c1dd"
+  },
+  "method": "Screen approximate Wylie for mdo bsdus, mdor bsdus, mdo bar ma, check surrounding original Tibetan and Q OCR using existing alignment; targeted cross-line and semantic follow-up. Neither exhaustive alternate-form search nor full prose collation.",
+  "alternative_rows": [
+    {
+      "D_line": 338,
+      "D_folios": [
+        "22b.3",
+        "22b.4"
+      ],
+      "D_tibetan": [
+        "པ་དང་པོ་གཉིས་པོ་དང་། །གསུམ་པོ་ཡང་ནི་དེ་བཞིན་ཏེ། །བརྩོན་པ་ཐ་མར་བྱས་ནས་ནི། །བསྡུས་པ་འདི་ནི་ངེས་པར་སྨྲས། །སྒོ་དང་པོའི་མདོ་བསྡུས་པ་སྟེ། །བཤད་པ་མི་མཁས་གསོལ་བ་དང་། །ཀུན་དཀྲིས་ཉེས་བྱུང་དེ་བཞིན་ཏེ། །མཁས་པ་དང་ནི་བསྒོས་པ་ཡང་། །",
+        "མང་དུ་ཐོས་པ་ཆོས་སྤངས་པའོ། །བཤད་པ་བསྡུས་པ་སྨོད་པ་དང་། །ལྟ་བ་ཕྱེ་མང་གཉིས་པོ་དང་། །སྐུར་པ་དག་དང་བཞི་པོ་དང་། །གསོ་སྦྱིན་གཉིས་ཀྱང་དེ་བཞིན་ནོ། །འདི་ལྟ་སྟེ། སྡོམ་པ་དང་ལྡན་པའི་རྒྱུ་གཅིག་གིས་ཉེས་པ་ཐམས་ཅད་བརྗོད་པར་འགྱུར་རོ། །"
+      ],
+      "D_approx": [
+        "pa dang po gnyis po dang gsum po yang ni de bzhin te brtson pa tha mar byas nas ni bsdus pa 'di ni nges par smras sgo dang po'i mdo bsdus pa ste bshad pa mi mkhas gsol ba dang kun dkris nyes byung de bzhin te mkhas pa dang ni bsgos pa yang",
+        "mang du thos pa chos spangs p'o bshad pa bsdus pa smod pa dang lta ba phye mang gnyis po dang skur pa dag dang bzhi po dang gso sbyin gnyis kyang de bzhin no 'di lta ste sdom pa dang ldan p'i rgyu gcig gis nyes pa thams cad brjod par 'gyur ro"
+      ],
+      "Q_line": 344,
+      "Q_OCR": [
+        "23b1('dul ba): 'dul ba gcig yan chad sgo gsum gyi bsdus pa'i ma sde/ bshad pa dang ba gnyis pa dang // gsum pa yang ni de bzhin te// brtson pa za mar byas nas ni/ bsdus pa 'di ni nyes par smras// sgo dang po'i med bsdus pa te/",
+        "23b2('dul ba): bshad pa mi mkhas gsol ba dang // kun du khebs dang nyes byung de bzhin te// mkhas pa dang ni bsgos pa yang // mang du thos pa chos spangs pa'o// bshad pa bsdus pa sdod pa dang // la ba rtse mang gnyis po dang / srung ba dag dang ba"
+      ],
+      "formula": "mdo bsdus pa",
+      "role": "first of three sections",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 379,
+      "D_folios": [
+        "25a.4",
+        "25a.5"
+      ],
+      "D_tibetan": [
+        "མཐུན་པ་དག་གིས་སྨད་པའི་གནས་སུ་མི་འགྱུར་རོ། །མདོ་བར་མ་སྟེ། སྐུར་པ་འདེབས་པར་བྱེད་པ་དང་། །བསྡིགས་པ་ཉེས་པར་བཅས་པ་དང་། །ཁ་ན་མ་ཐོ་བྱིས་པ་དང་། །བར་མའི་མདོར་ནི་ཡང་དག་བསྡུས། །དགེ་འདུན་གྱི་ཞལ་ཏ་བ་གང་ཆོས་མ་ཡིན་པ་ལ་",
+        "ཆོས་སུ་བརྗོད། ཆོས་ལ་ཆོས་མ་ཡིན་པར་བརྗོད་པའི་ཆོས་དེ་གཉིས་དང་ལྡན་པ་ནི་བསྡིགས་པར་བྱའོ། །སྨད་པར་བྱའོ། །བསྐྲད་པར་བྱའོ། །སྤང་བར་བྱའོ། །ཕྱོགས་མེད་པར་བྱའོ། །ཞུམ་པར་བྱའོ། །སྤ་གོང་བར་བྱའོ། །དོགས་པ་དང་། ཐེ་ཚོམ་དང་། "
+      ],
+      "D_approx": [
+        "mthun pa dag gis smad p'i gnas su mi 'gyur ro mdo bar ma ste skur pa 'debs par byed pa dang bsdigs pa nyes par bcas pa dang kha na ma tho byis pa dang bar m'i mdor ni yang dag bsdus dge 'dun gyi zhal ta ba gang chos ma yin pa la",
+        "chos su brjod chos la chos ma yin par brjod p'i chos de gnyis dang ldan pa ni bsdigs par by'o smad par by'o bskrad par by'o spang bar by'o phyogs med par by'o zhum par by'o spa gong bar by'o dogs pa dang the tshom dang"
+      ],
+      "Q_line": 382,
+      "Q_OCR": [
+        "25b7('dul ba): chos ma yin pa la na chos ma yin par brjod pa/ de dag la smras pa'i lan slar mi glon pa ni chos 'thun pa dag gis spang ba'i gnas su mi 'gyur ro// mdo bar ma ste/ skur pa 'debs par byed pa dang / bsdigs pa nyes par bcas pa dang / kha na ma tho byis",
+        "25b8('dul ba): ba dang / bar ma'i mdor ni yang dag bsdus/ dge 'dun gyi zhal ta ba gang chos ma yin pa la chos su brjod/ chos la chos ma yin par brjod pa'i chos de gnyis dang ldan pa ni bsdig par bya'o// smad par bya'o// bskrad par bya'o// spang bar bya'o//"
+      ],
+      "formula": "mdo bar ma",
+      "role": "intermediate list",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 414,
+      "D_folios": [
+        "27a.7",
+        "27b"
+      ],
+      "D_tibetan": [
+        "འདུལ་བ་གཅིག་པོ་ཡན་ཆད་པའི་སྒོ་དང་པོ་རྫོགས་སྷོ།། །།འདུལ་བ་གཞུང་དམ་པ། བམ་པོ་ཉི་ཤུ་དྲུག་པ། དེ་ལ་སྒོ་གཉིས་པའི་མདོར་བསྡུས་པ་སྟེ། ཉེས་པ་གསུམ་དང་མི་རིགས་པར། །བཅས་པ་འདས་པར་བཅས་པ་དང་། །ཆད་པ་དེ་བཞིན་",
+        ""
+      ],
+      "D_approx": [
+        "'dul ba gcig po yan chad p'i sgo dang po rdzogs sho 'dul ba gzhung dam pa bam po nyi shu drug pa de la sgo gnyis p'i mdor bsdus pa ste nyes pa gsum dang mi rigs par bcas pa 'das par bcas pa dang chad pa de bzhin",
+        ""
+      ],
+      "Q_line": 412,
+      "Q_OCR": [
+        "27b5('dul ba): yan chad pa'i sgo dang po/ rdzogs s+ho// 'dul ba gzhung dam pa/ bam po nyi shu drug pa/ de la sgo gnyis pa'i mdor bsdus pa ste/ nyes pa gsum dang mi rigs par/ bcas pa 'das par bcas pa dang / chad pa de bzhin las gnyis te/ rjes",
+        "27b6('dul ba): su bstan dang dpung bzhin/ ma dang na/ dul gyi nyes pa gsum po dang / 'dul ba dag dang gyi gsum dang / sdud pa gnyis dang las gnyis dang / bslab par bya ba rnam pa gnyis/ rdul gsus la 'dod chags kyi rdul dang / zhe sdang ga rdul dang / gti mug gi"
+      ],
+      "formula": "mdor bsdus pa",
+      "role": "second of three sections",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 520,
+      "D_folios": [
+        "34a.1",
+        "34a.2"
+      ],
+      "D_tibetan": [
+        "ན་དེ་ལས་འདས་པའོ། །དེ་སྟེ་དགེ་སློང་མ་ལ་ལུས་ཀྱིས་བསྐྱོད་པས་སུན་ཕྱུང་བར་མ་གྱུར་ཏམ། ཡང་ན་ཉེས་པ་དེ་འདིས་ཇི་ལྟར་ཆོས་བཞིན་དུ་བྱས་པར་གྱུར་པའོ། །སྒོ་གཉིས་པོ་རྫོགས་སྷོ།། །།སྒོ་གསུམ་པོའི་མདོ་བསྡུས་པ་སྟེ། རྩོད་དང་མགུ་",
+        "བར་བྱེད་པ་དང་། །ནོར་རྙེད་གང་ཟག་དེ་བཞིན་ཏེ། །ཨུ་པཱ་ལི་འདུལ་ཆད་པ་དང་། །རབ་འབྱུང་སྦྱིན་པ་དེ་བཞིན་ནོ། །མདོར་ན། འཁྲུག་པའི་རྩ་བ་བསྒོ་བ་དྲུག །ལས་དང་བསྟན་པའང་དེ་བཞིན་ཏེ། །བསྟབས་པར་བྱ་བ་ཉམས་པ་དང་། །བཟློག་པར་བྱ་བའང་དེ་བཞིན་"
+      ],
+      "D_approx": [
+        "na de las 'das p'o de ste dge slong ma la lus kyis bskyod pas sun phyung bar ma gyur tam yang na nyes pa de 'dis ji ltar chos bzhin du byas par gyur p'o sgo gnyis po rdzogs sho sgo gsum po'i mdo bsdus pa ste rtsod dang mgu",
+        "bar byed pa dang nor rnyed gang zag de bzhin te au p li 'dul chad pa dang rab 'byung sbyin pa de bzhin no mdor na 'khrug p'i rtsa ba bsgo ba drug las dang bstan pa'ng de bzhin te bstabs par bya ba nyams pa dang bzlog par bya ba'ng de bzhin"
+      ],
+      "Q_line": 509,
+      "Q_OCR": [
+        "34a1('dul ba): sgo gsum po'i mdo bsdus pa ste/ brtsod dang mgu bar byed pa dang // nor rnyed gang zag de bzhin te// u pA li 'dul chang ba dang // rab 'byung sbyin pa de bzhin no// mdor na/ 'khrug pa'i rtsa ba bsgo ba drug/ lag dang bstan pa'ang de bzhin",
+        "34a2('dul ba): te/ bskabs par bya ba nyams pa dang // bzlog par bya ba'ang de bzhin no// dge slong dag 'di la 'khrug pa'i rtsa ba ni drug ste/ dge slong khro zhing 'khon pa yang yod de/ dge slong dag dge slong khro zhing 'alen du 'dzin par gyur pa gang yin pa des ni ston"
+      ],
+      "formula": "mdo bsdus pa",
+      "role": "third of three sections",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 600,
+      "D_folios": [
+        "39a.1",
+        "39a.2"
+      ],
+      "D_tibetan": [
+        "བ་དང་། །ལྷམ་བྱ་བ་ཡང་དེ་བཞིན་ཏེ། །འཇིག་རྟེན་གྱི་ནི་ཆོས་བརྒྱད་དང་། །དབྱེན་དང་རྩ་བ་མེད་དེ་བཞིན། །རྙེད་པ་བརྒྱད་ཀྱི་མདོ་བར་མ་སྟེ། མཚམས་དང་བྱ་བ་གནས་དང་ནི། །དབྱར་དང་དགེ་འདུན་ལྔ་པོ་དང་། །གང་ཟག་མངོན་སུམ་གྱུར་པ་",
+        "དང་། །སོ་སོའི་ཡུལ་གྱི་བརྒྱད་པོའོ། །མཚམས་ཀྱི་ནང་དུ་ཕུལ་བའི་རྙེད་པ་དང་། བྱ་བའི་ཚེ་ཕུལ་བའི་རྙེད་པ་དང་། གནས་པའི་ཚེ་ཕུལ་བའི་རྙེད་པ་དང་། དབྱར་གྱི་རྙེད་པ་དང་། དགེ་འདུན་གྱི་བཅས་པའི་རྙེད་པ་དང་། གང་ཟག་གི་བཅས་པའི་རྙེད་པ་དང་། "
+      ],
+      "D_approx": [
+        "ba dang lham bya ba yang de bzhin te 'jig rten gyi ni chos brgyad dang dbyen dang rtsa ba med de bzhin rnyed pa brgyad kyi mdo bar ma ste mtshams dang bya ba gnas dang ni dbyar dang dge 'dun lnga po dang gang zag mngon sum gyur pa",
+        "dang so so'i yul gyi brgyad po'o mtshams kyi nang du phul b'i rnyed pa dang bya b'i tshe phul b'i rnyed pa dang gnas p'i tshe phul b'i rnyed pa dang dbyar gyi rnyed pa dang dge 'dun gyi bcas p'i rnyed pa dang gang zag gi bcas p'i rnyed pa dang"
+      ],
+      "Q_line": 582,
+      "Q_OCR": [
+        "38b1('dul ba): mi shes pa'o// bdun po rdzogs s+ho// // mdor na/ rnyed pa gtan par dbyung ba dang / lham bya ba'ang de bzhin te// 'jig rten gyi ni chos brgyad dang / dbyen dang rtsa ba med de bzhin// rnyed pa brgyad kyi mdo bar ma ste/ mtshams dang bya",
+        "38b2('dul ba): ba gnas dang ni/ / dbyar dang dge 'dun lnga po dang // gang zag mngon sum gyur pa dang // so so'i yul gyi brgyad po'o// mtshams kyi nang du phul ba'i rnyed pa dang / bya ba'i tshe phul ba'i rnyed pa dang / gnas pa'i tshe phul ba'i rnyed pa dang / dbyar gyi"
+      ],
+      "formula": "mdo bar ma",
+      "role": "intermediate eight-gain list",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 736,
+      "D_folios": [
+        "47b.1",
+        "47b.2"
+      ],
+      "D_tibetan": [
+        "གྱིས་བརླབ་པའི་ལས་ཤེས། རྒོལ་བའི་ལས་ཤེས་པའོ། །འདུལ་བ་དམ་པའི་གཞུང་ལས་གཅིག་ནས་འཛེགས་པ་རྫོགས་སྷོ།། །།འདུལ་བ་གཞུང་དམ་པ། བམ་པོ་ཉི་ཤུ་བརྒྱད་པ། འདུལ་བ་ལས་ལྔ་པའི་མདོར་བསྡུས་པ་སྟེ། ཉེར་བཞག་",
+        "འཇིགས་པ་སེལ་བ་དང་། །བྱིན་ལེན་བྱ་བརྐུ་བ་དང་། །བསྙེན་པར་རྫོགས་དང་མཚམས་རྣམས་དང་། །ཟས་ཀྱང་དེ་བཞིན་སྐབས་དབྱེ་དང་། །དུགས་ཁང་དང་ནི་ཐ་མའོ། །མདོར་ན། ཉེར་བཞག་ཚུལ་ཁྲིམས་བདེན་པ་དང་། །སྨྲ་བར་བྱ་དང་ཕས་ཕམ་དང་། །"
+      ],
+      "D_approx": [
+        "gyis brlab p'i las shes rgol b'i las shes p'o 'dul ba dam p'i gzhung las gcig nas 'dzegs pa rdzogs sho 'dul ba gzhung dam pa bam po nyi shu brgyad pa 'dul ba las lnga p'i mdor bsdus pa ste nyer bzhag",
+        "'jigs pa sel ba dang byin len bya brku ba dang bsnyen par rdzogs dang mtshams rnams dang zas kyang de bzhin skabs dbye dang dugs khang dang ni tha m'o mdor na nyer bzhag tshul khrims bden pa dang smra bar bya dang phas pham dang"
+      ],
+      "Q_line": 712,
+      "Q_OCR": [
+        "46b3('dul ba): shes pa'o/ / 'dul ba dam pa'i gzhung las gcig nas 'jogs pa rdzogs s+ho// // 'dul ba gzhung dam pa/ bam po nyi shu brgyad pa/ 'dul ba las lnga pa'i mdor sdus pa ste/ nyer gzhag 'jigs pa sel ba dang // byin len bya ba chub",
+        "46b4('dul ba): dang / bsnyen par rdzogs dang mtshams rnams dang // zas kyang de bzhin skabs dbye dang // dugs khang dang ni tha ma'o// mdor na/ nye gzhag tshul khrims bden pa dang / smra bar bya dang phas pha ma dang // nyes byas gnyis dang lta ba ste// nyam"
+      ],
+      "formula": "mdor bsdus pa",
+      "role": "five-factor Vinaya",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 908,
+      "D_folios": [
+        "58a.5",
+        "58a.6"
+      ],
+      "D_tibetan": [
+        "ནུས་པ་ཡིན་ཏེ། ཆོས་འདི་ལྔ་དང་ལྡན་ན་རབ་ཏུ་དབྱུང་བར་བྱ། བསྙེན་པར་རྫོགས་པར་བྱ། གནས་སྦྱིན་པར་བྱ། བདག་དང་གནས་མི་བཅའ་བར་འདུག་པར་བྱའོ།། །།འདུལ་བ་གཞུང་དམ་པ། བམ་པོ་ཉི་ཤུ་དགུ་པ། ལྔ་པོ་རྣམས་ཀྱི་མདོ་",
+        "བར་མའི་ཚིགས་སུ་བཅད་པ་བརྗོད་པར་བྱའོ། །ལོ་བཅུ་མདོ་སྡེ་བཞི་པ་དང་། །ལྷག་མར་སྤྱོད་དང་རྫོགས་པ་དང་། །གཉིས་སུ་བྱས་ཏེ་བརྩོན་འགྲུས་བརྩམས། །གཞན་ཡང་གསུམ་པ་ཕུང་པོ་དང་། །བྱུང་བ་ལ་ཡང་གཉིས་སུ་བྱ། །བར་དུ་གཅོད་དང་ཉེས་པ་"
+      ],
+      "D_approx": [
+        "nus pa yin te chos 'di lnga dang ldan na rab tu dbyung bar bya bsnyen par rdzogs par bya gnas sbyin par bya bdag dang gnas mi bca' bar 'dug par by'o 'dul ba gzhung dam pa bam po nyi shu dgu pa lnga po rnams kyi mdo",
+        "bar m'i tshigs su bcad pa brjod par by'o lo bcu mdo sde bzhi pa dang lhag mar spyod dang rdzogs pa dang gnyis su byas te brtson 'grus brtsams gzhan yang gsum pa phung po dang byung ba la yang gnyis su bya bar du gcod dang nyes pa"
+      ],
+      "Q_line": 878,
+      "Q_OCR": [
+        "57a1('dul ba): par rdzogs par bya/ gnas sbyin par bya/ bdag rang gnas mi bca' bar 'dug par bya'o// 'dul ba bzhung dam pa/ bam po nyi shu dgu pa/ lnga po rnams kyi mdo bar ma'i tshigs su bcad pa brjod par bya'o// lo bcu mdo",
+        "57a2('dul ba): sde bzhi pa dang / lhag mar spyod dang rdzogs pa dang / gnyis su byas te brtson 'grus brtsams// gzhan yang gsum pa phung po dang // byung ba la yang gnyis su bya// bar du gcod dang nyes pa dang // tha mar byas nas sder bdus so// 'dul"
+      ],
+      "formula": "mdo bar ma’i tshigs su bcad pa",
+      "role": "explicit instruction to recite intermediate verse",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 1101,
+      "D_folios": [
+        "70a.6",
+        "70a.7"
+      ],
+      "D_tibetan": [
+        "ཆོས་བཞིན། ཇི་ལྟར་འདུལ་བ་བཞིན། ཇི་ལྟར་སྟོན་པས་བསྟན་པ་བཞིན་ཞི་བར་བྱའོ་སྙམ་དུ། ཨུ་པཱ་ལི་ཁྱོད་ཀྱིས་དེ་བཞིན་དུ་བསླབ་པར་གྱིས་ཤིག །འདུལ་བ་ལས་བྱུང་བ་རྣམ་པ་བཅུ་དྲུག་ཅེས་བྱ་བ་རྫོགས་སྷོ།། །།སྒོ་རྣམས་ཀྱི་མདོ་བསྡུས་པ་སྟེ། ",
+        "བསྙེན་པར་རྫོགས་པ་དང་པོ་དང་། །སོ་སོར་ཕྱེ་དང་དཀྱིལ་འཁོར་དང་། །དེ་བཞིན་སྒོ་ལེབ་བྱང་སེམས་ཏེ། །གླེང་གཞི་རྣམས་ནི་འདིར་བསྡུས་སོ། །མདོར་བསྡུས་པ་སྟེ། བསྙེན་པར་རྫོགས་དང་ལྷག་པ་དང་། །ཡོངས་སུ་དག་དང་བསྐོར་བ་ས། །ཕྱེད་དང་"
+      ],
+      "D_approx": [
+        "chos bzhin ji ltar 'dul ba bzhin ji ltar ston pas bstan pa bzhin zhi bar by'o snyam du au p li khyod kyis de bzhin du bslab par gyis shig 'dul ba las byung ba rnam pa bcu drug ces bya ba rdzogs sho sgo rnams kyi mdo bsdus pa ste",
+        "bsnyen par rdzogs pa dang po dang so sor phye dang dkyil 'khor dang de bzhin sgo leb byang sems te gleng gzhi rnams ni 'dir bsdus so mdor bsdus pa ste bsnyen par rdzogs dang lhag pa dang yongs su dag dang bskor ba sa phyed dang"
+      ],
+      "Q_line": 1065,
+      "Q_OCR": [
+        "68b4('dul ba): 'dul ba las byung ba rnam pa bcu drug ces bya ba rdzogs s+ho// // sgo rnams kyi mdo bsdus pa ste// bsnyen par rdzogs pa dang ba dang // so sor phye dang dkyil 'khor dang // de bzhin sgo leb byang chub sems dpa'",
+        "68b5('dul ba): ste/ / gleng bzhi rnams ni 'dir bsdus so// mdor bsdus pa ste// bsnyen par rdzogs dang lhag pa dang // yongs su dag dang bskor bas// phyed dang gsum dang sde dag dang // chad pa dag kyang de bzhin no// blangs pa"
+      ],
+      "formula": "mdo bsdus pa",
+      "role": "general list of doors, following completion of sixteen-factor section",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 1102,
+      "D_folios": [
+        "70a.7",
+        "70b"
+      ],
+      "D_tibetan": [
+        "བསྙེན་པར་རྫོགས་པ་དང་པོ་དང་། །སོ་སོར་ཕྱེ་དང་དཀྱིལ་འཁོར་དང་། །དེ་བཞིན་སྒོ་ལེབ་བྱང་སེམས་ཏེ། །གླེང་གཞི་རྣམས་ནི་འདིར་བསྡུས་སོ། །མདོར་བསྡུས་པ་སྟེ། བསྙེན་པར་རྫོགས་དང་ལྷག་པ་དང་། །ཡོངས་སུ་དག་དང་བསྐོར་བ་ས། །ཕྱེད་དང་",
+        ""
+      ],
+      "D_approx": [
+        "bsnyen par rdzogs pa dang po dang so sor phye dang dkyil 'khor dang de bzhin sgo leb byang sems te gleng gzhi rnams ni 'dir bsdus so mdor bsdus pa ste bsnyen par rdzogs dang lhag pa dang yongs su dag dang bskor ba sa phyed dang",
+        ""
+      ],
+      "Q_line": 1066,
+      "Q_OCR": [
+        "68b5('dul ba): ste/ / gleng bzhi rnams ni 'dir bsdus so// mdor bsdus pa ste// bsnyen par rdzogs dang lhag pa dang // yongs su dag dang bskor bas// phyed dang gsum dang sde dag dang // chad pa dag kyang de bzhin no// blangs pa",
+        "68b6('dul ba): dang ni sha rjen dang / / bsdus pa rnams kyu mdor bshad pa'o// mdor na/ bsnyen par rdzogs par byed pa na// bud med skyes pa mngon du gnas// rab tu ma byung bsnyen par rdzogs// par chad dag kyang rnam pa bzhi//"
+      ],
+      "formula": "mdor bsdus pa",
+      "role": "first gleng gzhi door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 1337,
+      "D_folios": [
+        "85a.2",
+        "85a.3"
+      ],
+      "D_tibetan": [
+        "པ་རྫོགས་ཏེ། སྒོ་དང་པོ་རྫོགས་སྷོ།། །།མདོར་བསྡུས་པ་སྟེ། བསྒོ་བ་དང་ཡང་བསྒྲགས་པ་དང་། །མ་བཏིང་བ་ཡང་དེ་བཞིན་ཏེ། །བསླབ་པ་བྱིན་དང་ལས་བྱེད་དང་། །བཟོད་པར་བྱ་དང་བསྐྲད་པ་དང་། །ཆོས་དང་མཉམ་པའི་ཚུལ་བཞིན་ཏེ། །",
+        "རྩིག་པ་ཆད་པས་གཅད་པ་དང་། །མདོ་རྣམས་བསྡུས་པའི་གཉིས་པའོ། །མདོར་ན། བསྒོ་བ་དྲིས་ལ་ལན་གློན་པའི། །དགེ་སློང་དུས་ལས་འདས་པ་སྟེ། །མཉན་དུ་ཡོད་ན་རྩོད་པ་དང་། །དགེ་འདུན་གཉིས་དང་ཆོས་གོས་སོ། །སངས་རྒྱས་བཅོམ་ལྡན་"
+      ],
+      "D_approx": [
+        "pa rdzogs te sgo dang po rdzogs sho mdor bsdus pa ste bsgo ba dang yang bsgrags pa dang ma bting ba yang de bzhin te bslab pa byin dang las byed dang bzod par bya dang bskrad pa dang chos dang mnyam p'i tshul bzhin te",
+        "rtsig pa chad pas gcad pa dang mdo rnams bsdus p'i gnyis p'o mdor na bsgo ba dris la lan glon p'i dge slong dus las 'das pa ste mnyan du yod na rtsod pa dang dge 'dun gnyis dang chos gos so sangs rgyas bcom ldan"
+      ],
+      "Q_line": 1287,
+      "Q_OCR": [
+        "82b3('dul ba): ba mad la za ba'i tshe yang nyes pa med do/ / gleng zhi'i sgo dang po'i mdo tshigs su bcad pa bcu pa rdzogs te/ sgo dang po rdzogs s+ho// mdor bsdus pa ste/ bsgo ba dang yang bsgrags pa dang / mi bting ba yang de bzhin te/ bslab pa",
+        "82b4('dul ba): pa byin dang las byed dang / / bzod par bya dang bskrad ba dang / chos dang mnyam pa'i tshul bzhin te/ rtsig pa chad pas gcad pa dang / med rnams bsdus pa'i gnyis pa'o// mdor na/ bsgo ba dris la len glon pa'i// dge slong dus las 'das pa"
+      ],
+      "formula": "mdor bsdus pa",
+      "role": "second gleng gzhi door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 1522,
+      "D_folios": [
+        "96b.3",
+        "96b.4"
+      ],
+      "D_tibetan": [
+        "བཙུན་པ་བསླབ་པ་སྩལ་བ་ལས་དད་པ་བླང་དུ་རུང་ངམ། ཨུ་པཱ་ལི་དེ་ལ་དགེ་སློང་དུ་འདུ་ཤེས་བཞག་ན་གདོད་རུང་ངོ་། །གླེང་གཞིའི་སྒོ་གཉིས་པའི་མདོའི་ཚིགས་སུ་བཅད་པ་བཅུ་པ་རྫོགས་ཏེ་སྒོ་གཉིས་པ་རྫོགས་སྷོ།། །།མདོར་བསྡུས་པ་ནི། དཀྱིལ་འཁོར་",
+        "ལྷུང་བཟེད་དུགས་ཁང་དང་། །དུད་པ་བཏུང་དང་ཁར་ཕོར་དང་། །ལྕགས་སྐྲ་ཤིང་རྟའི་ལྟེ་བ་དང་། །གདང་ཤིང་སྒྲོན་མ་མཆོད་རྟེན་ནོ། །མདོར་ན། དཀྱིལ་འཁོར་ལྷ་ཡི་གནས་དང་ནི། །ཕྱེད་དང་གསུམ་དང་གནས་མི་འཆའ། །ལྷུང་བཟེད་མེད་པར་རབ་"
+      ],
+      "D_approx": [
+        "btsun pa bslab pa stsal ba las dad pa blang du rung ngam au p li de la dge slong du 'du shes bzhag na gdod rung ngo gleng gzhi'i sgo gnyis p'i mdo'i tshigs su bcad pa bcu pa rdzogs te sgo gnyis pa rdzogs sho mdor bsdus pa ni dkyil 'khor",
+        "lhung bzed dugs khang dang dud pa btung dang khar phor dang lcags skra shing rt'i lte ba dang gdang shing sgron ma mchod rten no mdor na dkyil 'khor lha yi gnas dang ni phyed dang gsum dang gnas mi 'cha' lhung bzed med par rab"
+      ],
+      "Q_line": 1471,
+      "Q_OCR": [
+        "94a5('dul ba): gnyis pa rdzogs s+ho// // mdor bsdus pa ni/ dkyil 'khor lhung bzed du gas khang dang // dung ba btung dang khar phor dang // lcags skra shing rta'i lte ba dang / gdang shing sgron ma mchod rten no// mdor na/ dkyil 'khor",
+        "94a6('dul ba): lha'i gnas dang ni/ / phyed dang gsum dang gnas mi 'cha'// lhung bzed med par rab tu byung // lhung bzed la yang mi bri ba'o// sangs rgyas bcom ldan 'das mnyan du yod pa'i 'dze ta'i tshal skyabs med zas sbyin gyi kun dga'"
+      ],
+      "formula": "mdor bsdus pa",
+      "role": "third gleng gzhi door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 1920,
+      "D_folios": [
+        "121b.1",
+        "121b.2"
+      ],
+      "D_tibetan": [
+        "ཡུགས་ཤིག །ཇི་ལྟར་ལྡོང་རོས་ཀྱིས་བྱུག་པ་དེ་བཞིན་དུ་ཙན་དན་གྱིས་བྱུག་པ་ཡང་རྒྱ་ཆེར་བྱོས་ཤིག །གླེང་གཞིའི་ནང་ནས་སྒོ་གསུམ་པའི་མདོའི་ཚིགས་སུ་བཅད་པ་བཅུ་པ་སྟེ། གླེང་གཞིའི་ནང་ནས་སྒོ་གསུམ་པ་རྫོགས་སྷོ།། །།མདོར་བསྡུས་པར་ན། སྒོ་ལེབ་",
+        "དང་ཡང་དེ་ལྟར་དབྱར། །དྲུག་སྡེ་དག་དང་བཙོ་བླག་མཁན། །གཞོང་པ་གཏན་པ་དེ་བཞིན་ཏེ། །ཀུན་ཏུ་རྒྱུ་དང་སྐྱིན་པོ་དང་། །ཆག་ཆག་བཏབ་པ་རུང་བ་དང་། །དེ་བཞིན་མདོ་རྣམས་བསྡུས་པར་བརྗོད།། །།མདོར་ན། སྒོ་ལེབ་དང་ནི་པུས་འཁྱུད་དང་། །དྲ་བ་དང་"
+      ],
+      "D_approx": [
+        "yugs shig ji ltar ldong ros kyis byug pa de bzhin du tsan dan gyis byug pa yang rgya cher byos shig gleng gzhi'i nang nas sgo gsum p'i mdo'i tshigs su bcad pa bcu pa ste gleng gzhi'i nang nas sgo gsum pa rdzogs sho mdor bsdus par na sgo leb",
+        "dang yang de ltar dbyar drug sde dag dang btso blag mkhan gzhong pa gtan pa de bzhin te kun tu rgyu dang skyin po dang chag chag btab pa rung ba dang de bzhin mdo rnams bsdus par brjod mdor na sgo leb dang ni pus 'khyud dang dra ba dang"
+      ],
+      "Q_line": 1855,
+      "Q_OCR": [
+        "118a6('dul ba): bcad pa bcu pa ste/ gleng bzhi'i nang nas sgo gsum pa rdzogs s+ho// // mdor bsdus par na/ skol ba dang yang de ltar dbyar// drag sde dag dang btso blag mkhan// gzhod pa gtan pa de bzhin te// kun tu rgyu dang sbyin po dang",
+        "118a7('dul ba): chag chag btab pa rung ba dang / / de bzhin mdo rnams bsdus par brjod// mdor na/ sgolo la dang ni pus khyud dang // dra ba dang yang gzugs 'khor dang // zhing dang 'bras dang skye ba dang // nor las skyes dang gos rnams so// sangs"
+      ],
+      "formula": "mdor bsdus par na",
+      "role": "fourth gleng gzhi door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 2178,
+      "D_folios": [
+        "137b.3",
+        "137b.4"
+      ],
+      "D_tibetan": [
+        "པའི་མདོའི་ཚིགས་སུ་བཅད་པ་བཅུ་པའོ། །གླེང་གཞིའི་སྒོ་བཞི་པ་རྫོགས་སོ།། །།མདོར་བསྡུས་པའོ། །བྱང་ཆུབ་སེམས་དཔའི་གཟུགས་རྣམས་དང་། །ཡུལ་བསྐོར་དང་ནི་ཡོན་གྱི་སྣོད། །ཀུན་འདུས་པ་དང་སྟེགས་བུ་དང་། །རྔ་ཆེན་འཁོར་ལོ་ཐ་མའོ། །མདོར་ན། ",
+        "དྲང་སྲོང་ཆེན་པོས་གནང་བར་གསུངས་པ་ནི། །བྱང་ཆུབ་སེམས་དཔའི་སྐུ་གཟུགས་དང་། །སྟེགས་བུ་དང་ནི་རྒྱལ་མཚན་དང་། །བ་དན་ལྕགས་ཀྱི་ཀ་བའོ། །གླེང་གཞི་ནི་མཉན་དུ་ཡོད་པ་ན་སྟེ། ཁྱིམ་བདག་མགོན་མེད་ཟས་སྦྱིན་གྱིས་བཅོམ་ལྡན་འདས་ཀྱིས་གནང་ན། བདག་"
+      ],
+      "D_approx": [
+        "p'i mdo'i tshigs su bcad pa bcu p'o gleng gzhi'i sgo bzhi pa rdzogs so mdor bsdus p'o byang chub sems dp'i gzugs rnams dang yul bskor dang ni yon gyi snod kun 'dus pa dang stegs bu dang rnga chen 'khor lo tha m'o mdor na",
+        "drang srong chen pos gnang bar gsungs pa ni byang chub sems dp'i sku gzugs dang stegs bu dang ni rgyal mtshan dang ba dan lcags kyi ka b'o gleng gzhi ni mnyan du yod pa na ste khyim bdag mgon med zas sbyin gyis bcom ldan 'das kyis gnang na bdag"
+      ],
+      "Q_line": 2106,
+      "Q_OCR": [
+        "134a1('dul ba): zab mo byed pa'i drung na 'dug cing che bzhi byed na 'das pa dang bcas par 'gyur ngo ro/ / phreng gzhi'i sgo bzhi pa'i mdo'i tshigs su bcad pa bcu pa'o// gleng gzhib sgo bzhi pa rdzogs s+ho// // mdor bsdus pa'o//",
+        "134a2('dul ba): byang chub sems dpa' gzugs rnams dang // yul skor dang ni yon gyi snod// kun 'dras pa dang stegs bu dang // rje chen 'khor lo tha ma'o// mdor na/ drang srong chen pos gnang bar gsungs pa ni// byang chub sems dpa'i sku gzugs dang /"
+      ],
+      "formula": "mdor bsdus pa’o",
+      "role": "fifth gleng gzhi door",
+      "prior_same_line": [
+        "mdor na"
+      ],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 2240,
+      "D_folios": [
+        "141b.1",
+        "141b.2"
+      ],
+      "D_tibetan": [
+        "བར་བཏགས་པའོ། །མདོར་བསྡུས་པ་ན། ཕྱག་འཚལ་བ་དང་གསིང་མ་དང་། །དེ་བཞིན་འཇོག་དང་ཉལ་དང་ཁྱི། །དེ་བཞིན་བཏུང་ཕོར་བུ་རམ་ཤིང་། །དེ་བཞིན་མར་དང་རྩ་བ་སྡོང་པོ་རྣམས། །མདོ་རྣམས་བསྡུས་པར་གསུངས་པའོ། །སངས་རྒྱས་བཅོམ་ལྡན་",
+        "འདས་མཉན་དུ་ཡོད་པ་ན་ཛེ་ཏའི་ཚལ་མགོན་མེད་ཟས་སྦྱིན་གྱི་ཀུན་དགའ་ར་བ་ན་བཞུགས་སོ། །དེའི་ཚེ་ན་དགེ་སློང་གཉིས་ཤིག་རྣམ་པར་གདོན་མི་ཟ་བའི་གཏམ་སྨྲ་བ་ལས་གཅིག་ལ་གཅིག་ཚིག་རྩུབ་པོ་སྨྲས་ནས་དེ་ལ་གཞོན་ནུས་རྒན་པོ་ལ་རབ་ཏུ་སྤྱོས་ཏེ། དེ་གནས་ཁང་"
+      ],
+      "D_approx": [
+        "bar btags p'o mdor bsdus pa na phyag 'tshal ba dang gsing ma dang de bzhin 'jog dang nyal dang khyi de bzhin btung phor bu ram shing de bzhin mar dang rtsa ba sdong po rnams mdo rnams bsdus par gsungs p'o sangs rgyas bcom ldan",
+        "'das mnyan du yod pa na dze t'i tshal mgon med zas sbyin gyi kun dga' ra ba na bzhugs so de'i tshe na dge slong gnyis shig rnam par gdon mi za b'i gtam smra ba las gcig la gcig tshig rtsub po smras nas de la gzhon nus rgan po la rab tu spyos te de gnas khang"
+      ],
+      "Q_line": 2164,
+      "Q_OCR": [
+        "137b3('dul ba): rnams rdzogs s+ho/ / // rkang ba'i sgo'i mdor na// phyag ni thog mar bya ba dang // gnyis pa'i snod rnams mnges pa// gsum du yo byad rnams kyang ste/ de ni rkyang bar btags pa'o// mdor bsdus pa na/ phyag 'tshal ba dang gseng ma dang",
+        "137b4('dul ba): de bzhin 'jog dang nyal dang khyi/ / de bzhin btung bor bu ram shing // de bzhin mar dang rtsa ba sdong po rnams// mdo rnams bsdus par gsungs pa'o// sangs rgyas bcom ldan 'das mnyan du yod pa na 'dze ta'i tshal mgon med zas sbyin gyi kun dga'"
+      ],
+      "formula": "mdor bsdus pa na",
+      "role": "first rkyang pa door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 2584,
+      "D_folios": [
+        "163a.1",
+        "163a.2"
+      ],
+      "D_tibetan": [
+        "ལེན་བགྱི། ཨུ་པཱ་ལི་དེ་ནི་དགེ་བསྙེན་དད་པ་ལས་སོ། །རྐྱང་པའི་སྒོ་དང་པོའི་ཚིགས་སུ་བཅད་པ་བཅུ་པ་སྟེ། སྒོ་དང་པོ་རྫོགས་སོ།། །།མདོར་བསྡུས་པར་ན། སྣོད་དང་ཆོས་གོས་གཉི་ག་དང་། །ཀོ་ས་ལ་དང་སར་པ་དེ་བཞིན་ཏེ། །བསྒྲགས་དང་",
+        "ཆོས་གོས་སྣ་ཚོགས་དང་། །ལྷན་ཅིག་པ་ཡང་དགེ་སློང་མ་རྣམས་ནི། །ཐ་མར་བྱས་ཏེ་བསྡུས་པའི་མདོར་གསུངས་སོ། །མདོར་ན། སྣོད་དང་ཡོ་བྱད་གཙུག་ལག་ཁང་། །འགྲོན་པ་མང་བཅོམ་གོས་རྣམས་དང་། །གོས་དང་གདུགས་དང་དེ་བཞིན་ཤིང་། །དུར་ཁྲོད་པ་དང་དེ་བཞིན་"
+      ],
+      "D_approx": [
+        "len bgyi au p li de ni dge bsnyen dad pa las so rkyang p'i sgo dang po'i tshigs su bcad pa bcu pa ste sgo dang po rdzogs so mdor bsdus par na snod dang chos gos gnyi ga dang ko sa la dang sar pa de bzhin te bsgrags dang",
+        "chos gos sna tshogs dang lhan cig pa yang dge slong ma rnams ni tha mar byas te bsdus p'i mdor gsungs so mdor na snod dang yo byad gtsug lag khang 'gron pa mang bcom gos rnams dang gos dang gdugs dang de bzhin shing dur khrod pa dang de bzhin"
+      ],
+      "Q_line": 2488,
+      "Q_OCR": [
+        "157b7('dul ba): byin len bgyi/ u pA li de ni dge bsnyen dang ba las so// rkyang ba'i sgo dang po'i tshigs su bcad pa bcu pa ste/ sgo dang po rdzogs s+ho// // mdor bsdus par na/ snod dang chos gos gnyi ga dang // ko sa la dang sar",
+        "157b8('dul ba): ba de bzhin te/ / bsgrags dang chos gos sna tshogs dang // lhan cig pa yang dge slong ma rnams ni// tha mar byas te bsdus pa'i mdor gsungs so// / mdor na/ snod dang yo byad gtsug lag khang // 'dron pa"
+      ],
+      "formula": "mdor bsdus par na",
+      "role": "second rkyang pa door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 2816,
+      "D_folios": [
+        "177b.1",
+        "177b.2"
+      ],
+      "D_tibetan": [
+        "དུ་འཛིན་ཏོ། །རྐྱང་པའི་སྒོ་གཉིས་ཀྱི་མདོའི་ཚིགས་སུ་བཅད་པ་དྲུག་པའོ།། །།མདོ་བར་མ་སྟེ། རྣམ་པ་ཐ་དད་བྱས་དང་ཡོན། །གང་གི་ཚེ་ན་གཅིག་ལས་ལྷག །གང་གི་ཚེ་ན་གཉིས་ལས་གཅིག །བདག་གིར་བྱ་བར་མི་རུང་ངོ་། །སངས་རྒྱས་བཅོམ་ལྡན་འདས་",
+        "མཉན་དུ་ཡོད་པའི་ཛེ་ཏའི་ཚལ་མགོན་མེད་ཟས་སྦྱིན་གྱི་ཀུན་དགའ་ར་བ་ན་བཞུགས་སོ། །གང་གི་ཚེ་དུས་སྟོན་ཆེན་པོ་བྱུང་བ་ན་རྙེད་པ་མང་པོ་དང་ལྡན་པར་གྱུར་ནས། དགེ་སློང་དག་གིས་ཇི་ལྟར་བྱ་བའི་ཐབས་མི་ཤེས་ནས། བཅོམ་ལྡན་འདས་ཀྱིས་བཀའ་སྩལ་པ། གོས་"
+      ],
+      "D_approx": [
+        "du 'dzin to rkyang p'i sgo gnyis kyi mdo'i tshigs su bcad pa drug p'o mdo bar ma ste rnam pa tha dad byas dang yon gang gi tshe na gcig las lhag gang gi tshe na gnyis las gcig bdag gir bya bar mi rung ngo sangs rgyas bcom ldan 'das",
+        "mnyan du yod p'i dze t'i tshal mgon med zas sbyin gyi kun dga' ra ba na bzhugs so gang gi tshe dus ston chen po byung ba na rnyed pa mang po dang ldan par gyur nas dge slong dag gis ji ltar bya b'i thabs mi shes nas bcom ldan 'das kyis bka' stsal pa gos"
+      ],
+      "Q_line": 2718,
+      "Q_OCR": [
+        "172a5('dul ba): bzod cing gnang na cang mi gsang ste de de bzhin du 'dzin to/ / rkyang ba'i sgo gnyis kyis mdo'i tshigs su bcad pa drug pa'o// // med par ma ste/ rnam pa tha dad byas dang yon/ gang gi tshe na gcig las lhag/ gang gi tshe na gnyis las gcig/ bdag gir",
+        "172a6('dul ba): bya bar mi rung ngo / / sangs rgyas bcom ldan 'das mnyan du yod pa'i mdze ti 'tshal mgon med zas sbyin gyi kun dga' ra ba na bzhugs so// gang gi tshe dus ston chen po byung ba na rnyed pa mang ba dang ldan par gyur nas/ dge slong dag gis ji ltar bya ba'i thabs mi"
+      ],
+      "formula": "mdo bar ma",
+      "role": "intermediate list within second rkyang pa door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 2856,
+      "D_folios": [
+        "180a.1",
+        "180a.2"
+      ],
+      "D_tibetan": [
+        "བདག་གིས་ཇི་ལྟར་དགའ་ཞིང་དགའ་སྟེ་བྱིན་བཞིན་དུ་ལོངས་ཤིག །རྐྱང་པའི་མདོའི་ཚིགས་སུ་བཅད་པ་བཅུ་པ་རྫོགས་སྷོ།། །།མདོར་བསྡུས་པར་ན། ཡོ་བྱད་བུས་པ་བླུན་པ་དང་། །གང་གི་བ་དང་དེ་ཡི་སྟེ། །དེ་ལྟར་ཁྱེའུ་ལས་བསླང་མི་བྱ། །མགོན་མེད་",
+        "ཟས་སྦྱིན་དེ་བཞིན་ཏེ། །སྤུ་གྲི་དང་ནི་འཁོར་རྣམས་དང་། །ཆུ་དང་བསྡུས་པར་གསུངས་པའོ། །མདོར་ན། ཡོ་བྱད་རྣམས་དང་གནང་བ་དང་། །ཨུ་པཱ་ལིས་ནི་དྲིས་པ་སྟེ། །ཇི་ལྟར་བྱིན་གྱིས་བརླབ་པར་བྱ། །ཡིད་གཅུགས་ཚིགས་བཅད་མདོར་གསུངས་པའོ། །སངས་"
+      ],
+      "D_approx": [
+        "bdag gis ji ltar dga' zhing dga' ste byin bzhin du longs shig rkyang p'i mdo'i tshigs su bcad pa bcu pa rdzogs sho mdor bsdus par na yo byad bus pa blun pa dang gang gi ba dang de yi ste de ltar khye'u las bslang mi bya mgon med",
+        "zas sbyin de bzhin te spu gri dang ni 'khor rnams dang chu dang bsdus par gsungs p'o mdor na yo byad rnams dang gnang ba dang au p lis ni dris pa ste ji ltar byin gyis brlab par bya yid gcugs tshigs bcad mdor gsungs p'o sangs"
+      ],
+      "Q_line": 2754,
+      "Q_OCR": [
+        "174b1('dul ba): longs shig/ rkyang ba'i mdo'i tshigs su bcad pa bcu pa/ rdzogs s+ho// // mdor bsdus par na/ yo byad bus pa blun pa dang // gang gi pa dang de yi ste// de ltar khye'u las bslad mi bya// mgon pad zlas sbyin de bzhin te// sugri dang ni 'khor rngam pa",
+        "174b2('dul ba): dang / su dang bsdus par gsungs pa'o// sador na/ yo byad rnams dang gnang ba dang // u pA las ni dris pa ste// ji ltar byin gyis brlab par bya// yid gtsugs tshigs bcad mdor gsungs pa'o// sangs rgyas bcom ldan 'das mnyan du yod pan 'dze ti"
+      ],
+      "formula": "mdor bsdus par na",
+      "role": "third rkyang pa door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 3022,
+      "D_folios": [
+        "190a.7",
+        "190b"
+      ],
+      "D_tibetan": [
+        "བཅས་པར་འགྱུར་རོ། །རྐྱང་པའི་སྒོ་གསུམ་པའི་མདོའི་ཚིགས་སུ་བཅད་པ་བཅུ་སྟེ་སྒོ་གསུམ་པ་རྫོགས་སྷོ།། །།མདོར་བསྡུས་པ་སྟེ། ས་བོན་བུམ་པ་རྐུན་པོ་རྐུ་བ་དང་། །ལུས་ཀྱིས་རེག་པ་དེ་བཞིན་ཏེ། །འབྲས་ཅན་ལན་ཚྭ་སོང་བ་དང་། །བུ་རམ་ཤིང་དང་རྒུན་",
+        ""
+      ],
+      "D_approx": [
+        "bcas par 'gyur ro rkyang p'i sgo gsum p'i mdo'i tshigs su bcad pa bcu ste sgo gsum pa rdzogs sho mdor bsdus pa ste sa bon bum pa rkun po rku ba dang lus kyis reg pa de bzhin te 'bras can lan tshwa song ba dang bu ram shing dang rgun",
+        ""
+      ],
+      "Q_line": 2905,
+      "Q_OCR": [
+        "183b8('dul ba): tsheganang ba de ma phongs pa'i tsham spyod cig/ spyad na 'das pa dang bcas par 'gyur ro// nga ba'i sgo gsum pa'i mdo'i tshigs su bcad pa bcu ste sgo gsum pa rdzogs s+ho// // mdo bsdus pa ste// sa bon bum btsun po chub dang // lus kyis reg pa de/",
+        "184a1('dul ba): bzhin te// 'bras can lan chu song ba dang / bu ram shing dang dgun 'bru dang // glo zung 'ongs dang gnas pa'o// mdor na/ sa bon bum pa shing rta gru// khur dang 'o ma tshong ba de bzhin te// bya rog sbrad ma btso bla ga las// u pA li bzhi ni"
+      ],
+      "formula": "mdor bsdus pa",
+      "role": "fourth rkyang pa door",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 3524,
+      "D_folios": [
+        "221b.5",
+        "221b.6"
+      ],
+      "D_tibetan": [
+        "འདས་ཀྱིས་བཀའ་སྩལ་པ། ཉེས་པ་སྦོམ་པོའོ། །འདུལ་བ་གཞུང་དམ་པ་ལས་གཏམ་གྱི་དངོས་པོ་རྫོགས་སྷོ།། །།འདུལ་བ་གཞུང་དམ་པ། བམ་པོ་བཞི་བཅུ་རྩ་དྲུག་པ། མ་ན་བི་ཀའི་མདོའི་མདོ་བསྡུས་པ་སྟེ། འདུས་པ་བུ་རམ་ཆུ་དང་རུང་བ་གཉིས། །",
+        "ཤ་དང་སྲིན་བུ་པད་པ་རྣམ་པ་ལྔ། །སྔ་དྲོ་བ་དང་བྱིན་ལེན་བྱས་པ་དང་། །མྱོས་པ་དགེ་བསྙེན་ན་བ་དགེ་སློང་བའོ། །མདོར་ན། འདུས་པ་དང་ནི་འོན་པ་དང་། །དམུས་ལོང་དང་ཡང་རི་མོ་ཅན། །གཞོན་པ་རྣམས་ནི་མ་གཏོགས་ཏེ། །ལྷག་མ་རྣམས་ནི་རུང་བའོ། །སངས་"
+      ],
+      "D_approx": [
+        "'das kyis bka' stsal pa nyes pa sbom po'o 'dul ba gzhung dam pa las gtam gyi dngos po rdzogs sho 'dul ba gzhung dam pa bam po bzhi bcu rtsa drug pa ma na bi k'i mdo'i mdo bsdus pa ste 'dus pa bu ram chu dang rung ba gnyis",
+        "sha dang srin bu pad pa rnam pa lnga snga dro ba dang byin len byas pa dang myos pa dge bsnyen na ba dge slong b'o mdor na 'dus pa dang ni 'on pa dang dmus long dang yang ri mo can gzhon pa rnams ni ma gtogs te lhag ma rnams ni rung b'o sangs"
+      ],
+      "Q_line": 3381,
+      "Q_OCR": [
+        "213b3('dul ba): gtam gyi dngos po rdzogs s+ho/ / 'dul ba gzhung dam pa/ bam po bzhi bcu rtsa drug pa/ man bi ka'i mdo'i mdo bsdus pa ste/ 'dus pa buram chu dang rung ba gnyis/ sha dang srin bu bad ba rnam pa lnga// snga dro ba dang byin len byas pa dang / smyos pa dge bsnyen na pa de",
+        "213b4('dul ba): slong ba'o/ / mdor na/ 'dras pa dang ni 'on pa dang / dmus long dang yang ri mo can// bzhon pa rnams ni ma gtogs ste// lhag ma rnams ni rung ba'o// sangs rgyas bcom ldan 'das la tshe dang ldan pa u pA lis zhus pa/ btsun pa bcom ldan 'das kyis yul mtha' 'khob/"
+      ],
+      "formula": "mdo’i mdo bsdus pa",
+      "role": "first Maṇavikā section; closes gtam gyi dngos po and begins chapter 46",
+      "prior_same_line": [],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    },
+    {
+      "D_line": 3587,
+      "D_folios": [
+        "225b.4",
+        "225b.5"
+      ],
+      "D_tibetan": [
+        "མ་ན་བི་ཀ་བའི་སྒོ་དང་པོ་སྟེ་རྫོགས་སྷོ།། །།མདོར་བསྡུས་པར་ན། རྙིངས་པ་གདིང་དང་རིངས་པ་གསུམ། །གཟུ་བོའི་ཉེས་པ་ཇི་ཙམ་གྱིས། །ཀོ་ཤམ་བིས་ནི་ཇི་ལྟར་ལས་བྱས་པ། །ལས་དང་གཟུ་བོ་རྗེས་སུ་བསྒྲགས། །བསྡིགས་པ་བསྡུས་ནས་བསྒྲགས་པའོ། །མདོར་",
+        "ན། རྙིངས་པ་སར་པ་གཉིས་པོ་དང་། །ཁ་དོག་ཅན་དང་མ་བཞག་པ། །མི་རུང་དང་ཡང་དེ་བཞིན་ཏེ། །ཡོངས་སྤྱད་དང་མ་བགོས་རུང་བའོ། །བཙུན་པ་བཅོམ་ལྡན་འདས་ཀྱིས་གོས་རྙིངས་པ་གཏན་པར་བཏིང་ན་གཏན་པར་མ་བཏིང་བའོ། །ཞེས་གསུངས་ན། གོས་རྙིངས་པ་"
+      ],
+      "D_approx": [
+        "ma na bi ka b'i sgo dang po ste rdzogs sho mdor bsdus par na rnyings pa gding dang rings pa gsum gzu bo'i nyes pa ji tsam gyis ko sham bis ni ji ltar las byas pa las dang gzu bo rjes su bsgrags bsdigs pa bsdus nas bsgrags p'o mdor",
+        "na rnyings pa sar pa gnyis po dang kha dog can dang ma bzhag pa mi rung dang yang de bzhin te yongs spyad dang ma bgos rung b'o btsun pa bcom ldan 'das kyis gos rnyings pa gtan par bting na gtan par ma bting b'o zhes gsungs na gos rnyings pa"
+      ],
+      "Q_line": 3437,
+      "Q_OCR": [
+        "217a3('dul ba): gzhan 'dzin na cir 'gyur/ bcom ldan 'das kyis bka' stsal pa/ nyes byas so// 'dul ba gzhung dam pa las/ la na bi ka ba'i sgo dang po ste rdzogs s+ho// // mdor bsdus par na// rnyings pa gding dang rings pa gsum// gzum",
+        "217a4('dul ba): nyes pa ji tsam gyis/ / ko sham bis ni ji ltar las byas pa// las dang gzu bo rjes su bsgrags// bsdigs pa bsdus nas bsgrags pa'o// mdor na/ rnyings pa sar pa gnyis pa dang // kha dog can dang ma bzhag pa// mi rung dang yang"
+      ],
+      "formula": "mdor bsdus par na",
+      "role": "second Maṇavikā section after first closes",
+      "prior_same_line": [
+        "mdor na"
+      ],
+      "status": "paired electronic context, print confirmation only where separately specified"
+    }
+  ],
+  "gaps": [
+    {
+      "D_lines": [
+        3206,
+        3525
+      ],
+      "D_folios": [
+        "201b.7",
+        "221b.6"
+      ],
+      "Q_lines": [
+        3080,
+        3382
+      ],
+      "Q_folios": [
+        "194b6",
+        "213b4"
+      ],
+      "role": "gtam gyi dngos po",
+      "note": "Fourth rkyang pa door tenth local verse closes; chapter 44 starts with a question about offence, chapter 45 begins D 211b2. The section closes before chapter 46 and the Maṇavikā heading; retrospective editorial verse explicitly says no sdom summary verse."
+    },
+    {
+      "D_lines": [
+        3715,
+        3734
+      ],
+      "D_folios": [
+        "233b.4",
+        "234b.7"
+      ],
+      "Q_lines": [
+        3562,
+        3580
+      ],
+      "Q_folios": [
+        "224b8",
+        "226a2"
+      ],
+      "role": "mātṛkā start / prose catalogue",
+      "note": "Maṇavikā closes, new Jetavana frame. Upāli asks how many Vinaya aggregates; three are named (ordination, rab tu ldan, livelihood). The first has a long prose topic inventory, followed by item-by-item definition. Q 225a3–8 matches the beginning, not all prose."
+    },
+    {
+      "D_lines": [
+        4057,
+        4059
+      ],
+      "D_folios": [
+        "255a.2",
+        "255a.4"
+      ],
+      "Q_lines": [
+        3874,
+        3876
+      ],
+      "Q_folios": [
+        "244a8",
+        "244b2"
+      ],
+      "role": "mātṛkā second aggregate",
+      "note": "First aggregate closes; chapter 49 and the second topic inventory open."
+    },
+    {
+      "D_lines": [
+        4406,
+        4407
+      ],
+      "D_folios": [
+        "276b.7",
+        "277a"
+      ],
+      "Q_lines": [
+        4188,
+        4189
+      ],
+      "Q_folios": [
+        "264a5",
+        "264a6"
+      ],
+      "role": "mātṛkā third aggregate",
+      "note": "Second closes and third (duties) catalogue begins. Electronic control."
+    },
+    {
+      "D_lines": [
+        4942,
+        4945
+      ],
+      "D_folios": [
+        "310a.6",
+        "310b.1"
+      ],
+      "Q_lines": [
+        4655,
+        4658
+      ],
+      "Q_folios": [
+        "293a8",
+        "293b3"
+      ],
+      "role": "mātṛkā and whole received text close",
+      "note": "Third aggregate closes, followed by short questions on Vinaya body etc., then completion of Upāli’s questioning. Q OCR markedly corrupt; the printed 293b1–3 preserves lines."
+    },
+    {
+      "D_lines": [
+        4950,
+        4955
+      ],
+      "D_folios": [
+        "310b.6",
+        "311a.3"
+      ],
+      "Q_lines": [
+        4662,
+        4667
+      ],
+      "Q_folios": [
+        "293b7",
+        "294a4"
+      ],
+      "role": "retrospective post-ending organization",
+      "note": "Four first gleng gzhi doors with ten verses each, fifth with six (46); rkyang pa four of ten (40); gtam gyi dngos po explicitly not summarized with sdom verse; Maṇavikā ten and ten plus a little; mātṛkā three aggregates. This is the editorial recap, not direct chronological testimony."
+    }
+  ],
+  "print_images": {
+    "D13-201b": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980404.tif/full/max/0/default.jpg",
+      "sha256": "25808dffac788079996f7151967dfb8529c45bfcd0954d5944c565a7b4106202",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-221b": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980444.tif/full/max/0/default.jpg",
+      "sha256": "39dc422b3f0fcb3670fea44ff287733de17ff6702a337c89d88e1d3e95e5df68",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-225b": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980452.tif/full/max/0/default.jpg",
+      "sha256": "44c3c073dff1f30134c19a6b191ea25a8c8004b620f2fb0023b01d7cc292987b",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-233b": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980468.tif/full/max/0/default.jpg",
+      "sha256": "c465528a26f1577ad522ce405e56ddacf8a063a9e61dc72bd80e6c2ca0891692",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-234a": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980469.tif/full/max/0/default.jpg",
+      "sha256": "879c4f72ad008f52963b8519dec5bd152dccefa801278a8049d65304572f0113",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-255a": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980511.tif/full/max/0/default.jpg",
+      "sha256": "e2b787e1f7372abfd2a0a98165f670a79debc2289e27b751bba86beb23630390",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-310b": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980622.tif/full/max/0/default.jpg",
+      "sha256": "bbe80e95591fbdd6f621690b0508282af7b8eb3ac99ee1f6ca030ba7514712c2",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "D13-311a": {
+      "url": "https://iiif.bdrc.io/bdr:I0898::08980623.tif/full/max/0/default.jpg",
+      "sha256": "0f3e69bb7268ebe6636f165b505eb6899bed0a1bb195aafd1c9891ec502b6e6e",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-194b": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570391.jpg/full/max/0/default.jpg",
+      "sha256": "622fe883f285ca3e723f10339c39fca72c5f6b5a792e12a3aff134d164460bfa",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-213b": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570429.jpg/full/max/0/default.jpg",
+      "sha256": "9533f6601187c9329935cf8110077be95e568b4c9e45b0930e2dc710438ced92",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-217b": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570437.jpg/full/max/0/default.jpg",
+      "sha256": "48beb8abfe01ac386bda149071ed2356657564f48e8a111c9e13dc46f1b0573c",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-224b": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570451.jpg/full/max/0/default.jpg",
+      "sha256": "0a9e4bd687628be2ac4b098cd446bafc645dd8df292fe5880789242aef654229",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-225a": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570452.jpg/full/max/0/default.jpg",
+      "sha256": "011cc0b30793385c0854369f87ddbf0dd9ab0e99c13966708f5ded387888c39a",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-244a": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570490.jpg/full/max/0/default.jpg",
+      "sha256": "b79f15014d7011e3d2e8184904de3cb3c93ea4005a3445fece5564c17f84f207",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-293b": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570589.jpg/full/max/0/default.jpg",
+      "sha256": "d50f30fd667af43ebcdad967fcd9fcbf67ec19705062a283cf0d24cf6e805343",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    },
+    "Q106-294a": {
+      "url": "https://iiif.bdrc.io/bdr:I1PD106757::I1PD1067570590.jpg/full/max/0/default.jpg",
+      "sha256": "4f5d69f12df72449460aba86318ba467b73900ab78ecfb4e365883611595252c",
+      "status": "visually consulted; Q217b wrong side for second Maṇavikā heading; Q244a confirms closing first aggregate only; not full line-by-line collation"
+    }
+  },
+  "limits": [
+    "The Q OCR can spell mdo as med, mdor as mdo and bsdus as sdus, and misses whole lines.",
+    "A form is not an independent heading count; the earlier 948 formal-hit dataset remains unchanged.",
+    "The final explanation follows completion of Upāli’s questioning and is not assigned to a specific historical stratum without external evidence.",
+    "Remaining local cues and prose, D/Q alternate-heading folios, and Indic/Chinese witnesses require further direct collation."
+  ]
+}
