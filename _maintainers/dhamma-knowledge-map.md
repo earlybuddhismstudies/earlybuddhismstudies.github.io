@@ -399,3 +399,6 @@ MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of fe
 
 
 - IP-176 handoff: DN2/DN3/DN8 frozen body families and AN3.21 contextual comparison, prior owners and exact print reviews reused. DN2/DĀ27 counterfactual vs T22 positive Dharma-eye; DĀ20 explicit four fields vs DN3 abbreviated conduct, Tibetan Toh1-6 translation extends conduct beyond dhyānas; T20 five joys/aggregates; DN8 eightfold vs DĀ25 seven awakening factors and damaged Sanskrit no intact list. No identical classifications, no new independent Tibetan or manuscript collation. Exact edition/locus gaps retained.
+
+
+- IP-177 handoff: original-source reader alias reconciliation complete for 291 normalized direct SC/SC-data/Bilara IDs. SĀ677/678 and AN8.68–70 exact aliases corrected without duplicate body counts. SN51.10/Ud6.1/AN8.70/DN16 verse row50 exact prior original reviews; Uv26.30, Sag28, Tibetan vuv578 and T212.27/T213.26.35 are verse witnesses, not prose four-base attestations; T213.26.34 different verse excluded. AN8.70 continues with earthquake causes, even same-language boundaries vary. No new graph grade or independent manuscript claim.
