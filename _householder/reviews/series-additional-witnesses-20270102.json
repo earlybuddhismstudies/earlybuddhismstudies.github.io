@@ -135,9 +135,10 @@
       "flags": {
         "open": [
           "MN136 Up5.003 D4094 focal Derge direct, Peking Q5595 thu 4b8–11b2 and anomalous readings pending (chapter 7).",
-          "MN135: broader D338/Q1005 edition-wide collation, negative wisdom list, wider fragment scope including SF87 remaining pp41–42 and witness image checks; see dossier. No new complete review claimed."
+          "MN135: SF87 pp41–42 unavailable in consulted official PDF routes; wider physical edition and manuscript checks remain open, as specified by current EBS Śuka/Subha dossier. Q1005 290a7–8 negative inquiry is no longer open: prior EBS visual verification. D338 278b2 striking clause requires physical collation."
         ]
-      }
+      },
+      "superseded_in_this_checkpoint": true
     },
     {
       "chapter": 11,
@@ -191,7 +192,8 @@
             "edition": "Skilling 2000 JIABS 23.2 pp.297–350, p.342, DOI 10.2143/JIABS.23.2.3275066. Publisher and NTU catalogue metadata accessed, no citation text retrieved. Not independent early witness."
           }
         ]
-      }
+      },
+      "superseded_in_this_checkpoint": true
     },
     {
       "chapter": 15,
@@ -335,8 +337,8 @@
         10,
         15
       ],
-      "status": "bounded-prior-reads-independent-edition-open",
-      "scope": "Remainder SF87 pp41–42, negative wisdom list, edition/image collation. See chapter10."
+      "status": "bounded-direct-and-reused-remaining-editions-open",
+      "scope": "Q1005 negative inquiry 290a7–8 already visually verified in updated EBS ethical dossier; D338/D339 focal text and endings reread directly, including D338 278b2 unnegated striking anomaly. Other Tibetan, Sogdian, Tocharian, Khotanese and Sanskrit review reused, not fresh image review. SF87 pp41–42 still unretrieved; full physical collation and specific anomaly open."
     },
     {
       "group": "Six recollections DN33: SHT10 1414 / SHT22 1646A / SF149+253 / SF62 / SF176",
@@ -352,7 +354,7 @@
         14
       ],
       "status": "original-unretrieved",
-      "scope": "Hoernle Photo177(c); Melzer dissertation 429r; Skilling 2000 p342 Vyākhyāyukti citation. Later quoted text separated."
+      "scope": "Hoernle Photo177(c); Melzer dissertation 429r; Skilling 2000 p342 Vyākhyāyukti citation. Later quoted text separated. Heidelberg institutional viewer located /article/view/9178/3036, linked PDF /article/download/9178/3036/9469 not accessible; no original p342."
     },
     {
       "group": "MN60/MN95 SF44/SF49 and separate titles/fragment leads",
@@ -437,5 +439,16 @@
     "No historical recensional genealogy from different readings.",
     "No gender or parenthood requirement inferred.",
     "No live deployment or full builder verification."
-  ]
+  ],
+  "subsequent_checkpoint": {
+    "base": "6dcbbcae48b34665af67040fc85bbc4295f745f8",
+    "chapter10": {
+      "repository": "Esukhia/derge-kangyur",
+      "revision": "a582cf471b7c85a101035071078032f106a8e536",
+      "path": "text/072_མདོ་སྡེ།_ས.txt",
+      "scope": "D338 277a4–280b1; 298b3–7; D339 300b6–301a3, 302a6–b3, 310a6–7. Direct electronic reading only."
+    },
+    "chapter14": "Heidelberg viewer located; full PDF inaccessible, original citation not read.",
+    "sf87": "Official offprint Kudo2006a-First Three Folios.pdf and whole-volume ARIRIAB IX routes attempted; inaccessible in current retrieval. Existing documented pp33–40 review preserved; pp41–42 remain open."
+  }
 }
