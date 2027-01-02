@@ -81,8 +81,8 @@
     "routing_classes": {
       "review-record": 755,
       "related-or-bounded-record": 386,
-      "unresolved-or-locator-only": 30,
-      "mixed-review-and-gap-records": 48
+      "unresolved-or-locator-only": 28,
+      "mixed-review-and-gap-records": 50
     },
     "unmatched_source_records": 25
   },
@@ -625,6 +625,11 @@
       "blob": "b8d1d6dabc66d06db470f3afda7421cf272a2e61",
       "base_revision": "a5fded22a40f0361e3a77e405412a55cc765095e",
       "scope": "Exact Poussin 1911 SF91 and Chung 2009 SF96/SF95 overlap owner receipts, remaining Lévi original print and broader SF95 range."
+    },
+    "review-sf5-bodha-owner-and-pali-controls-20270102.md": {
+      "blob": "4a90077acc8ebd130479250d7079602b3ea37305",
+      "base_revision": "d33b5d9aa92b5787e8c1fd3d77dba9305322c94c",
+      "scope": "1990 SF5 exact owner print receipt; MN35/36/85 received Pāli comparison; no original 1989 print or new independent witness. SF60 no135 access gap."
     }
   },
   "review_references": [
@@ -8219,6 +8224,27 @@
       "kind": "mixed-review-and-gap-records",
       "status": "Chung 2009 pp6–7 exact fol119r1–6/v1–2 directly visually read by owner; power9–10 partial and colophon. Lévi 1910 original print, physical folio and broader SF95 range remain open.",
       "notes": "Reused directly documented owner edition reading; older locator status superseded only in stated scope. No new independent manuscript count."
+    },
+    {
+      "source": "review-sf5-bodha-owner-and-pali-controls-20270102.md",
+      "locator": "mn36/sf5",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Reused speech owner direct 1990 print pp245–249 same fragment set. Received MN36 §§13.16–20,15.15–19,20.7–8,21–25,31,34–43 directly checked: distinct five qualities and painful effort; SF5 does not preserve the numbered awakening sequence. Catalogue resemblance unspecified; 1989 original and physical leaf open.",
+      "notes": "Direct Pāli comparison and reused documented alternate print, not fresh original 1989 review."
+    },
+    {
+      "source": "review-sf5-bodha-owner-and-pali-controls-20270102.md",
+      "locator": "mn85/sf5",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Reused speech owner direct 1990 print pp245–249 fragments I–III; Pāli MN85 §§1–4,55–61 directly rechecked. Partial opening, one/all five qualities, non-deceit, effort/wisdom and praise; no complete jhāna formula. Original 1989 edition and physical leaves remain open.",
+      "notes": "Direct Pāli comparison and reused documented alternate print, not fresh original 1989 review."
+    },
+    {
+      "source": "review-sf5-bodha-owner-and-pali-controls-20270102.md",
+      "locator": "mn35/sht-sutta34",
+      "kind": "mixed-review-and-gap-records",
+      "status": "SF5 I p246 a2–6 recurring puruṣa/svasti owner reading supports bounded relationship to direct MN35:27.3–5; SHT III997A previously directly examined. Original 1989, exact overlap with whole SHT group and Schøyen still open. Not new independent SHT34 member.",
+      "notes": "Direct Pāli comparison and reused documented alternate print, not fresh original 1989 review."
     }
   ],
   "pairs": [
@@ -14517,9 +14543,10 @@
         "parallel-07.json",
         76
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        158
+        158,
+        1120
       ]
     },
     {
@@ -15363,9 +15390,10 @@
         "parallel-08.json",
         78
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        611
+        611,
+        1121
       ]
     },
     {
@@ -21789,7 +21817,8 @@
       ],
       "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        894
+        894,
+        1122
       ]
     },
     {
