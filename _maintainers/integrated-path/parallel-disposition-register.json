@@ -2,14 +2,15 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for eleven explicitly bounded families; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for twelve explicitly bounded families; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
     "reviewed": "Direct relevant original text read or reused documented original review; scope in notes and evidence",
     "bounded": "Particular relevant section, fragment or owner record read; not whole carrier",
     "unavailable": "Known exact source inaccessible; no collation claim",
-    "excluded": "Later mention, not independent early discourse witness"
+    "excluded": "Later mention, not independent early discourse witness",
+    "pending": "Identified individual carrier with a plausible access route; target passage not yet inspected"
   },
   "families": [
     {
@@ -1171,19 +1172,316 @@
           "scope": "no additional explicit breathing hit in bounded screen; cannot rule out damaged/paraphrased texts"
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn12.65"
+      ],
+      "notes": "Frozen exact key plus reverse relationships; DN14-only spokes queued separately. Distinguish original print gaps from overlapping composite and bounded catalogue checks.",
+      "endpoints": [
+        {
+          "id": "sn12.65",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "SN12 register; IP-89",
+          "scope": "Pāli 105 segments; reciprocal arising and cessation; path and fourfold knowledge through formations"
+        },
+        {
+          "id": "sa287",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "SN12 direct context; IP-89",
+          "scope": "T II no explicit reverse link; cessation to ignorance"
+        },
+        {
+          "id": "t713",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "SN12 direct context; IP-89",
+          "scope": "reciprocal arising; cessation to ignorance; fourfold includes ignorance; no explicit eight-factor enumeration"
+        },
+        {
+          "id": "t714",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "SN12 direct context; IP-89",
+          "scope": "turns at consciousness; cessation to ignorance; eight factors; fourfold through formations"
+        },
+        {
+          "id": "t715",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "SN12 direct context; IP-89",
+          "scope": "reciprocal arising, cessation to ignorance; anomalous links preserved; eight factors"
+        },
+        {
+          "id": "ea38.4",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "SN12 direct context; IP-89",
+          "scope": "all twelve both directions; city and fourfold knowledge including ignorance; no explicit eight-factor enumeration"
+        },
+        {
+          "id": "sf6",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-90",
+          "scope": "GRETIL 1996 Nagaropamasūtra I.5,12–14,25–27,34–40 apparatus; restoration and actual fragment scope distinguished"
+        },
+        {
+          "id": "sf154",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "SN12 register; IP-90",
+          "scope": "Tripathi 5.1–40, cessation to ignorance; reciprocal wording partly supplied; overlap SF6"
+        },
+        {
+          "id": "sf10",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-91",
+          "scope": "Cooper1980 pp53–58; exact print not obtained; overlap Pelliot Rouge14.7 fol119v and 14.10–11 fol122–123 with SF6/154"
+        },
+        {
+          "id": "sf94",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-91",
+          "scope": "Lévi1910 pp438–440; official Société Asiatique lists missing Gallica volume, other searches unsuccessful; overlap with SF6/154"
+        },
+        {
+          "id": "sf28",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-91",
+          "scope": "Fukita1982 original not located; 2003 SF36 composite checked separately, not original edition"
+        },
+        {
+          "id": "sf35",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-91",
+          "scope": "Fukita1988b pp27–49; publisher TOC only, not text"
+        },
+        {
+          "id": "uf10",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-91",
+          "scope": "Shōgaito 1998 pp375–378; no original; catalogue SI1837/verso corresponds DĀ1 T I5a22–6b7, earlier narrative"
+        },
+        {
+          "id": "dn14",
+          "relationship": "resembling or contextual",
+          "status": "bounded",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "Vipassī reciprocal both directions; five grasping aggregates arising/falling"
+        },
+        {
+          "id": "da1",
+          "relationship": "resembling or contextual",
+          "status": "bounded",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "T I7b04–c08 and 7c09–8b06 twelve in both directions and verse aggregates"
+        },
+        {
+          "id": "t3",
+          "relationship": "resembling or contextual",
+          "status": "bounded",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "T I155c25–156c07 both twelve in samādhi then five unstable aggregates"
+        },
+        {
+          "id": "sf36",
+          "relationship": "resembling or contextual",
+          "status": "bounded",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "Fukita2003 pp126–144 composite; not direct SN12.65 relation, not substitute SF28"
+        },
+        {
+          "id": "ea48.4",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "Owner original review: Mahāpadāna narrative resemblance, no target causal inquiry; not positive doctrinal witness"
+        },
+        {
+          "id": "t2",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "Owner original review: Mahāpadāna narrative resemblance, no target causal inquiry; not positive doctrinal witness"
+        },
+        {
+          "id": "t4",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "SN12 owner; IP-89",
+          "scope": "Owner original review: Mahāpadāna narrative resemblance, no target causal inquiry; not positive doctrinal witness"
+        },
+        {
+          "id": "sht-sutta1",
+          "relationship": "resembling multi-fragment inventory",
+          "status": "bounded",
+          "evidence": "IP-92",
+          "scope": "Catalogue identity confirmed; individual carrier disposition below, no direct city identity"
+        },
+        {
+          "id": "SHT II 685",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-89; prior owner",
+          "scope": "Prior owner pp49–50 fol110–111, including 111R cessation of ignorance and formations; no complete narrative"
+        },
+        {
+          "id": "SHT 3",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 768",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 690",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 916",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 165.41",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT IV 412.34",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "prior IP-66–67 / DN14 owner",
+          "scope": "Prior original p67 fragment causal inquiry, cessation, path and aggregates"
+        },
+        {
+          "id": "SHT 1592",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2009",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2032",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2033",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2034",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2172",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2446",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT 2995",
+          "relationship": "constituent",
+          "status": "pending",
+          "evidence": "IP-92",
+          "scope": "Mahāvadāna inventory; individual original passage alignment remains open"
+        },
+        {
+          "id": "SHT I399.3",
+          "relationship": "additional catalogue identification",
+          "status": "bounded",
+          "evidence": "IP-92",
+          "scope": "IX pp393–394; MAV6b1–10 child marks, Hs21/22; no causal locus"
+        },
+        {
+          "id": "SHT I498.1",
+          "relationship": "additional catalogue identification",
+          "status": "bounded",
+          "evidence": "IP-92",
+          "scope": "IX p396; MAV5h–6a11 child marks/birth, Hs86/87; no causal locus"
+        },
+        {
+          "id": "SHT I498.18 B",
+          "relationship": "additional catalogue identification",
+          "status": "bounded",
+          "evidence": "IP-92",
+          "scope": "IX p397; MAV5f1 or 5f2 pāda c rejoicing; no causal locus"
+        },
+        {
+          "id": "Gilgit Saṃgharakṣitāvadāna 44v–46r",
+          "relationship": "contextual embedded quotation",
+          "status": "bounded",
+          "evidence": "IP-90",
+          "scope": "Vogel & Wille 1996 pp258–261 original; mind turns at consciousness, cessation to ignorance, ancient eightfold path and fourfold knowledge through formations; editorial corrections retained"
+        },
+        {
+          "id": "mil5.5.4#1.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-89",
+          "scope": "later reception only"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 11,
+    "families": 12,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 72,
-      "bounded": 53,
-      "unavailable": 3,
-      "excluded": 24
+      "reviewed": 81,
+      "bounded": 66,
+      "unavailable": 8,
+      "excluded": 25,
+      "pending": 13
     }
   },
   "next_scope": [
-    "SN12.65 extended fragment family",
+    "SN12.65 SHT Sutta 1 pending constituents; DN14-only reverse spokes, including SF250/29/296/30–34/56 and san-lo-mvu94",
+    "Gilgit quotation Chinese and Tibetan counterparts; exact source gaps SF10/28/35/94/UF10",
     "remaining path-group and gradual-training families; reconcile project owner registers",
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps"
   ]
