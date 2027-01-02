@@ -29,8 +29,8 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 151,
-      "reviewed_this_pass": 197,
+      "open": 101,
+      "reviewed_this_pass": 247,
       "reviewed_reused": 15,
       "later_carrier_section_reviewed": 1,
       "mention_only": 29
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 130,
+      "reviewed_this_pass": 140,
       "reviewed_reused": 3,
-      "indexed_not_context_reviewed": 138
+      "indexed_not_context_reviewed": 128
     }
   },
   "families": [
@@ -437,6 +437,40 @@
       "seeds": [
         "an5.129",
         "an5.130"
+      ]
+    },
+    {
+      "id": "AN5-F45",
+      "label": "Dhamma as authority and continuity of teaching",
+      "seeds": [
+        "an5.131",
+        "an5.132",
+        "an5.133"
+      ]
+    },
+    {
+      "id": "AN5-F46",
+      "label": "Maturing liberation and discerning aspiration",
+      "seeds": [
+        "an5.134",
+        "an5.135",
+        "an5.136"
+      ]
+    },
+    {
+      "id": "AN5-F47",
+      "label": "Wakefulness and endurance at the senses",
+      "seeds": [
+        "an5.137",
+        "an5.138",
+        "an5.139"
+      ]
+    },
+    {
+      "id": "AN5-F48",
+      "label": "Royal elephant and five practical capacities",
+      "seeds": [
+        "an5.140"
       ]
     }
   ],
@@ -2270,9 +2304,9 @@
       "nonheading_segments": 13,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.131_root-pli-ms.json",
       "source_sha256": "c3d4fa1c1ad38e4574045fc6725692ec7e7eecf6e77a13144323534a850da8a6",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F45",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.131/pli/ms"
     },
     {
@@ -2284,9 +2318,9 @@
       "nonheading_segments": 13,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.132_root-pli-ms.json",
       "source_sha256": "91465fae9ff24856ca6239cd7427b5159f68600c7cac7ce756d6c3b0828b7208",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F45",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.132/pli/ms"
     },
     {
@@ -2298,9 +2332,9 @@
       "nonheading_segments": 23,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.133_root-pli-ms.json",
       "source_sha256": "3db7169d3d84b87d873ae4ba0f85ed2024d2c3b3b11d1f0d065003e756410df5",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F45",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.133/pli/ms"
     },
     {
@@ -2312,9 +2346,9 @@
       "nonheading_segments": 25,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.134_root-pli-ms.json",
       "source_sha256": "542c9982a199a681c07e819a06124f5328ab950483ef3416edfbe20e28d7c248",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F46",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.134/pli/ms"
     },
     {
@@ -2326,9 +2360,9 @@
       "nonheading_segments": 41,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.135_root-pli-ms.json",
       "source_sha256": "8c62a7a9af162eed72fbaa3c731dd3a45cce4dc972f6833c00e19a8d485b42bc",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F46",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.135/pli/ms"
     },
     {
@@ -2340,9 +2374,9 @@
       "nonheading_segments": 39,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.136_root-pli-ms.json",
       "source_sha256": "4a80cbd1e6e3fe78641c547b48505e771634cdbe2636680d0cf02daa379bc4a4",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F46",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.136/pli/ms"
     },
     {
@@ -2354,9 +2388,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.137_root-pli-ms.json",
       "source_sha256": "0c050798f9764efd0ec6df526f1769d1adde173cf1ee485b72e8b75da6f73d38",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F47",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.137/pli/ms"
     },
     {
@@ -2368,9 +2402,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.138_root-pli-ms.json",
       "source_sha256": "1357a0afa7c5ce18c48aeaad42d7959fc30affc7f6f6760a092ebe2c18998e47",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F47",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.138/pli/ms"
     },
     {
@@ -2382,9 +2416,9 @@
       "nonheading_segments": 77,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.139_root-pli-ms.json",
       "source_sha256": "88968c80a1a65d3c65b6ea383e498362acf0be205b896c14b0984bac1f84e14a",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F47",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.139/pli/ms"
     },
     {
@@ -2396,9 +2430,9 @@
       "nonheading_segments": 56,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.140_root-pli-ms.json",
       "source_sha256": "dec3197a46d1de77bf25259fb7dd363517ba2f6453f27fc6a06ef2ae1b58b163",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F48",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
       "source": "https://suttacentral.net/an5.140/pli/ms"
     },
     {
@@ -10054,7 +10088,10 @@
           "an10.99#20.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "20.1–8 after discipline, training sequence. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10095,7 +10132,10 @@
           "an11.17#6.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "6.2–10 negative formula, failure to cover a wound; 20.2–10 positive counterpart. Do not equate catalogue full with identical affirmative instruction.",
+      "assessed_scope": "inverse_formula"
     },
     {
       "endpoints": [
@@ -10136,7 +10176,10 @@
           "an3.16#2.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "2.1–10 guarding faculties, together with moderation in food and wakefulness. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10199,7 +10242,10 @@
           "an4.114"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "Four rather than five elephant and monk qualities; absent rakkhitā. Listening, destroying unwholesome thoughts, endurance and reaching nibbāna nearly identical.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -10218,7 +10264,10 @@
           "an4.114#2.1-#3.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "2–3 elephant listens and destroys; AN 5.140:2–3 corresponding clauses.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10237,7 +10286,10 @@
           "an4.114#4.1-#5.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "4–5 elephant endures and goes; AN 5.140:5–6 corresponding clauses.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10256,7 +10308,10 @@
           "an4.114#7.1-#8.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "7–8 monk listens and abandons unwholesome thoughts; AN 5.140:9–10.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10275,7 +10330,10 @@
           "an4.114#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "9.2 endurance of bodily discomfort and disagreeable speech; AN 5.140:12.2 corresponding.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10294,7 +10352,10 @@
           "an4.114#9.1-#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "9–10 endurance and nibbāna as previously untraveled direction; AN 5.140:12–13.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10313,7 +10374,10 @@
           "an4.14#1.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "1.4–13 restraint as one of four right efforts; abandonment is separately 2.2. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10354,7 +10418,10 @@
           "an4.157#3.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "3.2 future training commitment to endurance, not effort for reputation/gain; no separate elephant simile.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10392,7 +10459,10 @@
           "an4.165#3.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "3.2 positive bodily endurance vs 2.2 lack of endurance.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10411,7 +10481,10 @@
           "an4.165#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "4.2–8 taming practice; middle senses abbreviated. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10452,7 +10525,10 @@
           "an4.198#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "11.1–8 following blameless happiness from conduct. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10537,7 +10613,10 @@
           "an4.37#3.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "3.2–10 after virtue; one of four conducive to non-decline. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10879,7 +10958,10 @@
           "an5.137"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "T XXII 382a16–20 quote within Anuruddha rule-origin story: five wakeful motives corresponding; diligent monk trains path rather than explicit desire for disentanglement. Full rule-context read.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10938,7 +11020,10 @@
           "an5.140"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "T II 879c01–15: five elephant capacities and five disciple capacities; guard six senses, 禪, 忍辱, 持戒, 聞受/精進. Different order and mappings; concise, no explicit nibbāna-direction formula.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -10979,7 +11064,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "2.2.2–9 included in noble collectedness aggregate in dialogue with Ānanda. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10998,7 +11086,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "9–66.1–4, abbreviated training in miracle of instruction. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11017,7 +11108,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "20–55.1–4, abbreviated training, teacher not open to criticism. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11036,7 +11130,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "40–75.1–4, abbreviated training before gladness and Brahmavihāras. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11055,7 +11152,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "64.2–9, explicit training after virtue. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11074,7 +11174,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "2.2.1ff, conduct and knowledge introduction; abbreviated training. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11093,7 +11196,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "22.10–23.11, question about conduct and wisdom, abbreviated exposition. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11112,7 +11218,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "27.4ff, abbreviated training as superior sacrifice. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11131,7 +11240,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "16.1–7, abbreviated training in body/soul question; already exact DN6 review. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11150,7 +11262,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "1.7–2.1ff, same body/soul dialogue, abbreviated. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11169,7 +11284,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "19.5–20.2, ethical fearlessness and abbreviated exposition; guarding explicitly named at 18.4, not full formula. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11188,7 +11306,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "7.6–10.5, training question, abridged transition from sīla to overcoming hindrances. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11207,7 +11328,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "34.1–8, following ethical conduct; contrast self-mortification. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11226,7 +11350,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "4.2–9, affirmative instruction after established sīla; gradual instruction. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11245,7 +11372,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "15.1–8 first-person report of prior training. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11264,7 +11394,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "15.1–8 training simile of elephant footprints, not same elephant list. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11283,7 +11416,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "20.2–9 positive covering a wound; 7.2–9 inverse counterpart. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11302,7 +11438,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "35.1–8 gradual training, after conduct. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11321,7 +11460,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "8.2–10 future training instruction, not a claim that the preceding quality suffices. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11340,7 +11482,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "16.1–8 after moral conduct, neither tormenting oneself nor others. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11359,7 +11504,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "8.2–10 noble disciple, trainee accomplishments. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11378,7 +11526,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "39.1–40–54.1, abbreviated non-tormenting person exposition. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11397,7 +11548,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "35–42.1, abbreviated gradual training frame in approved teacher discussion. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11416,7 +11570,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "28.4–37.2, question about superior attainments, abbreviated gradual training. No reconstructed expanded wording claimed; prior DN6 review checked.",
+      "assessed_scope": "abbreviated_training_context"
     },
     {
       "endpoints": [
@@ -11435,7 +11592,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "18.1–8 after conduct. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11454,7 +11614,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "3.2–9 alongside food moderation and wakefulness. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11495,7 +11658,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "2.6–13 protective discipline with turtle simile and Mara seeking access. Exact eye-and-mind clauses read; intermediate clauses may be abbreviated as transmitted.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11514,7 +11680,10 @@
           "an5.140#12.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "30.1 after final knowledge, endurance of mature trained practitioner; does not make all endurance proof of awakening.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11533,7 +11702,10 @@
           "an5.140#12.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "18.2–3 wise reflection and endurance to abandon influxes; 19–20 distinguish avoidance and removal.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11552,7 +11724,10 @@
           "an5.140#12.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "Actual 1.3–4, 1.11–14: negative and positive forms in female ordination age rule, not indexed 1.5 itself.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11571,7 +11746,10 @@
           "an5.140#12.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "Actual 1.48–50: ordination under twenty, negative and positive formula, positive middle abbreviated.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11590,7 +11768,10 @@
           "an5.140#12.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "Actual 49.6.1–2: maturity and ordination age; introductory 49.5.1 story is not the formula.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -14786,7 +14967,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "Indexed later carrier; no materialized EBS exact witness available this pass. Not used for doctrine.",
+      "assessed_scope": "unavailable_mention"
     },
     {
       "endpoints": [
@@ -14805,7 +14989,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "EBS gateway returned zero candidates; later carrier mention not read, not used for doctrine.",
+      "assessed_scope": "unavailable_mention"
     },
     {
       "endpoints": [
@@ -14824,7 +15011,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "100.1–2 inverse formula in later explanatory Niddesa; historical formula carrier only.",
+      "assessed_scope": "later_carrier_scope_only"
     },
     {
       "endpoints": [
@@ -14843,7 +15033,10 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "103.1–2 positive guarding in later explanatory Niddesa; not an independent early witness.",
+      "assessed_scope": "later_carrier_scope_only"
     },
     {
       "endpoints": [
@@ -15763,7 +15956,10 @@
           "an4.164#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+      "note": "4.2 calming practice abandons sensual, ill-will, harming thoughts and arisen unwholesome states; sameti instead of hanati; resembles AN 5.140:10.2.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -19758,7 +19954,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.131_variant-pli-ms.json",
         "sha256": "234b1260f83d7e62447482882c08387d981bbfa5ad4ccea0a53c863018491cd9",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.131:1.2": [
@@ -19766,7 +19963,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.131_variant-pli-ms.json",
         "sha256": "c1fe3ca737288c87117d0a9b60baf0e14a3157643f1bfbaa1c79aeeece1af7b6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.133:0.3": [
@@ -19774,7 +19972,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.133_variant-pli-ms.json",
         "sha256": "10da4dbf26c84c6823690bfe4f082afaaf81e49c88995df99216dc88a32eb5f2",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.133:1.1": [
@@ -19782,7 +19981,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.133_variant-pli-ms.json",
         "sha256": "7f207492550cec8dadedaf9143f043986d4475a0e170d09e79f76b1b650d0846",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.133:3.1": [
@@ -19790,7 +19990,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.133_variant-pli-ms.json",
         "sha256": "db734357b51cc2891b0b90d531d39aac0e304728550058db93d5b6a200e96941",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.133:3.3": [
@@ -19798,7 +19999,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.133_variant-pli-ms.json",
         "sha256": "c1fe3ca737288c87117d0a9b60baf0e14a3157643f1bfbaa1c79aeeece1af7b6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.134:0.3": [
@@ -19806,7 +20008,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.134_variant-pli-ms.json",
         "sha256": "4a83e995e123e3b665cc2cfa36646e8befbdabae888156f9e39628cc0d9237f9",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.134:2.4": [
@@ -19814,7 +20017,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.134_variant-pli-ms.json",
         "sha256": "4d20ad339c4c574e0b1ba40a32e95ab5a319a6abecbb6d35800acfd56110e3b3",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.134:2.7": [
@@ -19822,7 +20026,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.134_variant-pli-ms.json",
         "sha256": "eeaee41f4a074392f5487f9b00107f177a377f838649256d0650a9f9db946568",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.134:3.1": [
@@ -19830,7 +20035,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.134_variant-pli-ms.json",
         "sha256": "cbcefbb1bb070517f1660715684101d4cefaae60ce8c37e09f5e3e2c819c7dd7",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.135:2.10": [
@@ -19838,7 +20044,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.135_variant-pli-ms.json",
         "sha256": "5a7b21c7e84029769919516e51d49634298bada108c3ec9313e91562bd5c5695",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.136:1.1": [
@@ -19846,7 +20053,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.136_variant-pli-ms.json",
         "sha256": "3044ba1196a23abaf8d8758179eceb78eea01b3e11de71cbf2bd0de7ee36fc79",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.136:3.5": [
@@ -19854,7 +20062,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.136_variant-pli-ms.json",
         "sha256": "229246d407176d61c278663175edc1396256a31abb005840933477bf1b3aa5c1",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.136:4.4": [
@@ -19862,7 +20071,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.136_variant-pli-ms.json",
         "sha256": "9b24032c12cf67ed32b5c9d4002fac93d8fb78c06df6a9e0a31cf55053901bd6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.137:1.6": [
@@ -19870,7 +20080,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.137_variant-pli-ms.json",
         "sha256": "f0bc16557aada251e914c7063a23016a59249f9ab2c8d5de9b0d66065aaafd6d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.138:2.1": [
@@ -19878,7 +20089,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.138_variant-pli-ms.json",
         "sha256": "c222551c723cbd5a6d288009d00c031ffaf3032d7e98079e74dc024d300b4713",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.139:5.2": [
@@ -19886,7 +20098,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.139_variant-pli-ms.json",
         "sha256": "3e6e0ac1db82e410c57edee7c8f9649efcd4ef03968da56f16b1b7e3bcbf7390",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.13:0.3": [
@@ -19904,7 +20117,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.140_variant-pli-ms.json",
         "sha256": "110379405bdbc8b0237e757115e1653c8531cc8538b7eba3716317560cf3bd2e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.140:12.2": [
@@ -19912,7 +20126,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.140_variant-pli-ms.json",
         "sha256": "291a6d5292cac7744e9d768425ac39ab1f75f533b4746f98927a1d0d1e3d834f",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.140:2.4": [
@@ -19920,7 +20135,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.140_variant-pli-ms.json",
         "sha256": "1a0aedb8d2bb990e0882c6b3b42a45143cbae774396bd9c259c73b287680457e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.140:3.2": [
@@ -19928,7 +20144,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.140_variant-pli-ms.json",
         "sha256": "5c3227cd8c117794e3326c072e210413a3d4b7b4a5b9f5d1348c0caf28ba14e4",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
       }
     ],
     "an5.141:1.3": [
@@ -26149,6 +26366,366 @@
       "method": "EBS pinned source/context comparison; directness limited to named scope",
       "assessment": "whole_context_compared",
       "review_source": "_maintainers/anguttara/an5-illness-and-wellbeing-20270102.md"
+    },
+    {
+      "seed": "an5.131",
+      "witness": "an5.132",
+      "note": "Same list, Sāriputta follows the wheel already set in motion rather than founder.",
+      "source": "https://suttacentral.net/an5.132",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.131",
+      "witness": "an7.68",
+      "note": "Seven qualities of practitioner, not royal simile; five overlap, adds knowing oneself and differences among persons and explains qualities.",
+      "source": "https://suttacentral.net/an7.68",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.131",
+      "witness": "ma1",
+      "note": "T I 421a12–422a16 corresponding seven, including knowledge of Dhamma and sense/meaning (知法、知義), time, measure, self, assembly and persons.",
+      "source": "https://suttacentral.net/ma1",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.131",
+      "witness": "ea39.1",
+      "note": "T II 728b26–729b10 corresponding seven; different order of self and measure.",
+      "source": "https://suttacentral.net/ea39.1",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.131",
+      "witness": "t27",
+      "note": "T I 810a01–b29 corresponding seven, distinct elaboration of appropriate times and moderation.",
+      "source": "https://suttacentral.net/t27",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.133",
+      "witness": "an3.14",
+      "note": "Near whole counterpart: king has Dhamma as authority; Buddha provides protection in three kinds of action, not five conduct domains or four groups. Not in pinned direct index.",
+      "source": "https://suttacentral.net/an3.14",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.133",
+      "witness": "dn26",
+      "note": "5.2–3: righteous royal succession, protection including animals, additional duties; not identical teaching.",
+      "source": "https://suttacentral.net/dn26",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.133",
+      "witness": "da6",
+      "note": "T I 39c05–13: royal Dhamma, protection of household, officials, people, ascetics and animals; consult wise practitioners.",
+      "source": "https://suttacentral.net/da6",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.133",
+      "witness": "dn16",
+      "note": "6.1: Dhamma and Vinaya to be teacher after death; another explicit primacy-of-teaching formulation.",
+      "source": "https://suttacentral.net/dn16",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.133",
+      "witness": "mn114",
+      "note": "2ff: to be pursued/not pursued dependent on growth of wholesome or unwholesome, expounds body, speech and mind plus livelihood, association and sense objects. Not identical list.",
+      "source": "https://suttacentral.net/mn114",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.134",
+      "witness": "an5.136",
+      "note": "First four qualities shared (sīla, learning, energy, wisdom); AN 5.134 fifth is liberation, AN 5.136 adds established mind in four satipaṭṭhānas instead.",
+      "source": "https://suttacentral.net/an5.136",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.134",
+      "witness": "an5.53",
+      "note": "Two shared factors, energy and penetrating wisdom. Different fivefold configuration.",
+      "source": "https://suttacentral.net/an5.53",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "an5.53",
+      "note": "Exact five factors of striving, AN 5.135 applies as grounds for aspiration.",
+      "source": "https://suttacentral.net/an5.53",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "mn85",
+      "note": "58.1–9 same five; earlier AN 5.53 complete-context comparison reused.",
+      "source": "https://suttacentral.net/mn85",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "mn90",
+      "note": "10.6–14 same five, equal capacity independent of caste; earlier AN 5.53 comparison reused.",
+      "source": "https://suttacentral.net/mn90",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "dn33",
+      "note": "2.1.65–71 same five; earlier AN 5.53 comparison reused.",
+      "source": "https://suttacentral.net/dn33",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "dn34",
+      "note": "1.6.3–9 same five; earlier AN 5.53 comparison reused.",
+      "source": "https://suttacentral.net/dn34",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "da9",
+      "note": "T I 51b15–20 related five factors: faith, health, honesty, remembering, seeing rise and fall; no explicit Pāli energy formula in fourth.",
+      "source": "https://suttacentral.net/da9",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "sf253",
+      "note": "Wal 5.17–5.17.5, corresponding list entirely supplied; gaps in editorial text, health third. Not independent manuscript attestation.",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf253.html#wal5.17",
+      "status": "editorial_scope_reviewed",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "editorial_scope_reviewed",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "an5.54",
+      "note": "Five inopportune/opportune conditions for exertion, including illness; does not disqualify practitioners.",
+      "source": "https://suttacentral.net/an5.54",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "an5.121",
+      "note": "Ill monk may attain liberation with five contemplations; health is supporting condition, not necessary criterion. Earlier chapter reread.",
+      "source": "https://suttacentral.net/an5.121",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "an5.43",
+      "note": "3ff desired goods not reached by wishing alone; pursue practice conducive to them.",
+      "source": "https://suttacentral.net/an5.43",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.135",
+      "witness": "an10.2",
+      "note": "Conditional chain does not need wish to force result; AN 5.135 uses grounded aspiration, not wish as cause sufficient for release.",
+      "source": "https://suttacentral.net/an10.2",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.136",
+      "witness": "an5.15",
+      "note": "Power of mindfulness consists in four establishments, energy in four efforts; earlier SAT-AN-D02 reviewed; not definition of all five sets.",
+      "source": "https://suttacentral.net/an5.15",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.136",
+      "witness": "sn47.10",
+      "note": "2.3, 4.6, 5.2: mind well established in four; mind can be redirected when obstructed, different practical context.",
+      "source": "https://suttacentral.net/sn47.10",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.137",
+      "witness": "an3.16",
+      "note": "4: wakefulness alternating walking/sitting and mindful lying down in middle watch; does not command absence of sleep.",
+      "source": "https://suttacentral.net/an3.16",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.137",
+      "witness": "mn39",
+      "note": "10: training in wakefulness includes middle-watch rest; prior progressive sequence.",
+      "source": "https://suttacentral.net/mn39",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.138",
+      "witness": "an5.85",
+      "note": "Same five bodily senses in negative/positive, not same assessment title.",
+      "source": "https://suttacentral.net/an5.85",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.139",
+      "witness": "an5.113",
+      "note": "Prior chapter: endurance of five sense objects condition of entering right collectedness; 5.139 explains absence of passion.",
+      "source": "https://suttacentral.net/an5.113",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.139",
+      "witness": "an6.5",
+      "note": "3.3: six domains, adding mental objects.",
+      "source": "https://suttacentral.net/an6.5",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.139",
+      "witness": "an6.6",
+      "note": "2.3: sixth domain explicitly mind; abbreviated.",
+      "source": "https://suttacentral.net/an6.6",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.139",
+      "witness": "an6.7",
+      "note": "2.3: six domains, horse simile.",
+      "source": "https://suttacentral.net/an6.7",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.140",
+      "witness": "mn2",
+      "note": "18–20: distinguishes enduring bodily conditions, avoiding hazards and removing unwholesome thoughts. Endurance is not universal passive acceptance.",
+      "source": "https://suttacentral.net/mn2",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.140",
+      "witness": "an4.14",
+      "note": "1–4 four efforts, sense restraint and abandoning as two distinct functions, cultivation and preservation also stated.",
+      "source": "https://suttacentral.net/an4.14",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.140",
+      "witness": "an4.165",
+      "note": "2–5 tolerating conditions, guarding senses and abandoning thoughts distinct.",
+      "source": "https://suttacentral.net/an4.165",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.140",
+      "witness": "an5.76",
+      "note": "18.1–11 village/alms-round setting, actual eye and mind clauses 18.3–10; previous indexed review retained.",
+      "source": "https://suttacentral.net/an5.76",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -27496,7 +28073,8 @@
     "AN 5.91–100: all three indexed Vinaya groups and existing compound-range group AN 5.96–98 / SĀ 801 reviewed. Sanskrit/Tibetan and Chinese Vinaya corresponding sections compared. AN 5.93 / MN 105 SHT fragments known from Anālayo 2011 II pp.610–611 n.131, not directly collated; no fresh retrieval of DA9, MA186, SA91 or SHT-sutta35. T1428 and T1421 schism chapters screened without matching five-teacher formula; other sections and Mahāsāṅghika/Gāndhārī discovery open. Variant strings verified, independent manuscript collation open.",
     "AN 5.101–110: four open indexed groups reviewed, three mentions retained (Mnd16 and Pvr7 actually read, Vb12 metadata only). SHT-sutta45 via AN 3.57 is a separate indirect lead, no exact source file returned; unindexed Indic and Tibetan searches and manuscript collation remain open. Fourteen MS variant strings verified. AN 5.102:1.1 PTS1ed kuppadhammopi differs substantially from received akuppadhammopi; do not harmonize.",
     "AN 5.111–120: zero direct, reverse or legacy indexed relation groups; targeted formula and indirect witness comparison, not absence of parallels. SF253 Wal 5.4 / SC 175 is wholly editorially supplied; SHT-sutta10 has no exact gateway file, and prior locus reviews do not establish this fivefold list. New direct Sanskrit, Tibetan and Gāndhārī discovery and independent collation remain open. Ten variant strings in six files checked. Gateway current-memory build failed with unrelated missing event scope; reused pinned archives and repository ledgers directly.",
-    "AN 5.121–130: four indexed full/sectional relations reviewed, two Parivāra list mentions read at their actual loci; legacy groups mirror four. SF253 Wal 5.13–14 entirely supplied, not independent manuscript evidence. Indirect MN115 Tibetan D297, Up1.032, T776 and T1537.20 not newly checked for grave deeds; additional textual discovery and independent collation remain open. No modern clinical prediction inferred."
+    "AN 5.121–130: four indexed full/sectional relations reviewed, two Parivāra list mentions read at their actual loci; legacy groups mirror four. SF253 Wal 5.13–14 entirely supplied, not independent manuscript evidence. Indirect MN115 Tibetan D297, Up1.032, T776 and T1537.20 not newly checked for grave deeds; additional textual discovery and independent collation remain open. No modern clinical prediction inferred.",
+    "AN 5.131–140: 56 indexed groups (50 newly adjudicated, 2 earlier source records retained, 4 later-carrier mentions; two Niddesa loci read and two KV mentions not materialized). Nine matching legacy groups. Abbreviated training anchors reviewed as received, not expanded quotations. EĀ² 26 and Mahāsaṅghika PC69 read; AN3.14 discovered as near whole Pāli counterpart outside direct index. SF253 Wal 5.17 editorially supplied; no independent Sanskrit attestation there. Indirect T1536.8 and SHT-sutta62 locus-specific comparisons, further independent Indic/Tibetan discovery remain open; KV mentions not used doctrinally."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -27511,6 +28089,7 @@
     "_maintainers/anguttara/an5-accomplishments-and-teachers-20270102.md",
     "_maintainers/anguttara/an5-communal-life-and-seclusion-20270102.md",
     "_maintainers/anguttara/an5-relationships-and-training-20270102.md",
-    "_maintainers/anguttara/an5-illness-and-wellbeing-20270102.md"
+    "_maintainers/anguttara/an5-illness-and-wellbeing-20270102.md",
+    "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
   ]
 }

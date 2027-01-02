@@ -134,3 +134,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Complete-version continuation locator
 
 [uddana-uttaragrantha-peking-continuation-20270102.json](uddana-uttaragrantha-peking-continuation-20270102.json) proposes 331 further local heading locations and one editorial summary across Q105–106, with five paired print controls, one partial and one unavailable Q scan. 287 score ≥0.8. The rare condensed heading, chapter boundary and general summary are distinct. All further prose collation and unresolved marker forms remain open.
+
+## 2 January 2027 — Hierarchy and exceptional gaps
+
+[uddana-uttaragrantha-hierarchy-20270102.json](uddana-uttaragrantha-hierarchy-20270102.json) records twenty alternative-form paired electronic contexts, two extended gaps and mātṛkā transitions, with direct controls on D/Q folios. The post-ending statement that gtam gyi dngos po has no sdom summary verse is a counter-control for hypothetical lost lists. No new independent count or absolute historical dating is inferred.
