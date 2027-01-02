@@ -327,3 +327,6 @@ IP-152: SHT I 588/592 (pp261,263) bounded printed Mahāsudarśana evidence assoc
 
 ### Integrated-path #90 checkpoint 55 — differentiated numbered lists
 IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embedded Mahāsudarśana mortality/attachment/pervasion with SHT588/592 but exact repeated locus and missing name unknown; SHT585 eight earthquake causes, not eightfold path. SHT425 giving/heaven and SHT513 crossing context, no complete path list. No doctrinal grade or new graph identity. Source: SHT I pp191–194,224–225,258–259; see IP-153. No new graph edge.
+
+
+- IP-154 / #90: SHT I618 pp274–275 (MPS14.16–24,28.46–29.4) juxtaposes effort, pain, signless concentration, conditioned separation and refuge; no surviving four-field answer or twelve-link series. SHT I694 pp314–315 (MPS42.13–44.5) preserves distinct attainment narrative and damaged arising/decay verse. No identity edge or causal clinical assertion. Four Nagarasūtra constituent catalogue gaps recorded separately from composite SF154; no independent recensions added.
