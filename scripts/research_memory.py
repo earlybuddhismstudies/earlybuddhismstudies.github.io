@@ -384,6 +384,12 @@ def legacy_january2_checkpoint(r):
         'arthavistara-phugbrag-mongolian-excerpts-20270102': (
             'a035f4f0072e550524eafcd6d00bbd74b458e615',
             'e9f2d2b9593cf3b0ee5f5ab5c9030b43a8e2ba54011bab1970791133ba6fd909'),
+        'gilgit-anathapindada-sons-20270102': (
+            '1ea77c8cd155066fb5b0b5f54b426bea85d9ff01',
+            '930df87147046ea6c88e83015cdff92f3e682811a4b3e478e5f9954a922287fd'),
+        'mn57-gandhari-four-actions-20270102': (
+            '94f8d440faaeddd2f40a9a1b0dec02d74cd1d23c',
+            'a4c13f0fad81143bbff7dae94431248bc29d95899689b46ff5311b1c9b7f254a'),
         'an5-241-250-ethical-conduct-and-personal-confidence-20270102': (
             '2dbbe0048801a0e9416fcc350dcc05112c88c961',
             '87da102bc02a54a7e50338887c7b62d2b8d162f22b9a8501d4047438adc57e78'),
@@ -441,14 +447,16 @@ def legacy_january2_checkpoint(r):
                         for p, v in original_blobs.items()}
     normalized_blobs.update(blob_corrections.get(r['id'], {}))
     revision = revision_corrections.get(r['id'], r['revision'])
-    # Two exact pinned catalogue/excerpt checkpoints supplied neither pages
-    # nor targets, but all 3/15 historical fingerprints match their declared
+    # Four exact pinned catalogue/excerpt checkpoints supplied neither pages
+    # nor targets, but all 3/15/7/11 historical fingerprints match their declared
     # trees. Use the actual fingerprinted reader HTML paths as derived scope;
     # the original immutable record and remaining access limits are retained.
     page_labels = r.get('pages', r.get('targets'))
     if page_labels is None and r['id'] in (
             'arthavistara-hoernle-pelliot-catalogues-20270102',
-            'arthavistara-phugbrag-mongolian-excerpts-20270102'):
+            'arthavistara-phugbrag-mongolian-excerpts-20270102',
+            'mn57-gandhari-four-actions-20270102',
+            'gilgit-anathapindada-sons-20270102'):
         page_labels = sorted(p for p in normalized_blobs if p.endswith('.html'))
     provenance = {}
     if normalized_blobs != original_blobs:
