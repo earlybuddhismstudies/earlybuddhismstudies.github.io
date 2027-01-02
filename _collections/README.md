@@ -118,3 +118,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Peking mnemonic locator and image corrections
 
 [uddana-uttaragrantha-peking-alignment-20270102.json](uddana-uttaragrantha-peking-alignment-20270102.json) records 193 candidate locations, 40 retrieved scans and 15 targeted marker/cue controls. Candidates are not confirmed textual parallels; especially inspect the recovered short #70 and long #60/#62/#63/#74. Reproduce locator (not image review) with scripts/uddana-q-locator-first.py and scripts/uddana-q-locator-second.py, each taking the pinned D register, Q105 OCR and same scratch output directory as arguments.
+
+## 2 January 2027 — Direct D/Q prose controls
+
+[uddana-uttaragrantha-peking-prose-20270102.json](uddana-uttaragrantha-peking-prose-20270102.json) records seven selected diagnostics on seven distinct D groups, 26 scans available and 22 targeted image inspections (not full diplomatic collation). Includes a received-edition answer variance, local omission, counterexamples and multiple recovered Q OCR omissions. The Speech in Early Buddhism dependency is flagged for legal-reception review only.
