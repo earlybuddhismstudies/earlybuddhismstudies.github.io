@@ -312,3 +312,7 @@ IP-146 directly read published F Phug brag na338r6–338v6 (Alekseev2024 p39 tab
 IP-147 corrects SHT VII1699 to bounded (earlier SAT/ANA owner edition reading), adds overlapping IX3058, revised Wille catalogue and bounded Hartmann1992 p317 secondary quote. Distinct Chinese lists and Tibetan unnumbered establishment clause support coordinated cultivation, not identical methods or obligatory order. Non-trainee/ten-dwellings relation is bounded; Pāli five hindrances explicit, AvDh five unspecified. No new graph identity or grade. Reader preserves open synthesis and expandable evidence; no new independent corpus review.
 
 IP-148 CO-10 direct owner contact conjunction/succession controls: SĀ273, SĀ214, SN35.93; Up3.064 already IP-116. Related formulations, differing order; no universal microchronology or new graph identity.
+
+
+### Integrated-path #90 checkpoint 52 — feeling and paired contemplation
+IP-149/150 G20 owner original EBT comparison: Snp3.12 explicitly integrates four truths, paired conditional arising/cessation, and seeing feeling pass at repeated contact; MN137/MĀ163 deliberate ethical-affective supersession and reversed local sequence, MN10 feeling pairs and distinct SN36.31 usage. Contextual support for integrated contemplation/development; no exclusive technique, identity or new graph edge/grade. Exact nine verse relations individually dispositioned, no verified additional nutriment stanza. No reliance on later doctrinal commentary, no independent new manuscript reading.

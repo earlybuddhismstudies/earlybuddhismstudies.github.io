@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 44 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All inventoried AvDh leads have a bounded or access disposition; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 45 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All inventoried AvDh leads have a bounded or access disposition; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -497,7 +497,7 @@
         "dn22",
         "sht-sutta11"
       ],
-      "notes": "Frozen keys 34, 52 and 18 directed rows; grouped duplicate relation anchors, four constituent records kept separate; additional owner-identified fragment/quotation tracked separately.",
+      "notes": "Frozen keys 34, 52 and 18 directed rows; grouped duplicate relation anchors, four constituent records kept separate; additional owner-identified fragment/quotation tracked separately. G20 owner comparisons of affective classifications in MN137/MĀ163 and SN36.31 appended as contextual checks, no direct full-parallel claim (IP-149).",
       "endpoints": [
         {
           "id": "mn10 / dn22",
@@ -666,6 +666,27 @@
           "status": "excluded",
           "evidence": "IP-83",
           "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "mn137#9.3–16.12",
+          "relationship": "contextual feeling-classification and deliberate supersession",
+          "status": "bounded",
+          "evidence": "IP-149; G20",
+          "scope": "Owner direct pinned Pāli sections 9.3–16.12, also 16.13+ refined equanimity. Thirty-six differentiated responses; renunciation supersedes household; joy supersedes distress 16.9–10; not merely passive observation."
+        },
+        {
+          "id": "ma163#T I692c17–693c06",
+          "relationship": "contextual parallel to MN137 feeling classification",
+          "status": "bounded",
+          "evidence": "IP-149; G20",
+          "scope": "Owner direct pinned Chinese. Attachment/dispassion terms not exact household/renunciation equivalents; 693b18–20 received reversal, dispassion distress replaces joy, then equanimity. No harmonization."
+        },
+        {
+          "id": "sn36.31",
+          "relationship": "contextual alternative explanation of worldly/non-worldly",
+          "status": "bounded",
+          "evidence": "IP-149; G20",
+          "scope": "Owner checked alternate explanation, sensual pleasure versus first–third jhāna and more refined liberation-related happiness; does not establish uniform classification."
         }
       ]
     },
@@ -4253,15 +4274,156 @@
           "scope": "Ethical purification owner read secondary quotation: ten non-trainee factors followed by partial obtaining/endowment and five/six/one/four formula; exact Gilgit identification not independently established, direct facsimile and full edition still unavailable. No claim independent recension or reading of entire primary edition."
         }
       ]
+    },
+    {
+      "seeds": [
+        "snp3.12"
+      ],
+      "notes": "Explicitly bounded Snp3.12 exact nine legacy rows (zero-based 5571–5574,5576,6160–6161,7231,7493) as individually read by G20 owner; duplicates consolidated, plus T1548 embedded quotation context from G20. Covers received verse relations, not independent full parallels or manuscript collation. No original text of additional independent nutriment stanza found; not a claim of exhaustive absence. #82 remains source owner for conditional-contemplation synthesis.",
+      "endpoints": [
+        {
+          "id": "snp3.12",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct full pinned Pāli root. 2–3 truths paired, contact 21.3–4, feeling24.3–4, craving27.3–4, nutriment37.3–4; 26.1–6 passing upon repeated contact;38–40 danger/full comprehension/nondependence. Not named four-field satipaṭṭhāna."
+        },
+        {
+          "id": "iti73#2–5",
+          "relationship": "partial verse relation, frozen rows5571–5572",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct 2–4 corresponds Snp48–49; 5 adds bodily touching of deathless and relinquishment; not nutriment stanza."
+        },
+        {
+          "id": "sn5.6#5",
+          "relationship": "partial verse relation, frozen rows5571–5572",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct encounter with Māra; verse shared, not complete paired contemplation."
+        },
+        {
+          "id": "iti41#3.1–4",
+          "relationship": "partial reciprocal relation, frozen rows5573–5574",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct verse with Snp51.1–4; first line differs (loss of wisdom vs imagining self in non-self)."
+        },
+        {
+          "id": "ud4.9#4.1–4",
+          "relationship": "partial verse relation, frozen row5576",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct Snp36.1–4 verse after Upasena secluded ethical/collectedness/release reflection; legacy vns752 is preceding conventional 751 verse, not nutriment."
+        },
+        {
+          "id": "uv32.47",
+          "relationship": "partial verse relation, frozen row5576",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct pinned Sanskrit, severed entity rather than calm mind; preceding stanza not nutriment."
+        },
+        {
+          "id": "uvs32.43",
+          "relationship": "partial verse relation, frozen row5576",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct two lines, no completion supplied."
+        },
+        {
+          "id": "uv-kg32#vuv875",
+          "relationship": "partial verse relation, frozen row5576",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct Tibetan severed entity and craving for existence; no exact print collation."
+        },
+        {
+          "id": "t212.33#33.33",
+          "relationship": "partial verse relation, frozen row5576",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct T IV767c03–05, negative first line despite no renewed existence."
+        },
+        {
+          "id": "t213.32#32.30",
+          "relationship": "partial verse relation, frozen row5576",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct T IV797a18–20, negative first line, do not emend."
+        },
+        {
+          "id": "an4.9#2–3",
+          "relationship": "partial verse relation, frozen rows6160–6161",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner and #82 direct craving-as-companion and abandoning-craving stanzas; not whole discourse."
+        },
+        {
+          "id": "iti105#3–4",
+          "relationship": "partial verse relation, frozen rows6160–6161",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct same limited stanza correspondence."
+        },
+        {
+          "id": "iti15#3–4",
+          "relationship": "partial verse relation, frozen rows6160–6161",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct same limited stanza correspondence."
+        },
+        {
+          "id": "sf199#Tri14.92–93",
+          "relationship": "partial verse relation, frozen rows6160–6161",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct pinned Sanskrit verse pair with damaged/restored letters and pregnancy/rebirth elaboration; no manuscript/source print collation."
+        },
+        {
+          "id": "ja493#22",
+          "relationship": "partial verse relation, frozen rows6160–6161",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct second stanza in distinct story."
+        },
+        {
+          "id": "t765.2",
+          "relationship": "related craving-prose context, frozen rows6160–6161",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct T XVII662b28–c11: related differently worded verses about severing craving, darkness and no rebirth, not every line verbal parallel."
+        },
+        {
+          "id": "sn35.136#2–9",
+          "relationship": "extended partial verse relation, frozen row7231",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct Snp55–62 nearly identical extended verses; preceding framing differs, not entire paired contemplations."
+        },
+        {
+          "id": "pe1#112.1–4",
+          "relationship": "later mention, frozen row7493",
+          "status": "excluded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner direct later mention with variant second line; not an independent early discourse witness."
+        },
+        {
+          "id": "t1548#T28 613b25–28 / 625c20–23",
+          "relationship": "later Buddha-attributed embedded verse, contextual",
+          "status": "bounded",
+          "evidence": "IP-150; G20; #82",
+          "scope": "Owner directly checked two passages; body-specific opening, variant ending, two instances not independent witnesses. Record as transmitted quotation only, not Abhidharma doctrine or proof of date; no other independent nutriment verse found."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 44,
+    "families": 45,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 184,
-      "bounded": 227,
+      "reviewed": 185,
+      "bounded": 247,
       "unavailable": 82,
-      "excluded": 48,
+      "excluded": 49,
       "pending": 0
     }
   },
@@ -4283,6 +4445,7 @@
     "IP-143/144: TT VIII G A–C exact revised printed bilingual edition read; M162 confirmed, M163 not assumed; 7 Hoernle exact microfilm/Q locators, SHT505/3 and Phug brag direct access gaps documented. New Oberlies SHT VII1654/1699, VIII1875 and Hoernle149/289 catalogue leads added; no alias inference.",
     "IP-145: 14 grouped remaining AvDh catalogue/access leads adjudicated, with sTog and Toyo Bunko individually retained; IDP SHT6 exact original route failed, SHT4172g alias noted. IP-146 Phug brag ending and two later Mongolian editions’ printed final sections directly read from Alekseev2024 table1. No pending endpoints in 44 scoped families; inaccessible texts reopen on access, no exhaustive-corpus or final-publication claim.",
     "IP-147 final audit: correct VII1699 previous unavailable status through SAT/ANA direct owner reading, include overlapping IX3058 and seven additional access/excerpt postings sourced from Ethical Purification and SAT; preserve uncertainty of 652, 1654, 505 numbering and Gilgit. Zero pending in scoped register.",
-    "IP-148 concurrent CO-10 contact conjunction controls (SĀ273/SĀ214/SN35.93) bounded in contextual relation to sensory/conditional family; Up3.064 already IP-116. No new direct parallel claim or microscopic chronology."
+    "IP-148 concurrent CO-10 contact conjunction controls (SĀ273/SĀ214/SN35.93) bounded in contextual relation to sensory/conditional family; Up3.064 already IP-116. No new direct parallel claim or microscopic chronology.",
+    "IP-149–150 G20 owner reuse: MN137/MĀ163 differentiated responses and active supersession, SN36.31 contextual difference; Snp3.12 full Pāli owner review, nine legacy partial verse records individually dispositioned, later embedded T1548 verse retained as quotation only. No new external search, no independent manuscript collation."
   ]
 }
