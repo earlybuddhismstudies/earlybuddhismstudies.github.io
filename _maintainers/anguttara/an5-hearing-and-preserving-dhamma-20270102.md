@@ -76,3 +76,7 @@ Cittekaggatā, Vitakka/Vicāra, Paññā, Pāmojja/Pīti, Cāga, Anupubbikathā,
 ## Next
 
 AN 5.161–170; 108 received units and 96 relation groups remain open.
+
+## Follow-up cross-family review
+
+AN 6.86–88 complete received Pāli originals now read alongside AN 5.151–153. Same capacity formula with substantially different lists: three types of obstruction and confidence/desire/discernment (6.86), grave actions and discernment (6.87), willingness to hear, grasping meaning and conforming acceptance (6.88). See _maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md. This addresses the identified lexical lead, not a claim of exhaustive AN 6 coverage.

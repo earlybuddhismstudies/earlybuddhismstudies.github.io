@@ -34,3 +34,6 @@ MĀ 195 T I 750b24–c27 and MN 70:7–11 rechecked directly at EBS pinned sc-da
 
 ## Supplementary lexical contextual closure
 All 64 remaining core lexical-only hits screened, new MN 9/SĀ 344/MĀ 29/SF 172 evidence, AN 5.88/6.88 and Thag 16.10 integrated into the bilingual staged reader. Exact citations, grades, comparison controls and remaining relevant checks in [lexical closure checkpoint](true-dhamma-lexical-closure-20270102.md). No public page or new visual receipt verified yet.
+
+## Final priority parallel follow-up
+All priority families newly identified in the 64-group contextual screen now have received-text, bounded, reused or explicit unresolved-identifier dispositions. Full records in [lexical closure](true-dhamma-lexical-closure-20270102.md). Two further counterevidence controls: the practical timing instructions in AN 7.68/MĀ 1/EĀ 39.1/T 27, and anti-sectarian verses Snp 4.13/T 198. MN 9-family and new comparisons propagated to bilingual source audit, Research Findings, Hearing Dhamma, One Path and From Contemplation draft; current Lay Teachings already supports same exact conditional passage. 54 paragraph pairs/11 sections/115 registered primary source addresses. Existing inaccessible print/manuscript source limitations and final QC/publication remain; no ready status claimed.

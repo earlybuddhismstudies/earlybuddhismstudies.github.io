@@ -115,3 +115,7 @@ Gilgit Pravrajyāvastu fol44v–46r and Nagaropamasūtra I.5–40 strengthen the
 
 ### Integrated-path cross-check 25 (#90, IP-93–95)
 [D1 ka109a.2–112a.3](https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/001-tagged.txt) directly preserves the Nagaropama discourse inside Pravrajyāvastu, including wise attention, consciousness terminus, ignorance in cessation, eight factors and fourfold knowledge through formations. T1444 1036c01–03 only names the discourse; cannot impute full exposition. Same Vinaya lineage; no textual definition of all satipaṭṭhānas as a single twelve-link exercise. See [#90 checkpoint 25](../integrated-path/thematic-one-path-many-perspectives-20270102.md).
+
+
+### #90 cross-study checkpoint 26
+SN46.51/SĀ715 differentiates nourishment of awakening factors; the Chinese text specifies the four establishments, right efforts and dhyānas, unlike the more general Pāli clauses. SN46.53/SĀ714 conditions cultivation on whether the mind is sluggish or excited; mindfulness useful throughout. This supports a conditional process, not identity of satipaṭṭhāna with every factor or an invariant sequence. SN46.52/SĀ713 preserves differing pairs and includes four establishments in Chinese other-sect account. See #90 IP-96 (EBS SN46 owner register).
