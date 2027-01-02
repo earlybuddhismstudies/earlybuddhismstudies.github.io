@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "study": "anapanasati",
+  "date": "2027-01-02",
+  "status": "open",
+  "pass": "research-only",
+  "base_commit": "cccd30eb1c329ed937a6033f2e7e05d8a8898225",
+  "predecessor": "study/anapanasati/derge-d326-d11-d201-candidate-review-2027-01-02.json",
+  "continuous_objective": {
+    "objective": "Complete available identified relevant primary-text and parallel review, assess counterevidence, final-review and publish bilingual EBS study, verify publication and update dependent studies/registers.",
+    "completion_conditions": [
+      "All identified available relevant witnesses contextualized, including Tibetan and Sanskrit fragments; unavailable or uncertain sources expressly documented without pretending completion.",
+      "Direct versus contextual versus later comparison separated, counterevidence evaluated, claims and research findings reviewed.",
+      "English and Swedish editorial update validated per EBS quality and translation requirements; live publication verified.",
+      "Relevant dependent studies/registers updated, final scope statement checked."
+    ],
+    "goal_service_status": "Activation attempted twice; unavailable (UpstreamUnavailable). This tracked checkpoint is a durable research handoff, not a claim that the separate goal service is active."
+  },
+  "scope": "18 previously unclassified lexical rows in Vinaya-related volumes 001,006,007,010,011 and Prajñāpāramitā volumes 014,016. Read directly at existing pinned source. No complete-volume diplomatic collation.",
+  "retrieval": {
+    "ebs_checked": [
+      "study/anapanasati/kangyur-candidates-20261224.csv",
+      "study/anapanasati/index.html",
+      "study/anapanasati/derge-d326-d11-d201-candidate-review-2027-01-02.json",
+      "study/anapanasati/derge-d287-t721-two-correspondences-review-2027-01-01.json",
+      "study/anapanasati/derge-d287-t721-counting-context-review-2027-01-01.json",
+      "scripts/research-context-selection.json"
+    ],
+    "missing": "Context of candidate lines; index has no contextual classification for those exact lines.",
+    "method": "Read actual Tibetan at EBS-registered pin a582cf471b7c85a101035071078032f106a8e536. No broad web search.",
+    "blobs": [
+      {
+        "path": "text/001_འདུལ་བ།_ཀ.txt",
+        "sha": "f7cb60f7cd2d674f4bf571158d05b498ca5722ac",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/001_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%80.txt"
+      },
+      {
+        "path": "text/006_འདུལ་བ།_ཆ.txt",
+        "sha": "ceff1cb03cfd36e4c4b8ec83f864b602e6b533a2",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/006_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%86.txt"
+      },
+      {
+        "path": "text/007_འདུལ་བ།_ཇ.txt",
+        "sha": "3ba56b33159553f7f4dfe95a5ded6f97ffcc2ab8",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/007_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%87.txt"
+      },
+      {
+        "path": "text/010_འདུལ་བ།_ཐ.txt",
+        "sha": "c09b3ef198290397c56ae23f6337e1b7d87e4092",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/010_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%90.txt"
+      },
+      {
+        "path": "text/011_འདུལ་བ།_ད.txt",
+        "sha": "7e87d3543e022e067c9c8a2f8c52eabc3a7d8ff3",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/011_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%91.txt"
+      },
+      {
+        "path": "text/014_འབུམ།_ཀ.txt",
+        "sha": "a1836faea50c0696b0f3fb7247b683294df0da7b",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/014_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%80.txt"
+      },
+      {
+        "path": "text/016_འབུམ།_ག.txt",
+        "sha": "bc3f9e85de977f322d1d0344a4bf3c8329a275a8",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt"
+      }
+    ]
+  },
+  "candidate_dispositions": [
+    {
+      "volume": "001",
+      "folio": "30b.2",
+      "line": 466,
+      "classification": "biographical context, not mindfulness formula",
+      "context": "After recognizing austerities as useless, bodhisattva inhales/exhales freely (ci bder dbugs ...), eats substantial food and resumes bodily care. Repeated narrative motifs, not independent breathing practice instructions.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/001_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%80.txt#L464-L469"
+    },
+    {
+      "volume": "001",
+      "folio": "103b.7",
+      "line": 1639,
+      "classification": "exclude ordinary breath",
+      "context": "Noxious breath (dbugs gdug pa) in explanation of turning away while receiving instruction, adjacent to long distance. No long breath instruction.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/001_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%80.txt#L1637-L1642"
+    },
+    {
+      "volume": "006",
+      "folio": "68a.3",
+      "line": 1067,
+      "classification": "biographical context, not mindfulness formula",
+      "context": "After recognizing austerities as useless, bodhisattva inhales/exhales freely (ci bder dbugs ...), eats substantial food and resumes bodily care. Repeated narrative motifs, not independent breathing practice instructions.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/006_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%86.txt#L1065-L1070"
+    },
+    {
+      "volume": "007",
+      "folio": "226b.1",
+      "line": 3601,
+      "classification": "biographical context, not mindfulness formula",
+      "context": "After recognizing austerities as useless, bodhisattva inhales/exhales freely (ci bder dbugs ...), eats substantial food and resumes bodily care. Repeated narrative motifs, not independent breathing practice instructions.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/007_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%87.txt#L3599-L3604"
+    },
+    {
+      "volume": "010",
+      "folio": "297b.2",
+      "line": 4738,
+      "classification": "exclude ordinary exhalation/reassurance",
+      "context": "Brahmin reassures Brahmin woman and departs for king; 'long' refers to distance of seeing, not breath.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/010_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%90.txt#L4736-L4741"
+    },
+    {
+      "volume": "011",
+      "folio": "277b.3",
+      "line": 4419,
+      "classification": "biographical context, not mindfulness formula",
+      "context": "After recognizing austerities as useless, bodhisattva inhales/exhales freely (ci bder dbugs ...), eats substantial food and resumes bodily care. Repeated narrative motifs, not independent breathing practice instructions.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/011_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%91.txt#L4417-L4422"
+    },
+    {
+      "volume": "011",
+      "folio": "277b.5",
+      "line": 4421,
+      "classification": "biographical context, not mindfulness formula",
+      "context": "After recognizing austerities as useless, bodhisattva inhales/exhales freely (ci bder dbugs ...), eats substantial food and resumes bodily care. Repeated narrative motifs, not independent breathing practice instructions.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/011_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%91.txt#L4419-L4424"
+    },
+    {
+      "volume": "011",
+      "folio": "279b.3",
+      "line": 4451,
+      "classification": "biographical context, not mindfulness formula",
+      "context": "After recognizing austerities as useless, bodhisattva inhales/exhales freely (ci bder dbugs ...), eats substantial food and resumes bodily care. Repeated narrative motifs, not independent breathing practice instructions.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/011_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%91.txt#L4449-L4454"
+    },
+    {
+      "volume": "014",
+      "folio": "38b.4",
+      "line": 596,
+      "classification": "later comparative: cultivation among recollections",
+      "context": "Prajñāpāramitā D8 directs cultivation of breath recollection in terms of non-apprehension, alongside recollection of giving, devas, birth, death and body.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/014_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%80.txt#L594-L599"
+    },
+    {
+      "volume": "014",
+      "folio": "355a.4",
+      "line": 5660,
+      "classification": "later comparative: non-apprehension of increase/decrease",
+      "context": "D8 says increase and decrease of in/out breath recollection are not apprehended or seen; discusses designation of bodhisattva. Not a respiratory technique.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/014_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%80.txt#L5658-L5663"
+    },
+    {
+      "volume": "014",
+      "folio": "355a.5",
+      "line": 5661,
+      "classification": "later comparative: non-apprehension of increase/decrease",
+      "context": "D8 says increase and decrease of in/out breath recollection are not apprehended or seen; discusses designation of bodhisattva. Not a respiratory technique.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/014_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%80.txt#L5659-L5664"
+    },
+    {
+      "volume": "016",
+      "folio": "61a.3",
+      "line": 955,
+      "classification": "later comparative: classification",
+      "context": "D8 includes in/out breath recollection among ten worldly recollections, categorized as wholesome worldly dharmas.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L953-L958"
+    },
+    {
+      "volume": "016",
+      "folio": "179b.3",
+      "line": 2851,
+      "classification": "later comparative: short body-contemplation formula",
+      "context": "D8 knows long/short in/out breathing, repeats after wheel-turner illustration; then non-apprehending body contemplation, abandoning craving and distress, next four elements. No experiencing whole body or calming bodily activity clause in this local passage.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L2849-L2854"
+    },
+    {
+      "volume": "016",
+      "folio": "179b.4",
+      "line": 2852,
+      "classification": "later comparative: short body-contemplation formula",
+      "context": "D8 knows long/short in/out breathing, repeats after wheel-turner illustration; then non-apprehending body contemplation, abandoning craving and distress, next four elements. No experiencing whole body or calming bodily activity clause in this local passage.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L2850-L2855"
+    },
+    {
+      "volume": "016",
+      "folio": "179b.5",
+      "line": 2853,
+      "classification": "later comparative: short body-contemplation formula",
+      "context": "D8 knows long/short in/out breathing, repeats after wheel-turner illustration; then non-apprehending body contemplation, abandoning craving and distress, next four elements. No experiencing whole body or calming bodily activity clause in this local passage.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L2851-L2856"
+    },
+    {
+      "volume": "016",
+      "folio": "179b.6",
+      "line": 2854,
+      "classification": "later comparative: short body-contemplation formula",
+      "context": "D8 knows long/short in/out breathing, repeats after wheel-turner illustration; then non-apprehending body contemplation, abandoning craving and distress, next four elements. No experiencing whole body or calming bodily activity clause in this local passage.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L2852-L2857"
+    },
+    {
+      "volume": "016",
+      "folio": "179b.7",
+      "line": 2855,
+      "classification": "later comparative: short body-contemplation formula",
+      "context": "D8 knows long/short in/out breathing, repeats after wheel-turner illustration; then non-apprehending body contemplation, abandoning craving and distress, next four elements. No experiencing whole body or calming bodily activity clause in this local passage.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L2853-L2858"
+    },
+    {
+      "volume": "016",
+      "folio": "189a.2",
+      "line": 3002,
+      "classification": "later comparative: classification",
+      "context": "D8 enumerates ten recollections as bodhisattva's Great Vehicle with non-apprehension; breath, weariness/disenchantment, death and body among them.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L3000-L3005"
+    }
+  ],
+  "findings": [
+    {
+      "id": "vinaya-free-breath-vs-mindful-breath",
+      "classification": "biographical context; no separate definition",
+      "sources": [
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/001_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%80.txt#L464-L469",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/006_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%86.txt#L1066-L1069",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/007_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%87.txt#L3599-L3603",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/011_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%91.txt#L4417-L4422",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/011_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%91.txt#L4449-L4453"
+      ],
+      "assessment": "Repeated passages distinguish abandoning ineffective austerity and resuming comfortable inhalation/exhalation, food and bodily care from any explicit ānāpānasati formula. In volumes 006 and 007, subsequent sitting for awakening is described after these actions; do not identify free breathing as the meditation based on adjacency. Compare previous vol004 context."
+    },
+    {
+      "id": "D8-body-breath",
+      "classification": "later comparative; corroborates D11 local shorter pattern",
+      "sources": [
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L2849-L2858"
+      ],
+      "assessment": "D8 Śatasāhasrikā Prajñāpāramitā recognizes long/short inhalation and exhalation both before and after the wheel-turner simile; then explicitly continues non-apprehending internal body contemplation, with diligence, clear comprehension, mindfulness and removal of worldly craving and distress; then four elements. No explicit whole-body experience or calming-bodily-activity clauses in that passage. D11 uses potter and wheel. These are related later texts, not two independent EBT witnesses; no inference of priority or necessity. EBS already has MN10 and DN22 short formula containing both omitted clauses."
+    },
+    {
+      "id": "D8-recollection-classification",
+      "classification": "later comparative; no new practice prescription",
+      "sources": [
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/014_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%80.txt#L594-L598",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/014_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%80.txt#L5659-L5663",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L953-L957",
+        "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/016_%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%98%E0%BC%8D_%E0%BD%82.txt#L3001-L3004"
+      ],
+      "assessment": "D8 incorporates breath recollection into recollection lists and non-apprehension framework. In ga 61a.2–4 it occurs in ten worldly wholesome recollections; ga 189a.1–3 presents ten recollections in Great Vehicle and non-apprehension context. Ka 355a.4–6 questions apprehending the increase/decrease of breath recollection and designation of bodhisattva. Do not equate this later doctrine with earliest Nikāya/Āgama teaching or infer that observing breathing is rejected."
+    }
+  ],
+  "counts": {
+    "candidate_rows": 18,
+    "ordinary_breath_context": 6,
+    "ordinary_breath_exclusions": 2,
+    "later_prajnaparamita_rows": 10,
+    "early_families_unchanged": 17,
+    "early_records_unchanged": 106
+  },
+  "remaining": [
+    "Unclassified rows in remaining Kangyur volumes; classify by text identity and contextual evidence rather than counting word matches.",
+    "Tengyur excerpts and other Tibetan editions; remaining Sanskrit or Gāndhārī witnesses including SF134 unresolved provenance.",
+    "Bilingual editorial pass for already verified later comparisons and direct verse provenance; propagation, quality checks, live publication. No public page changes in research pass."
+  ],
+  "public_content_changed": false
+}
