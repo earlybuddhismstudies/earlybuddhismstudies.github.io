@@ -1,0 +1,749 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "study": "self-making-and-the-path-to-liberation",
+  "scope": "Version-pinned branch collision audit and reuse of EBS owner reviews. No new physical/focal image reading in this round.",
+  "prior_verified_research_commit": "66faae056e34d5bb74a75da248607b9f5f579709",
+  "main_snapshot": "b06abfa7f2a0c7c623d181dd774e97c329953936",
+  "common_ancestor": "0cf95ef4095423cd341e6057f23148c48c7d77aa",
+  "comparison": {
+    "ahead_by": 13,
+    "behind_by": 682,
+    "paths_in_research_diff": 84,
+    "diverged_on_both_branches": 56,
+    "main_unchanged_with_known_base": 15,
+    "added_on_research_absent_in_main_and_base": 13,
+    "notice": "Compare endpoints returned at most 300 base→main changed paths; direct per-path GitHub content SHA lookup for all 84 research diff paths (including all 56 divergent research-head SHAs) avoids assuming the list is exhaustive. Divergent hashes indicate need for content reconciliation, not necessarily textual conflicts.",
+    "paths": [
+      {
+        "path": "_going-forth/content/08-evidence.fragment",
+        "status_in_research": "modified",
+        "base_sha": "96195e1d867afb4f4e51140497447aa5c326f56a",
+        "main_sha": "e4e479b4b24a2d13c29a22e26b476ab29f36dda8",
+        "research_sha_if_divergent": "b4b0e959e98ed1b2010f688389edb086172e5774",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "_maintainers/reviews/gross-to-subtle-rs5-review-20270102.md",
+        "status_in_research": "modified",
+        "base_sha": "6770d3f00445da7fa95f724572e8b2c72821ebc6",
+        "main_sha": "6770d3f00445da7fa95f724572e8b2c72821ebc6",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-final-inventory-reconciliation-20270102.json",
+        "status_in_research": "modified",
+        "base_sha": "d05ae7e088d756873befa42532c0942b206a869c",
+        "main_sha": "d05ae7e088d756873befa42532c0942b206a869c",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-ksudraka-apparatus-and-manuscripts-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-ksudraka-editions-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-ksudraka-rkts-images-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-mn2-sravakabhumi-reception-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-mn2-vinaya-endurance-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-mn2-vinaya-tibetan-sanskrit-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-parallel-register-2026-12-30.json",
+        "status_in_research": "modified",
+        "base_sha": "36cef79bb333907d684bcb20a48eda01b161bb3f",
+        "main_sha": "36cef79bb333907d684bcb20a48eda01b161bb3f",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-pravrajyavastu-editions-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-pravrajyavastu-further-editions-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-pravrajyavastu-nagaropama-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-pravrajyavastu-pedurma-urga-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-rs22-ksudraka-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-rs5-bml-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/reviews/self-making-sht-yamaka-20270102.json",
+        "status_in_research": "added",
+        "base_sha": null,
+        "main_sha": null,
+        "research_sha_if_divergent": null,
+        "disposition": "research-only new file (404 in both pinned base and main)"
+      },
+      {
+        "path": "_maintainers/samyutta/sn12-register.json",
+        "status_in_research": "modified",
+        "base_sha": "067c35f9d9b69b0f21fb4b3bcba7092b3cd2b4eb",
+        "main_sha": "c05fde16af9ea75b6d9d6f950bb2699ea5d966a8",
+        "research_sha_if_divergent": "8cbb9af3498015c1b4d204693f00663e38789597",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation.json",
+        "status_in_research": "modified",
+        "base_sha": "34cf9ab8312ab002d4e2312dd250907bebcef887",
+        "main_sha": "34cf9ab8312ab002d4e2312dd250907bebcef887",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/conditionality.fragment",
+        "status_in_research": "modified",
+        "base_sha": "3d7825e43e22dccd2dc634671687aff491999fb4",
+        "main_sha": "3d7825e43e22dccd2dc634671687aff491999fb4",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/distinctions.fragment",
+        "status_in_research": "modified",
+        "base_sha": "d63cb3fc26b50b924f9d64a024fe45a7aad054cc",
+        "main_sha": "279bc8a18a148bd9d31fc72363f0b932ca013b9a",
+        "research_sha_if_divergent": "1ebbf6710faa570cd3384e6a5b387ee4e3050ced",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/kamma-cessation.fragment",
+        "status_in_research": "modified",
+        "base_sha": "1160d963051cae2fe9b0767c7690f435e1c60863",
+        "main_sha": "1160d963051cae2fe9b0767c7690f435e1c60863",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/motivation.fragment",
+        "status_in_research": "modified",
+        "base_sha": "43284a6ad4b53e159af9c6167e2a0d15d393e325",
+        "main_sha": "43284a6ad4b53e159af9c6167e2a0d15d393e325",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/path.fragment",
+        "status_in_research": "modified",
+        "base_sha": "80ed6744c9d5df4bf3cf0c772ea553cb7750821b",
+        "main_sha": "80ed6744c9d5df4bf3cf0c772ea553cb7750821b",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/qualities.fragment",
+        "status_in_research": "modified",
+        "base_sha": "d3c3459d8ae94e4e99a17f9cb8b8b7266ed2440c",
+        "main_sha": "d3c3459d8ae94e4e99a17f9cb8b8b7266ed2440c",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/research.fragment",
+        "status_in_research": "modified",
+        "base_sha": "d2d9c31344bad9e1013399acfcd260aecf8cf065",
+        "main_sha": "622772af306e6d67a023bb3d42df87d36bc8a587",
+        "research_sha_if_divergent": "ede78c8ebdcb3eb3132f7f940be1603ef1a9037a",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "_page_requests/self-making-and-the-path-to-liberation/sv.json",
+        "status_in_research": "modified",
+        "base_sha": "e0b9bbc0f6555a1872331a53a60ad5ccb817b804",
+        "main_sha": "9c4ff0b5890ccefe918291f362f5a73c6e25a293",
+        "research_sha_if_divergent": "3ab0467f48b4202adfb1cae131c3d50fbde3a968",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/an10.219.json",
+        "status_in_research": "modified",
+        "base_sha": "b1501b79b723e6bcd488474b1f7a93b37361e171",
+        "main_sha": "8c654ac93189fce06e3497e0a8f4fb0038b81080",
+        "research_sha_if_divergent": "1d96c26ba5f678acc0cef34c033eca615f7c442c",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/anicca.json",
+        "status_in_research": "modified",
+        "base_sha": "ee2ab1c262539e8ef5110b86afa4972c09dd38cd",
+        "main_sha": "04da8622216c391ff07d18afd9318236491e2b5c",
+        "research_sha_if_divergent": "9b28b335066eca8069a076f238927286d0a8c120",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/anusaya.json",
+        "status_in_research": "modified",
+        "base_sha": "c9161e7955301fd63b9388ead20fc9fe39f19e7f",
+        "main_sha": "9d07e3768640ea4cb94577eb24bc3c5ee4c10b49",
+        "research_sha_if_divergent": "3e4847d63da2dfde8705aa785f6eea945c93851e",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/concept-reader-viraga.json",
+        "status_in_research": "modified",
+        "base_sha": "c6001670b934c5169893ad07353553e9b3c2f102",
+        "main_sha": "ac589cf67f8fe400a641aa110bf6462b7dc834bf",
+        "research_sha_if_divergent": "aadbe09c065075544408a288980ab464d53be365",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/ethical-purification-in-early-buddhism-research.json",
+        "status_in_research": "modified",
+        "base_sha": "ba266866c0b4664b1878e9493a22c783479242cd",
+        "main_sha": "47d33a36c665b3d8e30446e8be3010e01f5f5341",
+        "research_sha_if_divergent": "5330aafa10f5ca043792a2c2f56fac1ccc3e780a",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/ethical-purification-in-early-buddhism.json",
+        "status_in_research": "modified",
+        "base_sha": "6ff8eac6a1308eb8880a680580f4985142ad81c5",
+        "main_sha": "14fb47d2e6d6d3a740c00397e2438a62a3acf789",
+        "research_sha_if_divergent": "27ceb8c970147811900a117f6397f964ac21e5a5",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/ethical-purification-to-jhana.json",
+        "status_in_research": "modified",
+        "base_sha": "4768f143db4b5201e69065ec6251e051f9ad11b5",
+        "main_sha": "0ea74ac61faf71c8141623047901997a0496abd6",
+        "research_sha_if_divergent": "83e48a4e7174a46255b22575627fa8bfc28ebaf6",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/four-truths-paticcasamuppada.json",
+        "status_in_research": "modified",
+        "base_sha": "240f110bca7a8bff45d8f65e1be30db98d85d29e",
+        "main_sha": "8be2e8874aa3fb1c8ac7c738b3db9931389615fd",
+        "research_sha_if_divergent": "df29ffa3ae63fa0937bc03aa9254842adaccb144",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/going-forth-08.json",
+        "status_in_research": "modified",
+        "base_sha": "fa12a069f547a7a0a23a6ff722d70a1348a09694",
+        "main_sha": "3b273ff20b037f01954e345d2791b37099183fa4",
+        "research_sha_if_divergent": "fb80867ecfc0480a9685bc3ac553ee14f5dea3aa",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/jhana.json",
+        "status_in_research": "modified",
+        "base_sha": "da6062281aab2148d7b01a8104ea792362455b92",
+        "main_sha": "0cd3a630f5d2949cb97a71e7076e3c2802edfbf3",
+        "research_sha_if_divergent": "b710c674ad164d43ef2655c6adda3b3a49284f80",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/lay-teachings.json",
+        "status_in_research": "modified",
+        "base_sha": "fb70bb60d66964a1abf59cc04fdb13559aefb0bf",
+        "main_sha": "afbc4f5f4d54195e3e65faee9d31f921db2aab8f",
+        "research_sha_if_divergent": "6b38dadab3a4de02fe26edcb186dd46af8c226cb",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/mn1-study-bhava-index.json",
+        "status_in_research": "modified",
+        "base_sha": "d4c869cc52f401c0ef3ad0d33da1d14c2d683c21",
+        "main_sha": "202ce69d96ad4421f277738e7ccc542b6bd9cb02",
+        "research_sha_if_divergent": "d6497c81fe48d63f2816ad1a65f5261014a42633",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/mn1-study-upadana-index.json",
+        "status_in_research": "modified",
+        "base_sha": "30a9285c953124e23dbce75c3bd48ed35ba740fe",
+        "main_sha": "67503cde07677cec01e9fb83f5c33616235e0297",
+        "research_sha_if_divergent": "49231131c263a9f63a21ce31b6c2cfc460d98ed8",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/mn2-from-the-gross-to-the-subtle.json",
+        "status_in_research": "modified",
+        "base_sha": "28a60c01e5f9a92082706e3de3b5aee1b31afabf",
+        "main_sha": "b55384daa26b582b2995654c2958023cb05a299b",
+        "research_sha_if_divergent": "6b19617220591ff22b32efc7ee9e60de936514a2",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/mn2-study-anatta-index.json",
+        "status_in_research": "modified",
+        "base_sha": "1f06269f0cf2974d6bd1f3ea815cd3e65ec02113",
+        "main_sha": "11d09c74925a22a35e2c99e1eb24ee5bc10a1bac",
+        "research_sha_if_divergent": "e320b24aadb22748e7cd6e985e4acb75d1c14e30",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/mn2-study-bojjhanga-index.json",
+        "status_in_research": "modified",
+        "base_sha": "1aa93094b087f0f828cc4649fa044b8690c8990f",
+        "main_sha": "1d3d8cb5b53e29ea5a86a94973cc801fd47d5fae",
+        "research_sha_if_divergent": "9f59d35a096c87566e29269163c76b021d95cd7e",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/mn2-study-manasikara-index.json",
+        "status_in_research": "modified",
+        "base_sha": "c1948d0af4b7682b36c47648847a414de1a68d08",
+        "main_sha": "c1948d0af4b7682b36c47648847a414de1a68d08",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "assets/language/sv/mn2.json",
+        "status_in_research": "modified",
+        "base_sha": "5b91e6115f0e341b7bd95872b0b33cccf1b2224e",
+        "main_sha": "f6ec157f4a41d3fb02f4a003d679e5df10a5ca2b",
+        "research_sha_if_divergent": "6509992dda41d1f0ff5a8dc6ee1e7fc4334ea2e2",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/nibbana.json",
+        "status_in_research": "modified",
+        "base_sha": "a160f20e9faf6f0e222acf626a73b9f8430a5789",
+        "main_sha": "8811ac445d5d24810e521d1227929b9b34b3e040",
+        "research_sha_if_divergent": "ce2bff71b73d42ac31724598bc2988491584368a",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/one-path-many-perspectives.json",
+        "status_in_research": "modified",
+        "base_sha": "035b403280ffa96787104f8b73c54193a0b95fe8",
+        "main_sha": "3d6a9586023b2e68c3566cf3cd55d8de189ddf81",
+        "research_sha_if_divergent": "d63a467991fda93d8f323bfbf8897ad6ac56f39c",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/research.json",
+        "status_in_research": "modified",
+        "base_sha": "d691eeff0e13db117211ee5305d63189d64dd801",
+        "main_sha": "9f0cc7368610b6e625845a0550b63e63dcce5896",
+        "research_sha_if_divergent": "a05c2e3f1cb9858d788b2668d7dd0afb8f1a2cde",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/satipatthana-sanskrit.json",
+        "status_in_research": "modified",
+        "base_sha": "121d70affaf6035a5b65fcdc325abd1316099157",
+        "main_sha": "121d70affaf6035a5b65fcdc325abd1316099157",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "assets/language/sv/satipatthana.json",
+        "status_in_research": "modified",
+        "base_sha": "d7aee451e0cb4b507c76992a1b4a354c42f0f699",
+        "main_sha": "cea399b6b90565a4d1fd5a74ce66de885c9cbcb9",
+        "research_sha_if_divergent": "eada1beb86dae3b8b23d9bac168be1c6baf599e1",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/source-context-audit.json",
+        "status_in_research": "modified",
+        "base_sha": "ba72ab8538891d29d33be77cadb30a4cf58c3c2a",
+        "main_sha": "13ed8d44f26f1a51192b4fad99a76999df3fc1df",
+        "research_sha_if_divergent": "4f4dff2c34f8671449d960a29fe52a9f1477957e",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/speech-in-early-buddhism.json",
+        "status_in_research": "modified",
+        "base_sha": "910f36ce1b5af9b84f98c440c679cf8b734a683c",
+        "main_sha": "b21f3f9744a80d885edd3225432f9c92ae989f4e",
+        "research_sha_if_divergent": "3eba745a54d15062a20957ec199d3794189d2af6",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/texts-mn22.json",
+        "status_in_research": "modified",
+        "base_sha": "eca177decdd9f67fcf074625b0d16ab98af0c527",
+        "main_sha": "eca177decdd9f67fcf074625b0d16ab98af0c527",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "assets/language/sv/themes-vinaya-community-and-seclusion.json",
+        "status_in_research": "modified",
+        "base_sha": "69edb868fc3a4f7ca21d69b2749fda6be7fe01b3",
+        "main_sha": "fb80ef35feb3976b1d67f03e9e5e270bc151fe0f",
+        "research_sha_if_divergent": "69ee049c1fcc3b3c533030a9a55906518be15412",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "assets/language/sv/viriya.json",
+        "status_in_research": "modified",
+        "base_sha": "0fd6a57e09209df41adc92c3c581e11b7574b59c",
+        "main_sha": "0bd899f019181fac0dcb7bdd31df50e1bd47c0fd",
+        "research_sha_if_divergent": "5fd5cf995c94ffd8635f6b71ed14d23cbdd4b9c2",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "ethical-purification-in-early-buddhism-research.html",
+        "status_in_research": "modified",
+        "base_sha": "d15b434a250ffc281a86e504585440ef17c5b0de",
+        "main_sha": "0cd21f63c8885271e128078719673bb53a7ee7e1",
+        "research_sha_if_divergent": "731b7a46c316e377e6f563c9c85d362d166e7786",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "ethical-purification-in-early-buddhism.html",
+        "status_in_research": "modified",
+        "base_sha": "96935c939ceebf9ba4d39994e77ca52e99df8c8b",
+        "main_sha": "98c51d94324ab99ee862b653342b92894c7f6068",
+        "research_sha_if_divergent": "89242f1a8f7e6b4a9fc3b45d35e3327f231c2a2d",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "ethical-purification-to-jhana.html",
+        "status_in_research": "modified",
+        "base_sha": "05a087f5f381858732930db44dbedce90a0d1eba",
+        "main_sha": "14be05ceb1f57a743e8c545c71068a990d3456b3",
+        "research_sha_if_divergent": "03229ca4344774db94c746ffc298cf74184f2b17",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "from-the-gross-to-the-subtle.html",
+        "status_in_research": "modified",
+        "base_sha": "93aca85d8f318fa3c0cb2168f4e4d162a3b401e2",
+        "main_sha": "7ad08f98339af53aded26cb6eae90ecd6ff8dcbe",
+        "research_sha_if_divergent": "b8828646693b32ff5c74812bbabb6c53e41b6641",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "lay-teachings.html",
+        "status_in_research": "modified",
+        "base_sha": "8abd6057f85350be05a8957789dd06a783df789d",
+        "main_sha": "ccae5cefa7a7cfc6d14daf91fdf18caadf5f829f",
+        "research_sha_if_divergent": "efa82bfe98ffd8dc01ae45a1e7c89342741a203b",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "one-path-many-perspectives.html",
+        "status_in_research": "modified",
+        "base_sha": "56909ea95b25f33759c36c16dc47981e5a7b1c49",
+        "main_sha": "32e292e65ab2982a61691d3f711af365e329e086",
+        "research_sha_if_divergent": "0b8f86fcbdfc8635b0140f271fb39697dc69b313",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "research.html",
+        "status_in_research": "modified",
+        "base_sha": "74d99135ded5393e54b1425b29f312ea64189e5f",
+        "main_sha": "a677ccd7f76d085da97b261221ce1e1b9904cdae",
+        "research_sha_if_divergent": "2f92f415fe815f85b6d9b64172095fd15eaa91fd",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "speech-in-early-buddhism.html",
+        "status_in_research": "modified",
+        "base_sha": "ce4001becebef3dde8e5320ee7fa41b8f0ce0d28",
+        "main_sha": "9280cf8ec0e27d28d6e1912a5d59c84bb337bcd0",
+        "research_sha_if_divergent": "703a7644f8e1361825d5c0d4b7018327a9cbbd9e",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/anatta/index.html",
+        "status_in_research": "modified",
+        "base_sha": "20bc0c866fa3328abc11e9c6b3267207d7f89f39",
+        "main_sha": "0e23074e235de0416c20ca6b2cb786bf2a6dda93",
+        "research_sha_if_divergent": "ca3f7c24ae8dc7fa7fb6d47aeeb0b6356fa1fb40",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/anicca/index.html",
+        "status_in_research": "modified",
+        "base_sha": "256557c52ebd04b3eb1f8a9a11c76b2149850a71",
+        "main_sha": "2712f3402d813bdf2f0f4b21efb3e894f8882336",
+        "research_sha_if_divergent": "27134090a7c4188a37d80da6c82cf42a2e18f8e3",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/anusaya/index.html",
+        "status_in_research": "modified",
+        "base_sha": "2438e31347242bbcc85d9aedf6d169e8cf2f7088",
+        "main_sha": "2e746c05f70fd662688eaaea225b9b93804668b0",
+        "research_sha_if_divergent": "0d3554f100ec29e3df7a48670bc2e6ed6f7a4100",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/bhava/index.html",
+        "status_in_research": "modified",
+        "base_sha": "fcc0c8bdd1d354d55bb64cf8166469fd45e5aefc",
+        "main_sha": "e37e517ac95c66c25e8d86a2b175c0ab04ac2eca",
+        "research_sha_if_divergent": "b9501dad141bc3dc2ffcb9f1858c7d5d3eb091ff",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/bojjhanga/index.html",
+        "status_in_research": "modified",
+        "base_sha": "716975c1a8e9fe235c7b88631bb0394c0fe31bbb",
+        "main_sha": "b53cf1711767147af328fd8b0e6e2ebdb2c2d162",
+        "research_sha_if_divergent": "e4e7f1f5702cc1b0a584d45b1b801d3bee12c6f9",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/ethical-purification-witness-review.html",
+        "status_in_research": "modified",
+        "base_sha": "48bc286c9de5c2db05f6d07c4eb9055c45b3fb47",
+        "main_sha": "428a77003f0ea7a168e6a21b007f1a09359710db",
+        "research_sha_if_divergent": "94436eb69ac513de6584c891cf15b76ab7e63a4a",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/jhana/index.html",
+        "status_in_research": "modified",
+        "base_sha": "0b11647b87fc72820006e7c63e1b927e6b0f22e4",
+        "main_sha": "42d33d62f7f5a562ee4b14e671763867b9fdaa3d",
+        "research_sha_if_divergent": "b0321e68d5cd4f456ba89f283c172ed3e3b688d7",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/manasikara/index.html",
+        "status_in_research": "modified",
+        "base_sha": "5b6db6aff001e6b33b15dd435e157864f8dd4ecd",
+        "main_sha": "5b6db6aff001e6b33b15dd435e157864f8dd4ecd",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "study/nibbana/index.html",
+        "status_in_research": "modified",
+        "base_sha": "ca5fa88131ce584c613b44c7c502f921a266bc58",
+        "main_sha": "ef3ac82215ac3a07e4ac1093125f7903230db001",
+        "research_sha_if_divergent": "d450a70e5f35a3a35ab28174719a6b18bab498ef",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/pamojja/index.html",
+        "status_in_research": "modified",
+        "base_sha": "9cf431aa18243a54daf8940ad8cc9b9fccc592f9",
+        "main_sha": "961359028ce03a8d2c4f47aeb1bdc5fb19abf500",
+        "research_sha_if_divergent": "7183bb32bed044e1bde9ad4e2f6bd22c9fd35a44",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/paticcasamuppada/index.html",
+        "status_in_research": "modified",
+        "base_sha": "da5d0de36de8d47c8d1b8d1b1cadca2e819d169c",
+        "main_sha": "ca733049e219391818730c6a4fc13182838bf9d7",
+        "research_sha_if_divergent": "58114f0980490d33f3f05f3471f4c58bc1e91aac",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/satipatthana/index.html",
+        "status_in_research": "modified",
+        "base_sha": "5beed813548e15c4612955fe872c6a49be2dc13f",
+        "main_sha": "0b5021c5ad83674b2124771c6ab423eec259aae2",
+        "research_sha_if_divergent": "05a934cc578746076b90c2ede5f80f30b36c49fd",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/satipatthana/sanskrit.html",
+        "status_in_research": "modified",
+        "base_sha": "b85244eec30bddd75fd0ca4a1599f8186fd6f62f",
+        "main_sha": "b85244eec30bddd75fd0ca4a1599f8186fd6f62f",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "status_in_research": "modified",
+        "base_sha": "3efecbbce1de715f8bba0bfb47fcf3fcb2434982",
+        "main_sha": "b92c3af1ec31092724bfb751e03f89eb20f5ae94",
+        "research_sha_if_divergent": "12919282d9202b742c990194ef268d2e5ea62ee2",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/upadana/index.html",
+        "status_in_research": "modified",
+        "base_sha": "c8fcbc90e93d1ebf435356c26a90b744b091b799",
+        "main_sha": "a2068af59b4faf17e4755603748548815e29340c",
+        "research_sha_if_divergent": "9a9d66aa2e99928fc05108403982facadf88291e",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/viraga/index.html",
+        "status_in_research": "modified",
+        "base_sha": "accbde3ebb86e11f3b6460e6058c16658c59a2d7",
+        "main_sha": "2dae91ef1fefa85f53e4a080b6fec0e2770ad03a",
+        "research_sha_if_divergent": "f0b1dc56c2eae3cee78d1bd68b398109e1d78bed",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "study/viriya/index.html",
+        "status_in_research": "modified",
+        "base_sha": "1d16976c53e226f9679233d539923c6468a58ce7",
+        "main_sha": "8954d98dfcaf3dece0a5d541c444aef66143ca22",
+        "research_sha_if_divergent": "376847e74b3fcbb2d3c1bfbcbd71f2cd35834b87",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "texts/an10.219.html",
+        "status_in_research": "modified",
+        "base_sha": "11162f4286bcb79f467bac22c9e24e9e7316432d",
+        "main_sha": "e777d4ef1ac3fee3842b71ff14f74d6be969c525",
+        "research_sha_if_divergent": "4cb9faf5b652b358ab345f0ffcefbafa96641e6f",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "texts/mn2.html",
+        "status_in_research": "modified",
+        "base_sha": "605ac84d31c56a72258d83ab9770b5ed7042d89d",
+        "main_sha": "3d055d4e2531b92ac4cc4611c5997f85de2ab166",
+        "research_sha_if_divergent": "5fa275f1ee993eb68e4fbaf36fbf46f92195e13e",
+        "disposition": "inspect true three-way merge"
+      },
+      {
+        "path": "texts/mn22.html",
+        "status_in_research": "modified",
+        "base_sha": "18bba4e8e5a630ff58579592517db42e312954e0",
+        "main_sha": "18bba4e8e5a630ff58579592517db42e312954e0",
+        "research_sha_if_divergent": null,
+        "disposition": "main unchanged relative to common ancestor"
+      },
+      {
+        "path": "themes/vinaya/community-and-seclusion.html",
+        "status_in_research": "modified",
+        "base_sha": "694cd56f2a279df9aa9f019a3d2410ed5a3b1d50",
+        "main_sha": "85c5163d3aea8ba4626b1945e3a67078c0a3f7be",
+        "research_sha_if_divergent": "6358051233c796e8c986a455d2c48745ba02b9c3",
+        "disposition": "inspect true three-way merge"
+      }
+    ]
+  },
+  "critical_review": {
+    "distinctions_fragment": "Main inserted two CO-10 Brahmajāla paragraphs and backlinks; no base lines removed. Integrate exact inherited paragraphs while using pinned main-file links until full branch reconciliation restores local backlinks.",
+    "research_fragment": "Main added one precise later AKBh/MN2 note; no base lines removed. Existing head already has broader bounded MN2 source review; retain scope and provenance.",
+    "swedish_locale": "3 main-only string additions, 185 research-only string changes, zero incompatible same-key changes in snapshot. Reuse 3 prior translations plus new bilingual scoped paragraphs."
+  },
+  "source_records": [
+    {
+      "path": "_maintainers/reviews/gross-to-subtle-family-review-20270102.json",
+      "git_blob": "a0318a16be227bb3539f624ec9cf3ada6b08a781",
+      "revision": "b06abfa7f2a0c7c623d181dd774e97c329953936"
+    },
+    {
+      "path": "_maintainers/reviews/gross-to-subtle-order-controls-20270102.md",
+      "git_blob": "155326d4b148b54676238f2bb6bb4f3dc533e5ab",
+      "revision": "b06abfa7f2a0c7c623d181dd774e97c329953936"
+    },
+    {
+      "path": "_maintainers/reviews/gross-to-subtle-aggregate-crosswalk-20270102.md",
+      "git_blob": "5270abbc323e54875c154d8e692ca79d6524d4aa",
+      "revision": "b06abfa7f2a0c7c623d181dd774e97c329953936"
+    },
+    {
+      "path": "_maintainers/jhana/parallel-inventory-20261227/review-brahmajala-olalde-rico-20270102.md",
+      "git_blob": "f37922cbd34226606bc7656467159d1eb2a5ecc6",
+      "revision": "b06abfa7f2a0c7c623d181dd774e97c329953936"
+    }
+  ],
+  "findings": [
+    {
+      "status": "reused EBS owner review, not newly direct",
+      "sources": [
+        "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/b06abfa7f2a0c7c623d181dd774e97c329953936/_maintainers/reviews/gross-to-subtle-aggregate-crosswalk-20270102.md",
+        "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/b06abfa7f2a0c7c623d181dd774e97c329953936/_maintainers/jhana/parallel-inventory-20261227/review-brahmajala-olalde-rico-20270102.md",
+        "https://edoc.ub.uni-muenchen.de/30799/1/Olalde_Rico_Liudmila.pdf",
+        "https://suttacentral.net/dn1/pli/ms#3.20.1"
+      ],
+      "description": "The independent EBS Jhāna/DN 1 review also supplies a sharper test of the relation between refinement and self-making. Sanskrit Dīrghāgama 47, folio 453r3–6 (§47.12.4–10; Olalde Rico 2022, pp. 223, 303a), reports a view of self attaining present nirvāṇa, with an abbreviated progression through the fourth dhyāna. The fourth-dhyāna term is legible, but parts of the attainment verb and present-nirvāṇa phrase are editorially supplemented. Compare DN 1:3.20–24, which preserves the separate jhāna descriptions, and Weller's Tibetan and D 4094 synoptic columns (§191d–f; pp. 301b–303b), which preserve the abbreviated progression. This is a reported view, not the Buddha's endorsement that refined self-experience or jhāna alone is liberation. It also does not imply that jhāna necessarily creates identity: the problem is taking the attainment as self or final release. The evidence is reused from a previous EBS original-language edition review, not a new inspection of physical manuscripts; missing intermediate formulas are not reconstructed."
+    },
+    {
+      "status": "reused EBS CO-10 crosswalk",
+      "description": "DN 1:2.13, DĀ 21 T I91a6–10, T21 T I266c1–8 and Up 3.050 D4094 ju145b.5–146a.4 transmitted different reported partial-eternalist views. SN12.61:2–4 observes the arising/ceasing of mind; no permanent observer or mandatory aggregate order follows. DĀG47 does not preserve the focal partial-eternalist section; SHT VI1356 and related concluding remnants do not supply it."
+    },
+    {
+      "status": "reused EBS direct review of later carrier, not additional complete early parallel",
+      "description": "AKBh GRETIL 82.27–83.02, 133.20–23 and 471.19–21 and T1558 XXIX 30a20–22, 49a06–11, 156b25–27 / T1559 XXIX 188b01–03, 205c26–206a02, 307c26–28. Explicit later quotation 133.26–134.02 is closer to SN12.20. No 1967 print apparatus collation, no doctrinal reliance on host."
+    }
+  ],
+  "limitations": [
+    "Executor offline; two shell recovery attempts failed. Six accessible IIIF routes and nine exact Kṣudrakavastu loci remain open as previously recorded. No new image or direct original witness reviewed.",
+    "No full three-way merge, template execution, visual final review or actual publication. 56 divergent paths must be reconciled against current main with no overwrite; pinned main links are temporary in research draft. Main had not acquired this research branch in comparison.",
+    "39 original families / 314 family assignments / 310 unique directed triples unchanged. DĀG47 and DN1 comparison supplemental contextual evidence, not an added frozen family."
+  ],
+  "next": [
+    "Recover executor; resume exact Tibetan image collations.",
+    "Reconcile 56 paths with three-way merge using checked base/current heads, restore local backlinks from integrated main and verify tests; do not overwrite concurrent research.",
+    "Final editorial review, publication, live verification."
+  ]
+}
