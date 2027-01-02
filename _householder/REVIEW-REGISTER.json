@@ -3,7 +3,7 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "All twenty bilingual chapter scoped audits recorded; series-wide open witness and edition inventory, editorial QC and live deployment remain.",
+  "checkpoint": "Twenty chapter scopes classified; 32 restricted catalogue rows still flagged. Static shared-renderer and localization reconciliation completed for all 22 outputs and 21 Swedish locale files; source propagation gaps in chapters 4 and 6 repaired. Final narrative/editorial and live checks pending.",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained. Kd16 chapter 18 scope is Sudatta's first encounter; 12 other loci remain listed but excluded from global bounded candidates where no other chapter seed applies.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
@@ -17,7 +17,8 @@
     "excluded_other_dn33_list_loci": 147,
     "excluded_other_mn60_loci": 50,
     "excluded_other_dn3_loci": 49,
-    "excluded_other_kd16_loci": 12
+    "excluded_other_kd16_loci": 12,
+    "series_flagged_catalogue_pairs": 32
   },
   "chapters": [
     {
@@ -110,7 +111,7 @@
       ],
       "final_audit": "bounded-40-of-41-catalogue-relations-dispositioned-one-open-additional-quotation-leads",
       "final_audit_reference": "_householder/reviews/01-source-audit-20270102.json",
-      "latest_scope_note": "Direct original-language source review: EBS archived primary corpus (Bilara revision f77b67d6433076bbde3649d0a7c733ca8ed5b49c and sc-data revision 9bb38e61575182ffecc36158a3a49655cdc4a6c5); Pāli DN 31, AN 8.54, AN 8.55, AN 8.75, AN 4.62, SN 55.5; Chinese DĀ 16, MĀ 135, T 16, T 17, SĀ 91, SĀ² 91 and SĀ 843. AN 8.75 repeats the eight qualities and closing verse of AN 8.54, not the entire dialogue. SĀ² 91 combines learning and wisdom. The final audit reuses the documented EBS printed-edition reviews of SHT sutta 43 and SF 100 (Matsuda 1996), and the joined Schøyen leaf MS 2379/45 + 2376/36. The damaged Sanskrit passages support reciprocal duties and economic prudence but differ in detail; editorial supplements are not independent testimony. SHT XI 4589 + 4675a (p. 136, Rc–e) was additionally checked in the published transcription: it preserves parts of the opening, not a complete discourse. Mahākarmavibhaṅga §32-b preserves a citation of reciprocal parental duties (Lévi p. 56; Kudo 2004 p. 108), not another independent early discourse. Two further possible citations remain to be checked. SF 23 (Enomoto 1997:95) has been bibliographically located but its original fragment has not been retrieved. Of 41 direct registered relation pairs, 40 have bounded dispositions and one remains open; this is not a census of all surviving texts. The catalogue lists no parallel for AN 4.62, which does not establish that none exists. The coverage remains provisional pending remaining leads and series-wide review. No modern meditation system or later commentary is used as the basis of the narrative."
+      "latest_scope_note": "Direct original-language source review: EBS archived primary corpus (Bilara revision f77b67d6433076bbde3649d0a7c733ca8ed5b49c and sc-data revision 9bb38e61575182ffecc36158a3a49655cdc4a6c5); Pāli DN 31, AN 8.54, AN 8.55, AN 8.75, AN 4.62, SN 55.5; Chinese DĀ 16, MĀ 135, T 16, T 17, SĀ 91, SĀ² 91 and SĀ 843. AN 8.75 repeats the eight qualities and closing verse of AN 8.54, not the entire dialogue. SĀ² 91 combines learning and wisdom. The final audit reuses the documented EBS printed-edition reviews of SHT sutta 43 and SF 100 (Matsuda 1996), and the joined Schøyen leaf MS 2379/45 + 2376/36. The damaged Sanskrit passages support reciprocal duties and economic prudence but differ in detail; editorial supplements are not independent testimony. SHT XI 4589 + 4675a (p. 136, Rc–e) was additionally checked in the published transcription: it preserves parts of the opening, not a complete discourse. Mahākarmavibhaṅga §32-b preserves a citation of reciprocal parental duties (Kudo 2004 pp. 108–109, absent in manuscript B). Two further related loci have now been checked: §32-j on parents' five expectations of a son (Kudo 2003 pp. 54–55; 2004 pp. 118–119, note 35), closer in wording to AN 5.39 than DN 31 §28, and §32-j on teachers' compassionate instruction (Kudo 2004 pp. 126–127, 225–227, note 47), with an additional separate leaf D. The latter speaks of teaching toward nirvāṇa, whereas DN 31 §33 and DĀ 16 (T I 72a22–25) name the path to heaven. These are later quotation carriers with variant wording, not additional complete early discourses, and their ancient household expectations do not make parenthood a requirement or establish a hierarchy of spiritual capacity. SF 23 (Enomoto 1997:95) has been bibliographically located but its original fragment has not been retrieved. Of 41 direct registered relation pairs, 40 have bounded dispositions and one remains open; this is not a census of all surviving texts. The catalogue lists no parallel for AN 4.62, which does not establish that none exists. The coverage remains provisional pending remaining leads and series-wide review. No modern meditation system or later commentary is used as the basis of the narrative."
     },
     {
       "chapter": 2,
@@ -273,7 +274,7 @@
       ],
       "final_audit": "interim-153-pairs-printed-sht-and-pali-reaudit",
       "final_audit_reference": "_householder/reviews/02-source-audit-20270102.json",
-      "latest_scope_note": "Direct review of relevant Chinese EĀ 50.6, SHT IV 32 printed fragments 41–57 (pp.134–142; gati fr.43–54), updated Dhamma-eye formula comparison, reuse of Tibetan Toh333 and SHT1161 EBS reviews. No complete Sanskrit list recoverable, further MN56/MN12 leads open. Direct reading of SHT IV412 fr17–21 pp35–46 and D4094 ju246a.6–248b.2 checks opening/later debate, not the gradual discourse. Tibetan negative anomaly and remaining individual SHT/SF leads open. Direct printed SHT III804/872/1007, VI1291/1302/1522, VIII1802/1913, IX2047/2932 and SF72 now checked; III804 and IX2047 negative wording agrees with MĀ133. SĀ612, SN12.21–22, SN52.15–24, T13 and T780a checked at actual loci; T780a preface, T757 600a outside registered anchor. At that checkpoint X4193, SF leads and independent Tibetan edition remained open. All twelve Upāli SHT entries now directly read in print (X4193 earlier debate, same manuscript as VIII1913); MN12 SHT IV500 fr5, V1102 and related Daśabalasūtra I VI1543/1564, IX2018+2019/2066/2162 also directly read. All eleven inherited Pāli relation pairs directly reaudited. SF editions and independent Tibetan comparison remain open; do not infer whole SHT witness coverage."
+      "latest_scope_note": "Direct review of relevant Chinese EĀ 50.6, SHT IV 32 printed fragments 41–57 (pp.134–142; gati fr.43–54), updated Dhamma-eye formula comparison, reuse of Tibetan Toh333 and SHT1161 EBS reviews. No complete Sanskrit list recoverable, further MN56/MN12 leads open. Direct reading of SHT IV412 fr17–21 pp35–46 and D4094 ju246a.6–248b.2 checks opening/later debate, not the gradual discourse. Tibetan negative anomaly and remaining individual SHT/SF leads open. Direct printed SHT III804/872/1007, VI1291/1302/1522, VIII1802/1913, IX2047/2932 and SF72 now checked; III804 and IX2047 negative wording agrees with MĀ133. SĀ612, SN12.21–22, SN52.15–24, T13 and T780a checked at actual loci; T780a preface, T757 600a outside registered anchor. At that checkpoint X4193, SF leads and independent Tibetan edition remained open. All twelve Upāli SHT entries now directly read in print (X4193 earlier debate, same manuscript as VIII1913); MN12 SHT IV500 fr5, V1102 and related Daśabalasūtra I VI1543/1564, IX2018+2019/2066/2162 also directly read. All eleven inherited Pāli relation pairs directly reaudited. SF editions and independent Tibetan comparison remain open; do not infer whole SHT witness coverage. Six related T757 awakening narrative pairs now dispositioned (five direct comparisons, one prior printed SHT28 comparison). SF91 and SF96 are different leaves of Dunhuang MS3510 according to catalogue, not independent recensions; original editions still open."
     },
     {
       "chapter": 3,
@@ -722,7 +723,7 @@
       ],
       "final_audit": "bounded-52-of-52-catalogue-pairs-dispositioned",
       "final_audit_reference": "_householder/reviews/04-source-audit-20270102.json",
-      "latest_scope_note": "Direct Pāli fear group with AN9.28 and SN55.29 monastic adaptations, SĀ845/846 and SĀ1044. Previously verified other pairs reused with bounded scope. No unclassified catalogue pairs for registered seeds; no claim exhaustive global precept formula collation."
+      "latest_scope_note": "Direct Pāli fear group with AN9.28 and SN55.29 monastic adaptations, SĀ845/846 and SĀ1044. Previously verified other pairs reused with bounded scope. No unclassified catalogue pairs for registered seeds; no claim exhaustive global precept formula collation. Subsequent AN 5.171–174 propagation reconciled into source; see static quality and chapter audit."
     },
     {
       "chapter": 5,
@@ -962,7 +963,7 @@
       ],
       "final_audit": "bounded-38-of-38-pairs",
       "final_audit_reference": "_householder/reviews/06-source-audit-20270102.json",
-      "latest_scope_note": "Not every repeated formula or name identifies the same discourse. SĀ1039 differs in location, ritual details, ending. Right speech is not mere silence; AN4.183 evaluates increase/decrease of unwholesome and wholesome qualities. MN58 rejects true but unbeneficial speech while allowing timely true beneficial unwelcome speech. No unclassified registered pair. Later carrier variant and Sanskrit manuscript photographs remain beyond bounded evidence; thematic speech study retains its own open witnesses."
+      "latest_scope_note": "Not every repeated formula or name identifies the same discourse. SĀ1039 differs in location, ritual details, ending. Right speech is not mere silence; AN4.183 evaluates increase/decrease of unwholesome and wholesome qualities. MN58 rejects true but unbeneficial speech while allowing timely true beneficial unwelcome speech. No unclassified registered pair. Later carrier variant and Sanskrit manuscript photographs remain beyond bounded evidence; thematic speech study retains its own open witnesses. Subsequent AN 5.167/SĀ 497 propagation reconciled into source, explicit regret variant added; see static quality and chapter audit."
     },
     {
       "chapter": 7,
@@ -1558,7 +1559,7 @@
       ],
       "final_audit": "bounded-57-of-62-focal-catalogue-relations-dispositioned-5-open-149-nonfocal",
       "final_audit_reference": "_householder/reviews/11-source-audit-20270102.json",
-      "latest_scope_note": "Bounded chapter audit: of 211 direct catalogue relation pairs triggered by the chapter seeds, 149 point to other lists in DN 33 rather than the six recollections and are separately recorded, not silently counted as reviewed. Of the 62 focal or whole-text candidate pairs, 57 have documented dispositions; five remain open, concerning the SF 149/SF 253 shared composite's separate print apparatus, SF 62 and uncertain fragment assignments in SHT Sutta 10 and 22. Prior edition-locus checks for the 15 and 10 SHT entries were reused; SHT IX 2538 printed pp. 230–231 was rechecked directly and preserves sense-field fragments, not the six-recollection list. Pāli and received Chinese readings are checksum-matched; the previously reviewed later carriers remain separate. No full manuscript collation or exhaustive survey is claimed. The Teacher's departure is an illustrative situation inspired by the Mahānāma accounts, not a historical assertion about these fictional characters or an invented canonical quotation.",
+      "latest_scope_note": "Bounded chapter audit: of 211 direct catalogue relation pairs triggered by the chapter seeds, 149 point to other lists in DN 33 rather than the six recollections and are separately recorded, not silently counted as reviewed. Of the 62 focal or whole-text candidate pairs, 57 have documented dispositions; five remain open, concerning the SF 149/SF 253 shared composite's separate print apparatus, SF 62 and uncertain fragment assignments in SHT Sutta 10 and 22. Prior edition-locus checks for the 15 and 10 SHT entries were reused; SHT IX 2538 printed pp. 230–231 was rechecked directly and preserves sense-field fragments, not the six-recollection list. Pāli and received Chinese readings are checksum-matched; the previously reviewed later carriers remain separate. No full manuscript collation or exhaustive survey is claimed. The Teacher's departure is an illustrative situation inspired by the Mahānāma accounts, not a historical assertion about these fictional characters or an invented canonical quotation. SHT VI1414 printed pp127–128 directly read: unidentified fragment, no six-recollection list; identity remains uncertain.",
       "scope_excluded_other_list_relations": 149
     },
     {
@@ -5386,10 +5387,14 @@
     "snp2.14"
   ],
   "localization": {
-    "status": "complete-scope-checked",
+    "status": "complete-static-main-text-and-attributes-checked",
     "files": 21,
-    "main_text_keys": 2369,
-    "live_verification": "42-public-files-http-200-byte-identical-at-pr119-checkpoint; new chapter-01 source edition pending",
-    "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review."
-  }
+    "main_text_keys": 2473,
+    "live_verification": "42-http200-15-exact-27-older-than-pr372-expected; Pages run 53299113140 failed before jobs appeared",
+    "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review. At 65ec6219148f7bdaba46b1de2054a4794a42acca all 21 locales checked and corrected against the reconciled pure-generated pages (2472 scoped unique text keys, 84 scoped attributes), not a live check. Direct HTTPS recheck following PR372 recorded in series-static-quality-20270102.json. 15/42 matched current expected hashes, 27 did not. No live current revision claim. Subsequent chapter 11 print-source paragraph has matching Swedish key; static prior count +1. Recent public verification is against PR372, not the subsequent chapter 11 change.",
+    "main_attribute_keys": 84
+  },
+  "series_supplement": "_householder/reviews/series-source-audit-20270102.json",
+  "series_additional_witness_register": "_householder/reviews/series-additional-witnesses-20270102.json",
+  "static_quality": "_householder/reviews/series-static-quality-20270102.json"
 }

@@ -286,3 +286,33 @@ SF285 Wille2002 pp17–24 exact print access resolved by True Dhamma owner, boun
 
 ### Integrated-path #90 checkpoint 40 — four truths as practical orientation
 G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/SĀ407 redirect thought and talk toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness/seclusion for truth knowledge. SN56.30 mutual entailment, SN56.32/SĀ397 and SĀ435 differing gradual penetration forms. Relations: practical orientation, cultivation support and diagnostic interdependence; no universal timing, sequence, exclusive object or erasure of distinct tasks. IP-137.
+
+
+### Integrated-path #90 checkpoint 44 — Tibetan impermanence and learning
+IP-139 D4060 shi22a5–23a3 partial quotation matches SĀ270 eight ordered similes/six abandoned items; SN22.102 different lists; quotation does not preserve closing aggregate contemplation instructions. IP-140 D318/T97/T98 learning toward confidence, joy, collectedness and removal of doubt; D4060 paired list excerpt omits sequel; later efforts/conduct/questions distinguish from passive acceptance. Contextual functional links, not identity or new universal sequence. Owner ethical-purification review; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 47 — Arthavistara differentiated cultivation
+IP-141 owner D318/T97/T98 and bounded Or.15003/323, Or.15007/71, Hoernle 172/172a. T97 lists breathing, unattractiveness, four establishments and four truths together; other versions differ. Ethical recollection/gladness/collectedness and ten non-trainee factors connected, not AN10.2 fixed timetable. Or.15007/71 partial, no full sequence. Relations functional support/differentiation, neither identity nor avoidance of deliberate cultivation. Exact remaining edition inventory pending owner; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 48 — further bounded Arthavistara Sanskrit evidence
+IP-142 four indexed printed-transcription readings Or.15007/211,334,540,570 (BLSF III.1 pp63,98,141,149–150), no PDF/facsimile access. Partial learning, cultivation, happiness, thorn, mortality and renewed existence; adjacent Daśottara/Saṅgītisūtra portions not AvDh. No complete reconstructed sequence, new graph edge, or grade. Remaining 21 owner leads open.
+
+
+### Integrated-path #90 checkpoint 49 — bilingual Arthavistara
+IP-143 revised TT VIII G Blatt A/B/C printed original transcriptions Hartmann–Maue1996 pp155–161, visually checked key pages. U6862a Vc partial Sanskrit plural establishment term; whole four/cultivation phrase supplied by comparative locus. Other damaged leaves preserve ethical reflection, impediments, joy and painful renewed existence; variant/abbreviated sequences, not identical lists or techniques. IP-144 exact catalogue access dispositions; no new graph edge or grade.
+
+
+### Integrated-path #90 checkpoint 50 — recovered Arthavistara conclusion
+IP-146 directly read published F Phug brag na338r6–338v6 (Alekseev2024 p39 table1), linking acquired non-trainee qualities, bodily formation purification, mind/wisdom release, non-accumulation through five named sense objects and cessation without reconnection. Later PK preserves conclusion; later MK stops before it. No satipaṭṭhāna or twelve-link chain in this excerpt, no new graph identity or grade. IP-145: all scoped catalogue/access leads dispositioned, exact missing originals recorded; broader discovery not exhausted.
+
+
+### Integrated-path #90 checkpoint 51 — owner reconciliation and reader audit
+IP-147 corrects SHT VII1699 to bounded (earlier SAT/ANA owner edition reading), adds overlapping IX3058, revised Wille catalogue and bounded Hartmann1992 p317 secondary quote. Distinct Chinese lists and Tibetan unnumbered establishment clause support coordinated cultivation, not identical methods or obligatory order. Non-trainee/ten-dwellings relation is bounded; Pāli five hindrances explicit, AvDh five unspecified. No new graph identity or grade. Reader preserves open synthesis and expandable evidence; no new independent corpus review.
+
+IP-148 CO-10 direct owner contact conjunction/succession controls: SĀ273, SĀ214, SN35.93; Up3.064 already IP-116. Related formulations, differing order; no universal microchronology or new graph identity.
+
+
+### Integrated-path #90 checkpoint 52 — feeling and paired contemplation
+IP-149/150 G20 owner original EBT comparison: Snp3.12 explicitly integrates four truths, paired conditional arising/cessation, and seeing feeling pass at repeated contact; MN137/MĀ163 deliberate ethical-affective supersession and reversed local sequence, MN10 feeling pairs and distinct SN36.31 usage. Contextual support for integrated contemplation/development; no exclusive technique, identity or new graph edge/grade. Exact nine verse relations individually dispositioned, no verified additional nutriment stanza. No reliance on later doctrinal commentary, no independent new manuscript reading.

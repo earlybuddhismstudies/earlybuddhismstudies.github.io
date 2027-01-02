@@ -342,6 +342,39 @@ def legacy_january2_checkpoint(r):
         'jhana-householder-ethical-fragment-reconciliation-20270102': (
             'c117059ce98c6d80e7ad081092760b656cd11564',
             '3ac5d3ba1e299e5afd733d1a4f27566cc63ac7c789ea8d6c328c97c5e0aab00e'),
+        'an5-201-210-respect-obstructions-and-daily-practice-20270102': (
+            '95f4a9a0877f62621f6e8009c8d1df8df963b279',
+            'da4444e226ec721bb35ff57bf9ccc94103e15615d64f6f3ec728d6ffc46040f2'),
+        'd4060-arthavistara-listening-20270102': (
+            '159347678c06e84a57e882e722ea736808639a8e',
+            'b5749b6ccb7b2b5f7f798c0f46b09468c6f3292655626a5fbeeddba38602db9b'),
+        'arthavistara-fragments-joy-20270102': (
+            '723535c1c55258014c9905643495bf6f241b9213',
+            '8add253ef1ad87c8969723911b5f740cade534d8ab8c0a3210e519f65b096c17'),
+        'an5-211-220-ethical-conduct-patience-and-confidence-20270102': (
+            '50ee491e36dd2957cc50fcc7babf8cb0c503bc9f',
+            '6ac9c4ce1a523c16eb047cb497125283e485c15bc6655b1233e4040bda255603'),
+        'arthavistara-four-london-fragments-20270102': (
+            'df5b7288a83e35e73dba264035d60a97633f0bf3',
+            '6baf791009f8336d2599fcd9bcb1e1c767bdde2dc6bb88e7ccbd10bce0ded251'),
+        'jhana-sf40-quoted-sanskrit-reconciliation-20270102': (
+            'd221fe152e2147e29f780310670a5e07dabbbe56',
+            '444d0de3e1076471df97443b15db8f5f96d8244f96d4a87574b261f8311aceae'),
+        'arthavistara-turfan-inventory-gilgit-20270102': (
+            'd6c6c09e3ed3e8047e6f1ee1b01f68934e199e0f',
+            'cbfc1418cb534f1dd05f75ffab12be974f166aa9e3a99336912edb7ef310e28b'),
+        'd4060-nonretaliation-recollection-ocean-20270102': (
+            '2017a1db2f0275e69df3cf4d21d746a6f9d81be2',
+            'f70ec15ad6238cf0cebe3afef926db4c3888785941839fc0c5426e5e438d35c7'),
+        'an5-221-230-travel-residence-and-household-relations-20270102': (
+            'ab4f329018269fe2e4466ee3b08b18bf21c9562a',
+            '5a954ccd47cd2f16415b7028341c4b631ca22cce931a1a28324665b9286c7fe2'),
+        'd4060-balanced-effort-seed-20270102': (
+            '39083c6e8d860e93a4cb303496dde00a27c94af6',
+            'b1a379469512ac7b3d492779ca446500666aefdd4fda255663013e63293dde1c'),
+        'd4060-final-folio-gradual-discourse-20270102': (
+            '67f9052435d93b4b692fa6897011667bad3568f2',
+            '544d6162b3a5bf9e056c637f3fc99d1c9f8baf3c2afbe38bd12190dfd0c97e19'),
     }
     pin = pins.get(r['id'])
     if (not pin or r.get('revision') != pin[0]
@@ -360,12 +393,16 @@ def legacy_january2_checkpoint(r):
         'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': '342c926d4410877f066c978c4024cefc06efdf3e',
         'd4060-equanimity-faith-20270102': 'ce9282504c09aa417a9b5eb7fe98caa1445583a9',
         'd4060-impermanence-similes-20270102': 'd16d12405be0e94941bd7eb26c070102d7bdaeb7',
+        'd4060-arthavistara-listening-20270102': 'ce4dbca48ad06e30d9cdc0fb99a1467990d8f6b4',
+        'd4060-nonretaliation-recollection-ocean-20270102': 'cec6bc0d17c3f6f3a9027f9f8a473cdf108c76e4',
     }
-    # Three distinct concurrent-edit cases retain mixed snapshots. The original
+    # Four distinct concurrent-edit cases retain mixed snapshots. The original
     # fingerprints exist at 70aa558f / 0d995a9e / fca77b33 respectively;
     # the declared trees preserve their research text with only unrelated
     # AN10.29 / DN16 / Jain comparison additions. See #129 issue comments
-    # for exact comparisons. Keep all original hashes.
+    # for exact comparisons. The Arthavistara joy record includes four
+    # concurrent AN 5.211–220 additions at ab3ad0eb; prior hashes verified
+    # at 7139fe63, 8ff7dfd8, 9518d386 and 64ada45a. Keep all original hashes.
     blob_corrections = {
         'jh-mn102-d294-vinaya-carriers-20270102': {
             'from-the-gross-to-the-subtle.html': 'f0f7ffd48f13fd3d9b06654a7bd889a66142e5f9',
@@ -376,6 +413,12 @@ def legacy_january2_checkpoint(r):
         },
         'd4060-conduct-conflict-conceit-20270102': {
             'ethical-purification-in-early-buddhism-research.html': 'c9fdaefe62da11b6e9683397b7fa8ef2fa9f9988',
+        },
+        'arthavistara-fragments-joy-20270102': {
+            'ethical-purification-in-early-buddhism-research.html': '26f81c2e5fa4825f083ca92d6f4a68828a6697e1',
+            'ethical-purification-in-early-buddhism.html': '56ac5578b95d2914d441789d6e9ecb6762f426be',
+            'assets/language/sv/ethical-purification-in-early-buddhism.json': 'd74d80824f92465ed1317a0d0dafa0dae90e170b',
+            'assets/language/sv/ethical-purification-in-early-buddhism-research.json': '4c09e8fbe8bcd03a5c63e778fba1c4394b16eb02',
         },
     }
     original_blobs = r['blobs']

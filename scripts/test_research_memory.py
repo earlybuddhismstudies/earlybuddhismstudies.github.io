@@ -232,6 +232,17 @@ class Memory(unittest.TestCase):
             'd4060-equanimity-faith-20270102',
             'd4060-impermanence-similes-20270102',
             'jhana-householder-ethical-fragment-reconciliation-20270102',
+            'an5-201-210-respect-obstructions-and-daily-practice-20270102',
+            'd4060-arthavistara-listening-20270102',
+            'arthavistara-fragments-joy-20270102',
+            'an5-211-220-ethical-conduct-patience-and-confidence-20270102',
+            'arthavistara-four-london-fragments-20270102',
+            'jhana-sf40-quoted-sanskrit-reconciliation-20270102',
+            'arthavistara-turfan-inventory-gilgit-20270102',
+            'd4060-nonretaliation-recollection-ocean-20270102',
+            'an5-221-230-travel-residence-and-household-relations-20270102',
+            'd4060-balanced-effort-seed-20270102',
+            'd4060-final-folio-gradual-discourse-20270102',
         }
         revised = {
             'an5-151-160-hearing-preserving-dhamma-20270102': 'ae91e07795558da973b2e097108d0461ea112e93',
@@ -240,6 +251,8 @@ class Memory(unittest.TestCase):
             'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': '342c926d4410877f066c978c4024cefc06efdf3e',
             'd4060-equanimity-faith-20270102': 'ce9282504c09aa417a9b5eb7fe98caa1445583a9',
             'd4060-impermanence-similes-20270102': 'd16d12405be0e94941bd7eb26c070102d7bdaeb7',
+            'd4060-arthavistara-listening-20270102': 'ce4dbca48ad06e30d9cdc0fb99a1467990d8f6b4',
+            'd4060-nonretaliation-recollection-ocean-20270102': 'cec6bc0d17c3f6f3a9027f9f8a473cdf108c76e4',
         }
         corrections = {
             'jh-mn102-d294-vinaya-carriers-20270102': {
@@ -251,6 +264,12 @@ class Memory(unittest.TestCase):
             },
             'd4060-conduct-conflict-conceit-20270102': {
                 'ethical-purification-in-early-buddhism-research.html': 'c9fdaefe62da11b6e9683397b7fa8ef2fa9f9988',
+            },
+            'arthavistara-fragments-joy-20270102': {
+                'ethical-purification-in-early-buddhism-research.html': '26f81c2e5fa4825f083ca92d6f4a68828a6697e1',
+                'ethical-purification-in-early-buddhism.html': '56ac5578b95d2914d441789d6e9ecb6762f426be',
+                'assets/language/sv/ethical-purification-in-early-buddhism.json': 'd74d80824f92465ed1317a0d0dafa0dae90e170b',
+                'assets/language/sv/ethical-purification-in-early-buddhism-research.json': '4c09e8fbe8bcd03a5c63e778fba1c4394b16eb02',
             },
         }
         rows = [r for line in path.read_text().splitlines()
