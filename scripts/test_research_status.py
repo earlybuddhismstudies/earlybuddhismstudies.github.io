@@ -2,7 +2,7 @@ import hashlib
 import json
 import re
 import unittest
-from check_research_status import ROOT, stage, audit
+from check_research_status import ROOT, stage, audit, block
 
 
 class Evidence(unittest.TestCase):
@@ -127,6 +127,54 @@ class Evidence(unittest.TestCase):
                 captured = {}
                 self.assertEqual(stage(item,page,captured), 'finding')
                 self.assertEqual(captured['comparison'], expected['heading']+expected['paragraph'])
+
+
+    def test_nested_sections_keep_later_reviewed_passages(self):
+        passage = '<p id="result">Reviewed <a href="#comparison">finding</a>.</p>'
+        spec = dict(id='result', sha256=hashlib.sha256(passage.encode()).hexdigest())
+        pattern = r'<p id="KEY">.*?</p>'
+        page = ('<section id="research-findings"><section id="new-topic">'
+                '<section id="nested">Other material</section></section>\n'
+                + passage + '</section><section id="elsewhere">Unrelated material</section>')
+        self.assertEqual(block(page, 'research-findings', spec, pattern), passage)
+        # Exact byte and uniqueness verification is still mandatory.
+        with self.assertRaisesRegex(ValueError, 'Recheck changed passage result'):
+            block(page.replace('Reviewed ', 'Changed '), 'research-findings', spec, pattern)
+        with self.assertRaisesRegex(ValueError, 'Missing or duplicate anchor result'):
+            block(page + passage, 'research-findings', spec, pattern)
+
+    def test_nested_section_match_cannot_escape_container(self):
+        passage = '<p id="result">Reviewed finding.</p>'
+        spec = dict(id='result', sha256=hashlib.sha256(passage.encode()).hexdigest())
+        pattern = r'<p id="KEY">.*?</p>'
+        invalid = (
+            '<section id="research-findings"><section>Nested</section></section>'
+            '<section id="elsewhere">' + passage + '</section>',
+            '<section id="research-findings"><section>Unclosed' + passage + '</section>',
+            '<section id="research-findings"></section>'
+            '<section id="research-findings">' + passage + '</section>',
+        )
+        for page in invalid:
+            with self.subTest(page=page):
+                with self.assertRaisesRegex(ValueError, 'Recheck changed passage result'):
+                    block(page, 'research-findings', spec, pattern)
+
+    def test_section_markers_in_comments_and_scripts_are_not_boundaries(self):
+        passage = '<p id="result">Reviewed finding.</p>'
+        spec = dict(id='result', sha256=hashlib.sha256(passage.encode()).hexdigest())
+        page = ('<section id="research-findings">\n<!-- </section> -->'
+                '<script>const text = "</section>";</script>' + passage + '</section>')
+        self.assertEqual(block(page, 'research-findings', spec, r'<p id="KEY">.*?</p>'), passage)
+
+    def test_current_nivarana_finding_retains_exact_previously_reviewed_bytes(self):
+        item = next(r for r in json.loads((ROOT/'scripts/concept-reviews.json').read_text())
+                    if r['concept'] == 'nivarana' and r['base'] == 'an10.20'
+                    and r['witness'] == 'ea46.2')
+        page = (ROOT/'study/nivarana/index.html').read_text()
+        captured = {}
+        self.assertEqual(stage(item, page, captured), 'finding')
+        self.assertEqual(hashlib.sha256(captured['finding'].encode()).hexdigest(),
+                         item['finding']['sha256'])
 
     def test_stale(self):
         with self.assertRaises(ValueError):
