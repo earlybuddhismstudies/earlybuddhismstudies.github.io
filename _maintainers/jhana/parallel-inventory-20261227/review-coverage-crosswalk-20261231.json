@@ -81,8 +81,8 @@
     "routing_classes": {
       "review-record": 755,
       "related-or-bounded-record": 384,
-      "unresolved-or-locator-only": 40,
-      "mixed-review-and-gap-records": 40
+      "unresolved-or-locator-only": 35,
+      "mixed-review-and-gap-records": 45
     },
     "unmatched_source_records": 25
   },
@@ -590,6 +590,11 @@
       "blob": "b34ed078364157183fca5afdc54a61c4f951342b",
       "base_revision": "d68fa41fcdf7bf2fd82002c1d7d38afd53b96195",
       "scope": "Exact DĀ(UH) Academy concordance plus direct later original Sanskrit BLSF Or.15009/642, /148; Or.15007/368 supplementary; joined /693+/91. Reuse verified EBS BLSF nos133/134,136,62/63/67, and tentative SHT III882b later edition. Original Hartmann and SHT prints remain partly open; six locator→mixed, zero gap closure. EBS Speech reader already records 2009 recto 3–8; joined 2015 edition is new bounded context, not a second witness."
+    },
+    "review-hartmann-mps-mahavadana-bhargava-20270102.md": {
+      "blob": "11751fda617af096c645cc7b79bc910b164c4deb",
+      "base_revision": "96470c4e26789519ad3b2319c0d6f07727d49f0b",
+      "scope": "Exact DĀ(UH) identities; new direct BLSF Sanskrit MPS /628 no99, /461 no84, /482 no97; MAV /641 no113 exact p207; Bhārgava /640 no10. Reused EBS Brahmajāla nos14–16 and Kūṭadanta no75. Direct pinned final DN16/Pāli and DĀ2,T5,T6,T7 original narrative comparison. Five locator→mixed, zero old print closures."
     }
   },
   "review_references": [
@@ -8009,6 +8014,62 @@
       "kind": "unresolved-or-locator-only",
       "status": "Anālayo p256 n254 precise source locators I562 p250, VI1392 p113 and secondary correspondence to gradual training; no original printed page accessed. Remains locator.",
       "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "dn16 / sf54",
+      "kind": "mixed-review-and-gap-records",
+      "status": "DĀ(UH) no99 /628 pp433–434 partial numbered attainment and emergence; no84 /461 pp321–322 retreat/perception; no97 /482 p333 path/eighth fragment. Read later actual Sanskrit; older pp166–194 and other items still open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "dn14 / sf56",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Direct BLSF III.1 pp443–444 /641 no113 exact Hartmann p207, MAV7a–e infancy, no surviving numbered dhyāna. Remaining print/items open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "dn24 / sf46",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Direct BLSF III.1 p442 /640 no10; damaged speech and claims extraordinary powers; other nos7–9,11 and older pp70–75 open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "dn1 / sf48",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Academy nos14–16 exact same manuscript IDs as previously direct Olalde Rico pp212–215: /217, Bleu258, joined Petits1400+19+Bleu35. Reused evidence; exact Hartmann pp78–90 print uninspected.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "dn5 / sf52",
+      "kind": "mixed-review-and-gap-records",
+      "status": "EBS Ethical Purification direct owner printed page images BLSF III.1 pp403–404 /580 no75, plus prior exact SHT1290 c plate; no74 and exact pp153–159 original print open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "mn100 / sf63",
+      "kind": "unresolved-or-locator-only",
+      "status": "Academy concordance no147=Or.15009/561 H.149.add.32, exact /501–600 section identified but primary text not accessed.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "mn36 / sf64",
+      "kind": "unresolved-or-locator-only",
+      "status": "Tentative Sātyaka no148 P.S. bleu18.4+81, exact Hartmann pp261–262 and later original not read.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-mps-mahavadana-bhargava-20270102.md",
+      "locator": "mn95 / sf49",
+      "kind": "unresolved-or-locator-only",
+      "status": "Academy no17 P.S. bleu18.2 tentative Caṅkī; no direct exact print or later re-edition verified.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
     }
   ],
   "pairs": [
@@ -10455,9 +10516,10 @@
         "parallel-03.json",
         10
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        488
+        488,
+        1098
       ]
     },
     {
@@ -10929,9 +10991,10 @@
         "parallel-03.json",
         51
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        644
+        644,
+        1096
       ]
     },
     {
@@ -12576,11 +12639,12 @@
         "parallel-05.json",
         63
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
         361,
         362,
-        363
+        363,
+        1099
       ]
     },
     {
@@ -13026,7 +13090,8 @@
       ],
       "routing_class": "unresolved-or-locator-only",
       "refs": [
-        130
+        130,
+        1100
       ]
     },
     {
@@ -14303,7 +14368,8 @@
       ],
       "routing_class": "unresolved-or-locator-only",
       "refs": [
-        159
+        159,
+        1101
       ]
     },
     {
@@ -20671,9 +20737,10 @@
         "parallel-04.json",
         3
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        820
+        820,
+        1095
       ]
     },
     {
@@ -21776,7 +21843,8 @@
       ],
       "routing_class": "unresolved-or-locator-only",
       "refs": [
-        912
+        912,
+        1102
       ]
     },
     {
@@ -22787,9 +22855,10 @@
         "parallel-04.json",
         76
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        997
+        997,
+        1097
       ]
     },
     {
