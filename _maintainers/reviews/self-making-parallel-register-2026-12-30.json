@@ -777,12 +777,13 @@
         "sf259 (article sf256) Wal15.1–19 composite",
         "san-mu-kd17 SC193–194 Sbv I 138–139",
         "T1450 T XXIV 128b16–c12 (preceding 128b12–15)",
-        "Derge D1 nga 44b.6–45b.5 (preceding 44b.5)"
+        "Derge D1 nga 44b.6–45b.5 (preceding 44b.5)",
+        "Peking Q 1030 ce 42a.6–43a.5, focal original-image review"
       ],
-      "finding": "Shared practical non-appropriation of all five aggregates, with variants in control test, identity relations, liberation chain and reported attainments. SĀ33 related discourse without five-monk outcome; SĀ33/34 wish polarity retained; Mahīśāsaka compresses control argument; Mahāvastu separates instruction and liberation outcomes; CPS/Sbv and Chinese/Tibetan related recension uses no appropriation/no agitation/personal nirvāṇa, reports remaining monks' release. Pāli Vinaya fuller repetition; same Pāli transmission. Cnd citation not independent early witness. No mandatory identity-building inferred.",
+      "finding": "Shared practical non-appropriation of all five aggregates, with variants in control test, identity relations, liberation chain and reported attainments. SĀ33 related discourse without five-monk outcome; SĀ33/34 wish polarity retained; Mahīśāsaka compresses control argument; Mahāvastu separates instruction and liberation outcomes; CPS/Sbv and Chinese/Tibetan related recension uses no appropriation/no agitation/personal nirvāṇa, reports remaining monks' release. Pāli Vinaya fuller repetition; same Pāli transmission. Cnd citation not independent early witness. No mandatory identity-building inferred. Peking scan confirms the focal Derge account, including negations misread in OCR.",
       "limits": [
         "Indexed witnesses distinct from relation count; no manuscript or apparatus collation, SHT I11 individual wording unverified",
-        "Tibetan Derge file verified by Git blob SHA from EBS manifest; Peking witness still open",
+        "Tibetan Derge file verified by Git blob SHA; Peking Q 1030 focal image review complete, not full diplomatic collation; same Tibetan translation",
         "Sarvāstivāda Khandhaka 1 electronic file screened for five-monk/non-self wording, no target match; not evidence of absence in wider Vinaya"
       ],
       "supplementary_sources": [
@@ -837,6 +838,18 @@
         {
           "url": "https://suttacentral.net/cnd19/pli/ms#37.5",
           "locator": "Cūḷaniddesa 19:37–41"
+        },
+        {
+          "url": "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480086.jpg/full/max/0/default.jpg",
+          "locator": "Q 1030, ce 42a"
+        },
+        {
+          "url": "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480087.jpg/full/max/0/default.jpg",
+          "locator": "Q 1030, ce 42b"
+        },
+        {
+          "url": "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480088.jpg/full/max/0/default.jpg",
+          "locator": "Q 1030, ce 43a"
         }
       ]
     },
@@ -1444,7 +1457,7 @@
       ],
       "source_access_update": {
         "id": "Senior 5 (CKM237), Glass 2007 p136 ll18–19",
-        "status": "catalogue and secondary description only; original edition lines inaccessible",
+        "status": "catalogue metadata verified; old corpus route returns 404; text button no transcription; Glass 2007 lines 18–19 not directly read",
         "attempts": [
           "https://gandhari.org/main/plugins/catalog/?search=CKM0237&section=manuscripts",
           "https://books.google.com/books?id=2Y-_pqi2wYAC&pg=PA136",
@@ -1452,8 +1465,12 @@
           "https://www.andrewglass.org/phd.php",
           "https://andrewglass.org/phd.php",
           "https://asian.washington.edu/ebmp-publications",
-          "https://www.academia.edu/35761884/Introduction_The_Senior_Manuscripts_In_Andrew_Glass_Four_G%C4%81ndh%C4%81r%C4%AB_Sa%E1%B9%83yukt%C4%81gama_S%C5%ABtras_Senior_Kharo%E1%B9%A3%E1%B9%ADh%C4%AB_Fragment_5_2007"
-        ]
+          "https://www.academia.edu/35761884/Introduction_The_Senior_Manuscripts_In_Andrew_Glass_Four_G%C4%81ndh%C4%81r%C4%AB_Sa%E1%B9%83yukt%C4%81gama_S%C5%ABtras_Senior_Kharo%E1%B9%A3%E1%B9%ADh%C4%AB_Fragment_5_2007",
+          "https://gandhari.org/main/plugins/corpus/ckm0237 (HTTP 404)",
+          "https://gandhari.org/main/plugins/catalog/?search=CKM0237&section=manuscripts&searchtype=C (catalogue text link did not display transcription)",
+          "https://gandhari.org/catalog/ckm0237 (redirected to manuscript search, no transcription displayed)"
+        ],
+        "catalogue_text_record": "txt2324; itm:2270; Text based on Glass 2006 (AG, 2006). Updated for Glass 2007 (AG, 2007)."
       }
     },
     "sn22.47": {
@@ -2496,6 +2513,19 @@
       "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1536.xml#L2713-L2751",
       "status": "direct focal review, explicitly attributed four extracts",
       "note": "Avoidance, use, removal, endurance. Not complete recension."
+    },
+    {
+      "family": "sn22.59",
+      "id": "Q1030",
+      "edition": "ce 42a.6–43a.5",
+      "source": [
+        "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480086.jpg/full/max/0/default.jpg",
+        "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480087.jpg/full/max/0/default.jpg",
+        "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480088.jpg/full/max/0/default.jpg"
+      ],
+      "status": "direct focal original image review",
+      "note": "Same Tibetan translation as D1; not independent Indic witness",
+      "dossier": "_maintainers/reviews/self-making-peking-vinaya-20270102.json"
     }
   ],
   "propagation": [
@@ -2546,9 +2576,9 @@
     }
   ],
   "remaining": [
-    "39 families with bounded direct or reused review; all exact, segment, and numeric range keys audited (314 directed catalogue records). SN 22.123 directly checked in pinned corpus. Indexed loci covered within received scope; SF256 diplomatic Sūtra16 alignment, S510 R1 original print, Senior 5 original lines, SHT I11 individual wording and Peking D1 edition still unresolved. Do not equate catalogue coverage with exhaustive collation.",
+    "39 families with bounded direct or reused review; all exact, segment, and numeric range keys audited (314 directed catalogue records). SN 22.123 directly checked in pinned corpus. Indexed loci covered within received scope; SF256 diplomatic Sūtra16 alignment, S510 R1 original print, Senior 5 original lines, SHT I11 individual wording still unresolved. Do not equate catalogue coverage with exhaustive collation.",
     "Review relevant Vinaya, Sanskrit, Tibetan and Gāndhārī witness leads beyond index; distinguish absence from unavailable witnesses.",
-    "Compare remaining Tibetan edition witnesses and full manuscript/orthographic apparatus if accessible; focal Peking Up 9.031, 9.014 and 7.006 checks complete.",
+    "Focal Peking Up 9.031, 9.014, 7.006 and Q 1030 D1 checks complete; broader manuscript/orthographic apparatus not collated.",
     "Illustration generated, converted to unique EBS 540 × 360 WebP, local image validation passed. Complete bilingual rendering, editorial review, page-factory validation and public publication."
   ],
   "last_review": "2027-01-02",
@@ -2842,6 +2872,18 @@
       ],
       "conclusion": "The paired discourse SN 22.123 takes the well-instructed monk (sutavā) rather than the ethically disciplined monk (sīlavā) as its starting point. The same wise attention to the five grasping aggregates can lead to stream-entry, and the same contemplation continues through the remaining fruits. The arahant has no further task or accumulation; cultivation is for pleasant abiding here and now and mindfulness with clear comprehension. SĀ 259 is indexed to the pair SN 22.122–123, not to two independent Chinese witnesses. The comparative AN 3.61 and MĀ 13 review also rules out reading conditionality as fatalism: the Buddha challenges explanations that make past action, a creator or lack of causes responsible for everything experienced. Both received traditions connect conditional experience with discernment and practice; their lists and exposition differ. This is compatible with agency without a permanent controller, not an assertion of unconditioned free will.",
       "source_notes": "The Gāndhārī Senior 5 (CKM 237) vegetation-simile lead remains a related partial passage, not a complete MN 22 parallel. The catalogue, editor’s introduction and publication details identify the discourse; the original lines in Glass 2007 p. 136 ll. 18–19 could not be retrieved through the catalogue, Google Books page preview or the author’s formerly listed dissertation page. Do not equate that bibliographic confirmation with direct reading. The S510 R1 and SF256 original editions and individual SHT I11 manuscript wording remain separately logged limitations."
+    },
+    {
+      "date": "2027-01-02",
+      "decision": "Q 1030 focal original-image review and Senior 5 electronic corpus access retry",
+      "direct_sources": [
+        "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480086.jpg/full/max/0/default.jpg",
+        "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480087.jpg/full/max/0/default.jpg",
+        "https://iiif.bdrc.io/bdr:I1PD106748::I1PD1067480088.jpg/full/max/0/default.jpg"
+      ],
+      "conclusion": "The Peking Mūlasarvāstivāda Vinaya (Q 1030, ce 42a.6–43a.5) confirms the focal Derge readings: Kauṇḍinya is released while the others acquire the Dhamma eye; the five aggregates are then examined as impermanent, suffering and not-self; taking nothing in the world leads to personal release and the remaining monks' liberation. The printed negations on 42b.3 and 42b.8 are clear in the images despite erroneous positive OCR readings. The two Tibetan editions preserve the same translation, not independent Indic recensions. This is focal image comparison, not a diplomatic collation.",
+      "source_notes": "2 January 2027 — Peking Q 1030 ce 42a.6–43a.5 checked in BDRC original images against Derge D 1 nga 44b.5–45b.5. OCR negations corrected by visual inspection; this closes the focal Peking Vinaya edition lead, not a full collation. The Senior 5 catalogue identifies text record 2324 (Glass 2006, updated 2007), but the former electronic corpus link returned 404 and the catalogue text link did not display the transcription. Lines 18–19 remain unverified. No new independent witness or family counted.",
+      "dossier": "_maintainers/reviews/self-making-peking-vinaya-20270102.json"
     }
   ],
   "propagation_rounds": [
@@ -3179,6 +3221,26 @@
         {
           "path": "research.html",
           "anchor": "selfmaking-range-audit-20270102"
+        }
+      ],
+      "translations": "English and Swedish paragraph maps; thematic draft remains unpublished.",
+      "publication_verification": "Pending."
+    },
+    {
+      "date": "2027-01-02",
+      "status": "prepared for main; public verification pending",
+      "updates": [
+        {
+          "path": "study/anatta/index.html",
+          "anchor": "peking-vinaya-20270102"
+        },
+        {
+          "path": "study/sotapatti/index.html",
+          "anchor": "peking-vinaya-20270102"
+        },
+        {
+          "path": "research.html",
+          "anchor": "selfmaking-peking-vinaya-20270102"
         }
       ],
       "translations": "English and Swedish paragraph maps; thematic draft remains unpublished.",
