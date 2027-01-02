@@ -151,3 +151,7 @@ MN43:13–17, MĀ211 T I790c25–791a27 and Up9.008 D4094 nyu81a4–b4 support i
 
 ### #90 cross-study checkpoint 34
 SN22.56:1–15 explicitly applies fourfold aggregate/arising/cessation/path under noble eightfold way; SĀ41 T II9b–10a fivefold diagnostic variant. SĀ233 T II56c03–12 applies fourfold formula to world defined by six internal sense fields. SN12.43–44/SN35.106–107 conditional sense-field chains and SĀ218 T II54c–55a different reverse starting point (contact vs craving). SN46.3 recollection of heard Dhamma supports factors, with differing SĀ723/724 presentations and SĀ742 death recollection. Strong functional integration; none expressly defines every satipaṭṭhāna practice as the twelve links. IP-118–120.
+
+
+### #90 cross-study checkpoint 35
+SN22.33/SĀ269 and SN35.101/138/SĀ274 apply same nonownership simile and relinquishment instruction to aggregates and sensory domains; Chinese explicitly contemplation of impermanence/suffering/nonself → non-appropriation → liberation. MN109/SN22.82/SĀ58/Up7.006 clarify nonidentity of clinging and aggregates (desire/lust relation), conditional designation and seeing not-self/not-owned; SĀ58 names right view, 15a24. This shows shared liberating task without all texts identifying this practice as satipaṭṭhāna or necessarily enumerating twelve links. IP-121–122.

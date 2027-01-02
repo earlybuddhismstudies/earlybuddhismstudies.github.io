@@ -1,0 +1,281 @@
+{
+  "schema": "ebs.jhana.legacy-source-dispositions.v1",
+  "date": "2027-01-02",
+  "purpose": "Reconcile the 25 unmatched historical records by exact source and locator while leaving all frozen-inventory counts and the historical unmatched array intact. Status describes evidence scope, not full witness or edition collation. A separate bounded source may still have uncollated editions.",
+  "records": [
+    {
+      "source": "review-batch-attainment-20261227.json",
+      "locator": "/pairs/6",
+      "base": "mn31",
+      "witness": "RS12",
+      "status": "edition-reading-unverified",
+      "disposition": "extra-edition-gap",
+      "reason": "RS12.01 official metadata and edition scope now verified; reproduced transcription previously read, official diplomatic text not available; 2015 thesis remains open.",
+      "evidence": "review-sf288-sht40-and-legacy-records-20270102.md"
+    },
+    {
+      "source": "review-batch-attainment-20261227.json",
+      "locator": "/pairs/9",
+      "base": "mn125",
+      "witness": "D4094 nyu 40b–41b",
+      "status": "bounded-quotation-reviewed",
+      "disposition": "extra-bounded-read",
+      "reason": "Derge D4094 nyu40b–41b quotation read in earlier batch; ends before numbered attainments. No frozen exact row.",
+      "evidence": "review-batch-attainment-20261227.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/0",
+      "base": "mn36",
+      "witness": "mn36",
+      "status": "direct-passage-review",
+      "disposition": "base-control",
+      "reason": "Pāli base control; not an independent parallel.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/1",
+      "base": "mn36",
+      "witness": "mn85",
+      "status": "direct-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "Same-tradition MN85 autobiographical comparison read; not identical to MN36.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/2",
+      "base": "mn36",
+      "witness": "mn100",
+      "status": "direct-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "Same-tradition MN100 autobiographical comparison read; not identical to MN36.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/3",
+      "base": "mn36",
+      "witness": "kāyabhavanasūtra",
+      "status": "direct-digital-edition-review",
+      "disposition": "extra-edition-gap",
+      "reason": "Direct edited digital Kāyabhāvanasūtra reading; exact printed Liu edition and reconstruction collation remain open.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/7",
+      "base": "mn36",
+      "witness": "t1450",
+      "status": "direct-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "T1450 directly read Chinese host. Do not equate to Sanskrit or Tibetan version solely by narrative identity.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/8",
+      "base": "mn36",
+      "witness": "lzh-dg-kd1",
+      "status": "direct-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "Dharmaguptaka Vinaya contextual reading, outside frozen exact direction.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/9",
+      "base": "mn36",
+      "witness": "ma32",
+      "status": "direct-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "MĀ32 direct contextual comparison, no exact frozen direction.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/10",
+      "base": "mn36",
+      "witness": "ma117",
+      "status": "direct-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "MĀ117 direct contextual comparison, no exact frozen direction.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/11",
+      "base": "mn36",
+      "witness": "an3.39",
+      "status": "related-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "AN3.39 related comparison; no frozen exact direction.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-awakening-20261228.json",
+      "locator": "/records/12",
+      "base": "mn36",
+      "witness": "ea22.8",
+      "status": "related-passage-review",
+      "disposition": "extra-bounded-read",
+      "reason": "EĀ22.8 related passage; no frozen exact direction.",
+      "evidence": "review-batch-awakening-20261228.json"
+    },
+    {
+      "source": "review-batch-cessation-senses-20261227.json",
+      "locator": "/pairs/2",
+      "base": "sn36.11",
+      "witness": "d4094-nyu-6a",
+      "status": "reviewed-bounded-quotation",
+      "disposition": "extra-bounded-read",
+      "reason": "Derge D4094 nyu6a = Up 6010; original quotation read, Peking not collated.",
+      "evidence": "review-sn36-vedana-20261231.json"
+    },
+    {
+      "source": "review-batch-cessation-senses-20261227.json",
+      "locator": "/pairs/8",
+      "base": "mn59",
+      "witness": "d4094-nyu-4b",
+      "status": "reviewed-bounded-quotation",
+      "disposition": "extra-bounded-read",
+      "reason": "Derge D4094 nyu4b = Up 6007; original quotation read, Q5595 remains open.",
+      "evidence": "review-sn36-vedana-20261231.json"
+    },
+    {
+      "source": "review-batch-cessation-senses-20261227.json",
+      "locator": "/pairs/9",
+      "base": "mn59",
+      "witness": "sht-fragments",
+      "status": "reported-edition-locator-not-collated",
+      "disposition": "alias-plus-extra",
+      "reason": "Generic SHT label resolves to MN59/sht-sutta12 (II51a), MN59/sht-sutta79 (VIII1863) plus separate VIII1884; previous bounded original print reuses, no extra independent witness asserted.",
+      "evidence": "review-mn59-sht12-sht79-reuse-20270102.md",
+      "frozen_routes": [
+        "mn59/sht-sutta12",
+        "mn59/sht-sutta79"
+      ]
+    },
+    {
+      "source": "review-batch-cessation-senses-20261227.json",
+      "locator": "/pairs/12",
+      "base": "mn152",
+      "witness": "sht-vi-1226",
+      "status": "reported-edition-locator-not-collated",
+      "disposition": "alias-of-frozen",
+      "reason": "VI1226 exact MN152/sht-sutta70, directly read surviving portions.",
+      "evidence": "review-mn152-sht1226-20270102.md",
+      "frozen_routes": [
+        "mn152/sht-sutta70"
+      ]
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/12",
+      "base": "dn17",
+      "witness": "D6",
+      "status": "reviewed-passage-context",
+      "disposition": "extra-bounded-read",
+      "reason": "DN17 Tibetan D6 royalty-context passage read; no frozen exact direction.",
+      "evidence": "review-batch-vinaya-royal-20261227.json"
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/15",
+      "base": "dn16",
+      "witness": "T1451.37",
+      "status": "reviewed-passage-context",
+      "disposition": "extra-bounded-read",
+      "reason": "DN16 T1451.37 direct passage context; distinct from any DN17 .37 relation.",
+      "evidence": "review-batch-vinaya-royal-20261227.json"
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/16",
+      "base": "dn16",
+      "witness": "T1451.38",
+      "status": "reviewed-passage-context",
+      "disposition": "extra-bounded-read",
+      "reason": "DN16 T1451.38 direct passage context outside frozen exact direction.",
+      "evidence": "review-batch-vinaya-royal-20261227.json"
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/17",
+      "base": "dn16",
+      "witness": "D6",
+      "status": "reviewed-passage-context",
+      "disposition": "extra-bounded-read",
+      "reason": "DN16 D6 Pukkusa passage, one of two bounded records in this host.",
+      "evidence": "review-batch-vinaya-royal-20261227.json"
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/18",
+      "base": "dn16",
+      "witness": "D6",
+      "status": "reviewed-passage-context",
+      "disposition": "extra-bounded-read",
+      "reason": "DN16 D6 final sequence, second passage of same host, not another manuscript.",
+      "evidence": "review-batch-vinaya-royal-20261227.json"
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/22",
+      "base": "unresolved",
+      "witness": "SHT II 51a",
+      "status": "reported-edition-locator-not-collated",
+      "disposition": "alias-of-frozen",
+      "reason": "SHT II51a = MN59/sht-sutta12; later direct print supersedes earlier uncollated locator.",
+      "evidence": "review-mn59-sht12-sht79-reuse-20270102.md",
+      "frozen_routes": [
+        "mn59/sht-sutta12"
+      ]
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/23",
+      "base": "unresolved",
+      "witness": "SHT VIII 1863",
+      "status": "reported-edition-locator-not-collated",
+      "disposition": "alias-of-frozen",
+      "reason": "SHT VIII1863 = MN59/sht-sutta79; later direct print supersedes earlier uncollated locator.",
+      "evidence": "review-mn59-sht12-sht79-reuse-20270102.md",
+      "frozen_routes": [
+        "mn59/sht-sutta79"
+      ]
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/24",
+      "base": "unresolved",
+      "witness": "SHT VIII 1884",
+      "status": "reported-edition-locator-not-collated",
+      "disposition": "extra-bounded-read",
+      "reason": "SHT VIII1884 pp73–74 directly inspected in later dossier, distinct nonfrozen supplementary fragment; old gap superseded for bounded print.",
+      "evidence": "review-sn36-vedana-20261231.json"
+    },
+    {
+      "source": "review-batch-vinaya-royal-20261227.json",
+      "locator": "/records/25",
+      "base": "unresolved",
+      "witness": "SHT VI 1226",
+      "status": "reported-edition-locator-not-collated",
+      "disposition": "alias-of-frozen",
+      "reason": "VI1226 = MN152/sht-sutta70; same as legacy cessation pair, not additional witness.",
+      "evidence": "review-mn152-sht1226-20270102.md",
+      "frozen_routes": [
+        "mn152/sht-sutta70"
+      ]
+    }
+  ],
+  "summary": {
+    "total": 25,
+    "extra-edition-gap": 2,
+    "extra-bounded-read": 17,
+    "base-control": 1,
+    "alias-plus-extra": 1,
+    "alias-of-frozen": 4
+  }
+}
