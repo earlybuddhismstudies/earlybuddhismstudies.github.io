@@ -375,6 +375,12 @@ def legacy_january2_checkpoint(r):
         'd4060-final-folio-gradual-discourse-20270102': (
             '67f9052435d93b4b692fa6897011667bad3568f2',
             '544d6162b3a5bf9e056c637f3fc99d1c9f8baf3c2afbe38bd12190dfd0c97e19'),
+        'an5-231-240-resident-monks-compassion-and-discernment-20270102': (
+            '071b019e3abefe3dc93b45e06eff59be48173612',
+            '4073f745c3f0b0b5ad8f3368e754c0024f974cd6d994255b1ea45ce374e00667'),
+        'arthavistara-turfan-bilingual-reflections-20270102': (
+            '116027573b17710d5c720e38e791927685170e80',
+            '23b3bbdf6b9eb8a1b9a3fa99e60b605e39fd01e6c0f79e9ac53eea4c1293078d'),
     }
     pin = pins.get(r['id'])
     if (not pin or r.get('revision') != pin[0]
